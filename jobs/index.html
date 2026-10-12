@@ -534,5 +534,56 @@ document.addEventListener('click', function (e) {
   window.va('event', { name: 'apply_click', data: { platform: host } });
 });
 </script>
+<script>
+/* Engagement analytics (Vercel Web Analytics): section views, scroll depth, FAQ opens, signup starts.
+   Each fires at most once per page load, and sends no personal data. */
+(function () {
+  function send(name, data) { if (window.va) window.va('event', { name: name, data: data }); }
+
+  // Which sections a visitor actually reached (top of section passes mid-screen).
+  var seen = {};
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var name = en.target.id || en.target.getAttribute('aria-labelledby') || (en.target.className || '').split(' ')[0];
+        if (!name || seen[name]) return;
+        seen[name] = true;
+        send('section_view', { section: name });
+      });
+    }, { rootMargin: '0px 0px -50% 0px', threshold: 0 });
+    document.querySelectorAll('main section').forEach(function (s) { io.observe(s); });
+  }
+
+  // How far down the page they got.
+  var marks = [25, 50, 75, 100], hit = {};
+  function onScroll() {
+    var h = document.documentElement.scrollHeight - window.innerHeight;
+    if (h <= 0) return;
+    var pct = (window.scrollY / h) * 100;
+    marks.forEach(function (m) {
+      if (pct >= m - 1 && !hit[m]) { hit[m] = true; send('scroll_depth', { percent: m }); }
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  // Which FAQ questions get opened.
+  document.addEventListener('toggle', function (e) {
+    var d = e.target;
+    if (!d || d.tagName !== 'DETAILS' || !d.open) return;
+    var q = d.querySelector('summary');
+    send('faq_open', { question: q ? q.textContent.trim().slice(0, 80) : '' });
+  }, true);
+
+  // Signup funnel: started typing vs. completed (signup event is sent on success).
+  var started = {};
+  document.addEventListener('focusin', function (e) {
+    var f = e.target && e.target.closest && e.target.closest('form.signup');
+    if (!f || started[f.id]) return;
+    started[f.id] = true;
+    send('signup_start', { form: f.id });
+  });
+})();
+</script>
 </body>
 </html>
