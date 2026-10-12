@@ -235,6 +235,8 @@ h1.kicker { font-family: var(--font-mono); font-size: 12px; font-weight: 400; li
 section.block { padding-block: 64px; border-top: 1px solid var(--rule); }
 .section-head { display: flex; flex-direction: column; gap: 10px; margin-bottom: 28px; }
 .section-head p { color: var(--muted); max-width: 40em; }
+.section-head .byline a { color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.section-head .byline a:hover { color: var(--select); }
 
 /* Task types */
 .tasks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--rule); }
@@ -691,6 +693,7 @@ td a[href]:not(.role-link):hover::after { transform: translateX(3px); }
       <div class="section-head col">
         <p class="label">From Sam, who's been through it</p>
         <h2>What I wish I'd known</h2>
+        <p class="byline">I'm Samantha Havas, a senior product designer with 10+ years of experience, and I do this work on Mercor and micro1. <a href="https://samhavas.com/" target="_blank" rel="me noopener">See my design portfolio &rarr;</a></p>
       </div>
       <div class="checklist col">
         <div><span class="tick">1</span><div><b>Practice the AI interview</b><p>The AI interviews are honestly weird. I took them a few times just to practice before I got comfortable, so don't treat your first one as your only shot. Once I'd done a few and knew what to expect, I could rehearse my answers and sound more eloquent and concise. It helps to write sticky-note reminders and practice STAR answers to a few key behavioral questions, like &ldquo;Tell me about a time you disagreed with a stakeholder,&rdquo; so you're not stuck thinking of an answer on the spot. A bonus: after doing a number of these AI interviews, I felt more prepared for in-person interviews too.</p></div></div>
