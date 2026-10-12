@@ -471,6 +471,8 @@ td a[href]:not(.role-link):hover::after { transform: translateX(3px); }
 }
 </style>
 <style>body{margin:0} img{max-width:100%} [hidden]{display:none!important}</style>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
 </head>
 <body>
 <header class="bar">
@@ -865,6 +867,7 @@ function handleSignup(form) {
     .then(function (r) {
       if (r.ok && r.body.status !== 'error') {
         form.reset();
+        if (window.va) window.va('event', { name: 'signup', data: { form: form.id } });
         showMsg(msg, 'You\u2019re in. Check your inbox to confirm your email.', 'var(--pass)');
       } else {
         showMsg(msg, 'That didn\u2019t go through. Please try again in a moment.', 'var(--flag)');
@@ -877,6 +880,16 @@ function handleSignup(form) {
 }
 document.querySelectorAll('form.signup').forEach(function (f) {
   f.addEventListener('submit', function (e) { e.preventDefault(); handleSignup(f); });
+});
+</script>
+<script>
+/* Analytics events (Vercel Web Analytics): outbound Apply / role clicks, by platform. */
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('a[rel~="sponsored"]');
+  if (!a || !window.va) return;
+  var host = '';
+  try { host = new URL(a.href).hostname.replace(/^(www|jobs|work|experts)\./, ''); } catch (err) {}
+  window.va('event', { name: 'apply_click', data: { platform: host } });
 });
 </script>
 </body>
