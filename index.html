@@ -235,6 +235,9 @@ h1.kicker { font-family: var(--font-mono); font-size: 12px; font-weight: 400; li
 section.block { padding-block: 64px; border-top: 1px solid var(--rule); }
 .section-head { display: flex; flex-direction: column; gap: 10px; margin-bottom: 28px; }
 .section-head p { color: var(--muted); max-width: 40em; }
+.practice { margin-top: 28px; color: var(--muted); max-width: 40em; }
+.practice a { color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.practice a:hover { color: var(--select); }
 .section-head .byline a { color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 .section-head .byline a:hover { color: var(--select); }
 
@@ -605,6 +608,7 @@ td a[href]:not(.role-link):hover::after { transform: translateX(3px); }
           <span class="seen">Seen at micro1</span>
         </div>
       </div>
+          <p class="practice">Want to try the work before you apply? Run a prompt and a design through the <a href="https://design-eval-checklist.vercel.app/" target="_blank" rel="noopener">AI Design Evaluation Toolkit</a>, a free tool I built to decode a design prompt and score the result against it.</p>
     </section>
 
     <section class="block" id="hiring">
