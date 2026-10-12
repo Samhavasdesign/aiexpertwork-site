@@ -169,6 +169,16 @@
       "source": "/jobs/outlier-design-expert/",
       "destination": "/jobs/",
       "permanent": true
+    },
+    {
+      "source": "/jobs/ux-design-ai-evaluator",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/jobs/ux-design-ai-evaluator/",
+      "destination": "/",
+      "permanent": true
     }
   ]
 }
