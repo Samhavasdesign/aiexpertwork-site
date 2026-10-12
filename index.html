@@ -297,6 +297,32 @@ td a { font-weight: 600; white-space: nowrap; }
 .checklist p { color: var(--muted); font-size: 16px; }
 .fit { margin-top: 20px; padding: 16px 18px; border-left: 3px solid var(--select); background: var(--select-soft); border-radius: 0 8px 8px 0; font-size: 16px; }
 
+/* What I wish I'd known: full-width card grid */
+.tips-head { display: grid; gap: 14px; margin-bottom: 36px; }
+.tips-head .byline { max-width: 36em; }
+.tips-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+.tip { position: relative; display: flex; flex-direction: column; gap: 10px; padding: 22px 22px 24px; background: var(--sheet); border: 1px solid var(--rule); border-radius: 12px; transition: border-color .2s, transform .2s; }
+.tip:hover { border-color: var(--select); transform: translateY(-2px); }
+.tip-num { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--select); }
+.tip h3 { font-size: 21px; font-weight: 700; letter-spacing: -0.01em; }
+.tip p { margin: 0; color: var(--muted); font-size: 16px; }
+.tip-lead { grid-column: span 2; background: var(--select-soft); border-color: transparent; }
+.tip-lead h3 { font-size: 26px; }
+.tip-lead p { color: var(--ink); }
+.tip-fit { grid-column: 1 / -1; flex-direction: row; align-items: baseline; gap: 20px; margin-top: 0; border-left: 3px solid var(--select); border-radius: 0 12px 12px 0; }
+.tip-fit .tip-num { flex: none; }
+.tip-fit p { color: var(--ink); max-width: 52em; }
+.tips-grid + .tips-links { margin-top: 24px; }
+@media (max-width: 860px) {
+  .tips-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tip-lead { grid-column: 1 / -1; }
+}
+@media (max-width: 600px) {
+  .tips-grid { grid-template-columns: 1fr; }
+  .tip-fit { flex-direction: column; gap: 8px; }
+}
+@media (prefers-reduced-motion: reduce) { .tip:hover { transform: none; } }
+
 /* FAQ */
 details { border-bottom: 1px solid var(--rule); padding-block: 18px; }
 details:first-of-type { border-top: 1px solid var(--rule); }
@@ -696,20 +722,20 @@ td a[href]:not(.role-link):hover::after { transform: translateX(3px); }
     </section>
 
     <section class="block" id="tips">
-      <div class="section-head col">
+      <div class="section-head tips-head">
         <p class="label">From Sam, who's been through it</p>
         <h2>What I wish I'd known</h2>
         <p class="byline">I'm Samantha Havas, a senior product designer with 10+ years of experience, and I do this work on Mercor and micro1. <a href="https://samhavas.com/" target="_blank" rel="me noopener">See my design portfolio &rarr;</a></p>
       </div>
-      <div class="checklist col">
-        <div><span class="tick">1</span><div><b>Practice the AI interview</b><p>The AI interviews are honestly weird. I took them a few times just to practice before I got comfortable, so don't treat your first one as your only shot. Once I'd done a few and knew what to expect, I could rehearse my answers and sound more eloquent and concise. It helps to write sticky-note reminders and practice STAR answers to a few key behavioral questions, like &ldquo;Tell me about a time you disagreed with a stakeholder,&rdquo; so you're not stuck thinking of an answer on the spot. A bonus: after doing a number of these AI interviews, I felt more prepared for in-person interviews too.</p></div></div>
-        <div><span class="tick">2</span><div><b>Be patient after you interview</b><p>Getting placed on a project can take a while. I got an offer months after interviewing, so keep your profile current and don't assume silence means no. On Mercor specifically, once you're in the system, job offers arrive as &ldquo;instant offers&rdquo; in your inbox when relevant roles open, often months later and whether or not you applied to them.</p></div></div>
-        <div><span class="tick">3</span><div><b>Look beyond design roles</b><p>Start with generalist roles, and keep an eye out for oddly specific ones, like translators for a particular language or people with experience in a certain business sector. The platforms post new things all the time.</p></div></div>
-        <div><span class="tick">4</span><div><b>Expect to work on your own</b><p>Most of this work is async. You work at your own pace, whenever you want, as long as tasks are available. It's self-directed, with little feedback and almost no meetings or overhead. The nice part is that it's truly remote: most contracts let you work from anywhere, even outside the US.</p></div></div>
-        <div><span class="tick">5</span><div><b>You're one of many</b><p>You'll often be one of a crowd doing the same task, anywhere from 50 to 10,000 people. You won't get the close collaboration of a design team for your tasks (beyond occasional feedback and onboarding instructions), but there are opportunities to ask questions and chat with the other designers on Slack.</p></div></div>
+      <div class="tips-grid">
+        <article class="tip tip-lead"><span class="tip-num">01</span><h3>Practice the AI interview</h3><p>The AI interviews are honestly weird. I took them a few times just to practice before I got comfortable, so don't treat your first one as your only shot. Once I'd done a few and knew what to expect, I could rehearse my answers and sound more eloquent and concise. It helps to write sticky-note reminders and practice STAR answers to a few key behavioral questions, like &ldquo;Tell me about a time you disagreed with a stakeholder,&rdquo; so you're not stuck thinking of an answer on the spot. A bonus: after doing a number of these AI interviews, I felt more prepared for in-person interviews too.</p></article>
+        <article class="tip"><span class="tip-num">02</span><h3>Be patient after you interview</h3><p>Getting placed on a project can take a while. I got an offer months after interviewing, so keep your profile current and don't assume silence means no. On Mercor specifically, once you're in the system, job offers arrive as &ldquo;instant offers&rdquo; in your inbox when relevant roles open, often months later and whether or not you applied to them.</p></article>
+        <article class="tip"><span class="tip-num">03</span><h3>Look beyond design roles</h3><p>Start with generalist roles, and keep an eye out for oddly specific ones, like translators for a particular language or people with experience in a certain business sector. The platforms post new things all the time.</p></article>
+        <article class="tip"><span class="tip-num">04</span><h3>Expect to work on your own</h3><p>Most of this work is async. You work at your own pace, whenever you want, as long as tasks are available. It's self-directed, with little feedback and almost no meetings or overhead. The nice part is that it's truly remote: most contracts let you work from anywhere, even outside the US.</p></article>
+        <article class="tip"><span class="tip-num">05</span><h3>You're one of many</h3><p>You'll often be one of a crowd doing the same task, anywhere from 50 to 10,000 people. You won't get the close collaboration of a design team for your tasks (beyond occasional feedback and onboarding instructions), but there are opportunities to ask questions and chat with the other designers on Slack.</p></article>
       </div>
-      <p class="fit col">This work suits self-directed people who learn quickly, stay flexible when guidelines change, and value autonomy. If you do your best work with regular critique and a team around you, expect an adjustment.</p>
-      <p class="checked" style="margin-top:20px">Browse everything that's open: <a href="https://refer.micro1.ai/referral/jobs?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&amp;utm_source=referral&amp;utm_medium=share&amp;utm_campaign=job_referral" rel="sponsored noopener" target="_blank">all micro1 roles</a> · <a href="https://t.mercor.com/H1zFo" rel="sponsored noopener" target="_blank">all Mercor roles</a>. More platforms worth joining: <a href="https://experts.afterquery.com/apply?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2" rel="sponsored noopener" target="_blank">AfterQuery</a> · <a href="https://agent.askethos.com/refer/kienzyh44eo2" rel="sponsored noopener" target="_blank">Ethos</a> · <a href="https://joinhandshake.com/move-program/referral?referralCode=ABCCF6&amp;utm_source=referral" rel="sponsored noopener" target="_blank">Handshake</a></p>
+      <aside class="tip tip-fit"><span class="tip-num">Is it for you?</span><p>This work suits self-directed people who learn quickly, stay flexible when guidelines change, and value autonomy. If you do your best work with regular critique and a team around you, expect an adjustment.</p></aside>
+      <p class="checked tips-links">Browse everything that's open: <a href="https://refer.micro1.ai/referral/jobs?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&amp;utm_source=referral&amp;utm_medium=share&amp;utm_campaign=job_referral" rel="sponsored noopener" target="_blank">all micro1 roles</a> · <a href="https://t.mercor.com/H1zFo" rel="sponsored noopener" target="_blank">all Mercor roles</a>. More platforms worth joining: <a href="https://experts.afterquery.com/apply?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2" rel="sponsored noopener" target="_blank">AfterQuery</a> · <a href="https://agent.askethos.com/refer/kienzyh44eo2" rel="sponsored noopener" target="_blank">Ethos</a> · <a href="https://joinhandshake.com/move-program/referral?referralCode=ABCCF6&amp;utm_source=referral" rel="sponsored noopener" target="_blank">Handshake</a></p>
     </section>
 
     <section class="block" id="accepted">
