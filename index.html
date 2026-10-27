@@ -939,13 +939,15 @@ document.querySelectorAll('form.signup').forEach(function (f) {
 });
 </script>
 <script>
-/* Analytics events (Vercel Web Analytics): outbound Apply / role clicks, by platform. */
+/* Analytics events (Vercel Web Analytics): outbound Apply / role clicks, by platform and role. */
 document.addEventListener('click', function (e) {
   var a = e.target.closest && e.target.closest('a[rel~="sponsored"]');
   if (!a || !window.va) return;
   var host = '';
   try { host = new URL(a.href).hostname.replace(/^(www|jobs|work|experts)\./, ''); } catch (err) {}
-  window.va('event', { name: 'apply_click', data: { platform: host } });
+  var row = a.closest('tr'), link = row && row.querySelector('.role-link');
+  var role = link ? link.textContent.trim().slice(0, 100) : '';
+  window.va('event', { name: 'apply_click', data: { platform: host, role: role } });
 });
 </script>
 <script>
