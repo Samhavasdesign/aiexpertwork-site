@@ -972,6 +972,23 @@ document.addEventListener('click', function (e) {
 });
 </script>
 <script>
+/* Analytics events (Vercel Web Analytics): where a visit came from, as the event name (from_<source>),
+   so it reads in the Events list without the UTM report. Uses utm_source, else an outside referrer. */
+(function () {
+  if (!window.va) return;
+  var src = '';
+  try { src = new URLSearchParams(location.search).get('utm_source') || ''; } catch (err) {}
+  if (!src && document.referrer) {
+    try {
+      var ref = new URL(document.referrer).hostname.replace(/^www\./, '');
+      if (ref !== location.hostname.replace(/^www\./, '')) src = ref;
+    } catch (err) {}
+  }
+  src = src.toLowerCase().replace(/[^a-z0-9.-]/g, '').slice(0, 40);
+  if (src) window.va('event', { name: 'from_' + src });
+})();
+</script>
+<script>
 /* Engagement analytics (Vercel Web Analytics): section views, scroll depth, FAQ opens, signup starts.
    Each fires at most once per page load, and sends no personal data. */
 (function () {
