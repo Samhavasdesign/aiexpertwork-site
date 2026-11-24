@@ -80,7 +80,7 @@ FIELDS = [
 
 ELIG = ["Most countries", "US only", "Regional", "Not listed"]
 # The FAQ answers that still hold for a subset of roles (the others quote site-wide numbers).
-KEEP_FAQ = ("How often is this list updated?", 'What do "Most countries"', "Do I need AI", "Is it free to apply?")
+KEEP_FAQ = ("How often is this list updated?", 'What do "Most countries"', "Do I need AI", "Is this work right for me?", "Is it free to apply?")
 
 
 def rows_of(page):
