@@ -1,0 +1,221 @@
+#!/usr/bin/env python3
+"""Build the per-field job pages (/jobs/<field>/) from the main jobs list.
+
+The single source of truth is jobs/index.html. Each role row there carries a
+data-fields attribute listing the field slugs it belongs to, for example:
+
+    <tr data-hi="120" data-lo="70" ... data-fields="video-editing motion-design">
+
+Run this after adding, removing or editing roles:
+
+    python3 scripts/build_field_pages.py
+
+It rewrites jobs/<field>/index.html for every field below, refreshes the
+"Browse by field" counts on the jobs page and homepage, and updates sitemap.xml.
+"""
+import html
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SITE = "https://aiexpertwork.com"
+
+FIELDS = [
+    {
+        "slug": "ux-design",
+        "chip": "UX & product",
+        "crumb": "UX & product design",
+        "title": "Remote AI Training Jobs for UX & Product Designers",
+        "h1": "Remote AI training jobs for UX and product designers",
+        "desc": "{n} open remote AI training jobs for UX, UI and product designers, from grading AI-made interfaces to building realistic Figma and Adobe XD tasks. Pay and who can apply for each.",
+        "intro": "AI labs pay UX, UI and product designers to judge AI-generated interfaces, build realistic design tasks in tools like Figma and Adobe XD, and explain what makes an experience work or fail. These are the open remote roles I'm tracking for UX and product designers, with pay and who can apply for each.",
+    },
+    {
+        "slug": "graphic-design",
+        "chip": "Graphic & brand",
+        "crumb": "Graphic & brand design",
+        "title": "Remote AI Training Jobs for Graphic & Brand Designers",
+        "h1": "Remote AI training jobs for graphic and brand designers",
+        "desc": "{n} open remote AI training jobs for graphic, brand, editorial and presentation designers, critiquing AI-made layouts, typography and campaigns. Pay and who can apply for each.",
+        "intro": "AI labs pay graphic, brand, editorial and presentation designers to critique AI-made layouts, typography, decks and campaigns, and to create the reference work models learn from. These are the open remote roles I'm tracking for graphic and brand designers, with pay and who can apply for each.",
+    },
+    {
+        "slug": "video-editing",
+        "chip": "Video & film",
+        "crumb": "Video & film",
+        "title": "Remote AI Training Jobs for Video Editors & Filmmakers",
+        "h1": "Remote AI training jobs for video editors and filmmakers",
+        "desc": "{n} open remote AI training jobs for video editors, cinematographers, colorists and VFX artists, judging AI-generated footage and edits. Pay and who can apply for each.",
+        "intro": "AI labs building video models pay editors, cinematographers, colorists and VFX artists to judge generated footage, explain what's wrong with an edit and produce reference work. These are the open remote roles I'm tracking for video and film professionals, with pay and who can apply for each.",
+    },
+    {
+        "slug": "motion-design",
+        "chip": "Motion & animation",
+        "crumb": "Motion & animation",
+        "title": "Remote AI Training Jobs for Motion Designers & Animators",
+        "h1": "Remote AI training jobs for motion designers and animators",
+        "desc": "{n} open remote AI training jobs for motion designers and animators, grading AI motion graphics and building reference animations. Pay and who can apply for each.",
+        "intro": "AI labs pay motion designers and animators to grade AI-generated motion graphics and animation, and to build the reference animations models are measured against. These are the open remote roles I'm tracking for motion and animation work, with pay and who can apply for each.",
+    },
+    {
+        "slug": "3d",
+        "chip": "3D",
+        "crumb": "3D",
+        "title": "Remote AI Training Jobs for 3D Artists",
+        "h1": "Remote AI training jobs for 3D artists",
+        "desc": "{n} open remote AI training jobs for 3D artists working in Blender, Rhino, SketchUp and visualization, from modeling tasks to judging AI renders. Pay and who can apply for each.",
+        "intro": "AI labs pay 3D artists to record real modeling, texturing and rendering work in tools like Blender, Rhino and SketchUp, and to judge AI-generated 3D and architectural visualization. These are the open remote roles I'm tracking for 3D artists, with pay and who can apply for each.",
+    },
+    {
+        "slug": "photography",
+        "chip": "Photography",
+        "crumb": "Photography",
+        "title": "Remote AI Training Jobs for Photographers & Photo Editors",
+        "h1": "Remote AI training jobs for photographers and photo editors",
+        "desc": "{n} open remote AI training jobs for photographers, photo editors and image specialists, judging AI-generated images against real photography. Pay and who can apply for each.",
+        "intro": "AI labs pay photographers, photo editors and image specialists to compare AI-generated images with real photos, spot what's off, and choose and correct the strongest images. These are the open remote roles I'm tracking for photography work, with pay and who can apply for each.",
+    },
+]
+
+ELIG = ["Most countries", "US only", "Regional", "Not listed"]
+# The FAQ answers that still hold for a subset of roles (the others quote site-wide numbers).
+KEEP_FAQ = ("How often is this list updated?", 'What do "Most countries"', "Do I need AI", "Is it free to apply?")
+
+
+def rows_of(page):
+    return re.findall(r"<tr data-hi.*?</tr>", page, re.S)
+
+
+def fields_of(row):
+    m = re.search(r'data-fields="([^"]*)"', row)
+    return m.group(1).split() if m else []
+
+
+def text(fragment):
+    return html.unescape(re.sub(r"<[^>]+>", "", fragment)).strip()
+
+
+def role_name(row):
+    title = text(re.search(r'class="role-link"[^>]*>(.*?)</a>', row).group(1))
+    platform = text(re.search(r'<span class="meta"><b>(.*?)</b>', row).group(1))
+    return f"{title} ({platform})"
+
+
+def field_nav(counts, total, current=None):
+    all_cur = ' aria-current="page"' if current is None else ""
+    links = [f'<a class="chip" href="/jobs/"{all_cur}>All roles<span class="n">{total}</span></a>']
+    for f in FIELDS:
+        cur = ' aria-current="page"' if current == f["slug"] else ""
+        links.append(f'<a class="chip" href="/jobs/{f["slug"]}/"{cur}>{html.escape(f["chip"])}<span class="n">{counts[f["slug"]]}</span></a>')
+    return ('<nav class="fields" aria-label="Browse by field"><span class="lbl">Browse by field</span>'
+            + "".join(links) + "</nav>")
+
+
+def set_counts(page, rows):
+    n = len(rows)
+    elig = {k: sum(f'data-elig="{k}"' in r for r in rows) for k in ELIG}
+    page = re.sub(r'id="count">\d+<', f'id="count">{n}<', page)
+    page = re.sub(r'(aria-pressed="true">All<span class="n">)\d+<', rf"\g<1>{n}<", page)
+    for k, v in elig.items():
+        page = re.sub(rf'(>{re.escape(k)}<span class="n">)\d+<', rf"\g<1>{v}<", page)
+        # Hide a "Who can apply" option that would show no roles on this page.
+        page = re.sub(rf'<button class="chip" type="button"( hidden)? data-elig="{re.escape(k)}"',
+                      f'<button class="chip" type="button"{" hidden" if v == 0 else ""} data-elig="{k}"', page)
+    outside = n - elig["US only"]
+    page = re.sub(r'id="n-outside">\d+<', f'id="n-outside">{outside}<', page)
+    page = re.sub(r'id="n-outside2">\d+<', f'id="n-outside2">{outside}<', page)
+    page = re.sub(r'id="n-us">\d+<', f'id="n-us">{elig["US only"]}<', page)
+    return page
+
+
+def replace_once(page, pattern, repl, flags=0):
+    new, count = re.subn(pattern, lambda m: repl, page, count=1, flags=flags)
+    if count != 1:
+        raise SystemExit(f"pattern not found: {pattern}")
+    return new
+
+
+def build():
+    jobs_path = ROOT / "jobs" / "index.html"
+    base = jobs_path.read_text()
+    rows = rows_of(base)
+    total = len(rows)
+    missing = [role_name(r) for r in rows if not fields_of(r)]
+    unknown = {f for r in rows for f in fields_of(r)} - {f["slug"] for f in FIELDS}
+    if unknown:
+        raise SystemExit(f"unknown field slugs: {sorted(unknown)}")
+    counts = {f["slug"]: sum(f["slug"] in fields_of(r) for r in rows) for f in FIELDS}
+    updated = re.search(r'<time datetime="([\d-]+)">', base).group(1)
+
+    # Main jobs page: refresh the field nav counts.
+    base = replace_once(base, r'<nav class="fields".*?</nav>', field_nav(counts, total), re.S)
+    jobs_path.write_text(base)
+
+    for f in FIELDS:
+        sub = [r for r in rows if f["slug"] in fields_of(r)]
+        n = len(sub)
+        url = f"{SITE}/jobs/{f['slug']}/"
+        desc = f["desc"].format(n=n)
+        page = base
+        page = replace_once(page, r"<title>.*?</title>", f"<title>{html.escape(f['title'])}</title>")
+        page = replace_once(page, r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{html.escape(desc)}">')
+        page = replace_once(page, r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{html.escape(desc)}">')
+        page = replace_once(page, r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{html.escape(f["title"])}">')
+        page = replace_once(page, r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url}">')
+        page = replace_once(page, r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{url}">')
+        graph = {"@context": "https://schema.org", "@graph": [
+            {"@type": "CollectionPage", "@id": url + "#page", "url": url, "name": f["title"], "dateModified": updated,
+             "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "AI Expert Work", "url": SITE + "/"},
+             "author": {"@type": "Person", "name": "Samantha Havas", "url": "https://samhavas.com/",
+                        "sameAs": ["https://samhavas.com/", "https://www.linkedin.com/in/samanthahavas/"]},
+             "mainEntity": {"@id": url + "#roles"}},
+            {"@type": "ItemList", "@id": url + "#roles", "name": f["h1"][0].upper() + f["h1"][1:], "numberOfItems": n,
+             "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": role_name(r)} for i, r in enumerate(sub)]},
+            {"@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
+                {"@type": "ListItem", "position": 2, "name": "Jobs", "item": SITE + "/jobs/"},
+                {"@type": "ListItem", "position": 3, "name": f["crumb"], "item": url}]},
+        ]}
+        page = replace_once(page, r'<script type="application/ld\+json">.*?</script>',
+                            f'<script type="application/ld+json">{json.dumps(graph, ensure_ascii=False)}</script>', re.S)
+        page = replace_once(page, r'<nav class="crumbs".*?</nav>',
+                            f'<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/jobs/">Jobs</a> / <span aria-current="page">{html.escape(f["crumb"])}</span></nav>', re.S)
+        page = replace_once(page, r"<h1>.*?</h1>", f"<h1>{html.escape(f['h1'])}</h1>", re.S)
+        intro = (f'{html.escape(f["intro"])} See <a href="/jobs/">all {total} roles</a>, or start with the '
+                 f'<a href="/#hiring">guide to getting hired</a>.')
+        page = replace_once(page, r'<p class="lede intro">.*?</p>', f'<p class="lede intro">{intro}</p>', re.S)
+        page = replace_once(page, r'<nav class="fields".*?</nav>', field_nav(counts, total, f["slug"]), re.S)
+        page = re.sub(r'(<tbody id="rows">\n).*?(</tbody>)', lambda m: m.group(1) + "\n".join(sub) + "\n" + m.group(2),
+                      page, count=1, flags=re.S)
+        page = set_counts(page, sub)
+        page = re.sub(r'content="\d+ open remote[^"]*"', f'content="{html.escape(desc)}"', page)
+        # Keep only the FAQ answers that are still true for this subset.
+        page = re.sub(r"<details>.*?</details>\n?", lambda m: m.group(0) if any(k in m.group(0) for k in KEEP_FAQ) else "", page, flags=re.S)
+        out = ROOT / "jobs" / f["slug"] / "index.html"
+        out.parent.mkdir(exist_ok=True)
+        out.write_text(page)
+
+    # Homepage: browse-by-field links under the roles table.
+    home_path = ROOT / "index.html"
+    home = home_path.read_text()
+    links = " · ".join(f'<a href="/jobs/{f["slug"]}/">{html.escape(f["chip"])} ({counts[f["slug"]]})</a>' for f in FIELDS)
+    home = replace_once(home, r'<p class="checked fields-links">.*?</p>', f'<p class="checked fields-links">Browse by field: {links}</p>', re.S)
+    home_path.write_text(home)
+
+    # Sitemap: one entry per field page, dated with the jobs page.
+    sm_path = ROOT / "sitemap.xml"
+    sm = sm_path.read_text()
+    sm = re.sub(r"\n  <url><loc>https://aiexpertwork.com/jobs/[^<]+/</loc>.*?</url>", "", sm)
+    sm = re.sub(r"(<url><loc>https://aiexpertwork.com/jobs/</loc><lastmod>)[\d-]+", rf"\g<1>{updated}", sm)
+    entries = "".join(f"\n  <url><loc>{SITE}/jobs/{f['slug']}/</loc><lastmod>{updated}</lastmod></url>" for f in FIELDS)
+    sm = sm.replace("\n</urlset>", entries + "\n</urlset>")
+    sm_path.write_text(sm)
+
+    print(f"{total} roles; " + ", ".join(f"{f['slug']}: {counts[f['slug']]}" for f in FIELDS))
+    if missing:
+        print("Roles with no field (shown only on /jobs/):", "; ".join(missing))
+
+
+if __name__ == "__main__":
+    build()
