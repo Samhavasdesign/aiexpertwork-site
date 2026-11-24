@@ -430,10 +430,20 @@ details p { color: var(--muted); margin-top: 10px; }
     let n=0; list.forEach(r=>{const show=match(r); r.hidden=!show; if(show)n++; tb.appendChild(r);});
     count.textContent=n;
   }
+  /* carry "Outside the US" to the other job pages: links and the address bar get ?where=outside */
+  function withWhere(href,on){
+    try{ const u=new URL(href,location.href); if(on) u.searchParams.set('where','outside'); else u.searchParams.delete('where'); return u.pathname+u.search+u.hash; }catch(err){ return href; }
+  }
+  function syncWhere(){
+    const on=elig==='outside';
+    document.querySelectorAll('a[href^="/jobs/"]').forEach(a=>a.setAttribute('href',withWhere(a.getAttribute('href'),on)));
+    try{ history.replaceState(history.state,'',withWhere(location.href,on)); }catch(err){}
+  }
   function setElig(v,via){
     elig=v;
     document.querySelectorAll('[data-elig]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.elig===v));
     if(v==='outside'){ hint.hidden=true; if(via&&window.va) window.va('event',{name:'filter_outside_us',data:{via:via}}); }
+    syncWhere();
     apply();
   }
   /* keep the counts right as roles are added or removed */
@@ -448,7 +458,12 @@ details p { color: var(--muted); margin-top: 10px; }
   apply();
   /* ?where=outside preselects the filter, e.g. for links shared in non-US communities */
   let where=''; try{ where=new URLSearchParams(location.search).get('where')||''; }catch(err){}
-  if(where==='outside'){ setElig('outside','link'); return; }
+  if(where==='outside'){
+    /* count it once, as 'link', when it comes from a shared link; moving between our own pages or reloading isn't a new choice */
+    let own=false; try{ own=new URL(document.referrer).host===location.host; }catch(err){}
+    let seen=false; try{ seen=sessionStorage.getItem('where-outside')==='1'; sessionStorage.setItem('where-outside','1'); }catch(err){}
+    setElig('outside',own||seen?null:'link'); return;
+  }
   /* offer the filter to visitors whose timezone isn't a US one */
   let tz=''; try{ tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''; }catch(err){}
   const usTz=/^(America\/(New_York|Detroit|Chicago|Denver|Phoenix|Los_Angeles|Anchorage|Juneau|Sitka|Nome|Yakutat|Metlakatla|Adak|Boise|Menominee|Indiana\/.+|Kentucky\/.+|North_Dakota\/.+)|Pacific\/Honolulu|US\/.+)$/;
