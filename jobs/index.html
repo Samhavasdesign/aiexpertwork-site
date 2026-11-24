@@ -230,6 +230,8 @@ section.block { padding-block: 56px; border-top: 1px solid var(--rule); }
 .group .lbl { font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-right: 4px; }
 .chip { font: inherit; font-size: 14px; font-weight: 500; border: 1px solid var(--rule); background: var(--sheet); color: var(--ink); padding: 7px 12px; border-radius: 999px; cursor: pointer; min-height: 36px; }
 .chip[aria-pressed="true"] { background: var(--select); border-color: var(--select); color: var(--on-accent); }
+.where-hint { margin: -10px 0 18px; padding: 10px 14px; border-radius: 10px; background: var(--select-soft); color: var(--ink); font-size: 14.5px; }
+.link-btn { font: inherit; font-weight: 600; color: var(--select); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 .chip .n { font-family: var(--font-mono); font-size: 12px; opacity: 0.72; margin-left: 4px; }
 .table-wrap { overflow-x: auto; border: 1px solid var(--rule); border-radius: 12px; background: var(--sheet); }
 table.jobs { border-collapse: collapse; width: 100%; min-width: 860px; font-size: 15px; }
@@ -321,8 +323,9 @@ details p { color: var(--muted); margin-top: 10px; }
 <div class="group" role="group" aria-label="Sort"><span class="lbl">Sort</span>
 <button class="chip" type="button" data-sort="top" aria-pressed="true">Highest pay</button>
 <button class="chip" type="button" data-sort="new" aria-pressed="false">Newest</button></div>
-<div class="group" role="group" aria-label="Who can apply" id="elig"><span class="lbl">Who can apply</span><button class="chip" type="button" data-elig="" aria-pressed="true">All<span class="n">44</span></button><button class="chip" type="button" data-elig="Most countries" aria-pressed="false">Most countries<span class="n">14</span></button><button class="chip" type="button" data-elig="US only" aria-pressed="false">US only<span class="n">12</span></button><button class="chip" type="button" data-elig="Regional" aria-pressed="false">Regional<span class="n">5</span></button><button class="chip" type="button" data-elig="Not listed" aria-pressed="false">Not listed<span class="n">13</span></button></div>
+<div class="group" role="group" aria-label="Who can apply" id="elig"><span class="lbl">Who can apply</span><button class="chip" type="button" data-elig="" aria-pressed="true">All<span class="n">44</span></button><button class="chip" type="button" data-elig="outside" aria-pressed="false">Outside the US<span class="n" id="n-outside">32</span></button><button class="chip" type="button" data-elig="Most countries" aria-pressed="false">Most countries<span class="n">14</span></button><button class="chip" type="button" data-elig="US only" aria-pressed="false">US only<span class="n">12</span></button><button class="chip" type="button" data-elig="Regional" aria-pressed="false">Regional<span class="n">5</span></button><button class="chip" type="button" data-elig="Not listed" aria-pressed="false">Not listed<span class="n">13</span></button></div>
 </div>
+<p class="where-hint" id="where-hint" hidden>Based outside the US? <span id="n-us">12</span> of these roles are US-only. <button class="link-btn" type="button" id="where-btn">Show the <span id="n-outside2">32</span> open to you</button></p>
 <div class="table-wrap">
 <table class="jobs">
 <thead><tr><th scope="col">Role</th>
@@ -658,16 +661,37 @@ details p { color: var(--muted); margin-top: 10px; }
 /* Rows are already in the HTML for search engines; this only re-orders and filters them. */
 (function(){
   const tb=document.getElementById('rows'), rows=[...tb.children], count=document.getElementById('count');
+  const hint=document.getElementById('where-hint');
   let sort='top', elig='';
+  const match=(r)=>!elig||(elig==='outside'?r.dataset.elig!=='US only':r.dataset.elig===elig);
   function apply(){
     const list=rows.slice().sort(sort==='top'
       ?(a,b)=>b.dataset.hi-a.dataset.hi||b.dataset.lo-a.dataset.lo
       :(a,b)=>b.dataset.posted.localeCompare(a.dataset.posted)||b.dataset.hi-a.dataset.hi);
-    let n=0; list.forEach(r=>{const show=!elig||r.dataset.elig===elig; r.hidden=!show; if(show)n++; tb.appendChild(r);});
+    let n=0; list.forEach(r=>{const show=match(r); r.hidden=!show; if(show)n++; tb.appendChild(r);});
     count.textContent=n;
   }
+  function setElig(v,via){
+    elig=v;
+    document.querySelectorAll('[data-elig]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.elig===v));
+    if(v==='outside'){ hint.hidden=true; if(via&&window.va) window.va('event',{name:'filter_outside_us',data:{via:via}}); }
+    apply();
+  }
+  /* keep the counts right as roles are added or removed */
+  const nOut=rows.filter(r=>r.dataset.elig!=='US only').length;
+  document.getElementById('n-outside').textContent=nOut;
+  document.getElementById('n-outside2').textContent=nOut;
+  document.getElementById('n-us').textContent=rows.length-nOut;
   document.querySelectorAll('[data-sort]').forEach(b=>b.addEventListener('click',()=>{sort=b.dataset.sort;document.querySelectorAll('[data-sort]').forEach(x=>x.setAttribute('aria-pressed',x===b));apply();}));
-  document.getElementById('elig').addEventListener('click',e=>{const b=e.target.closest('[data-elig]');if(!b)return;elig=b.dataset.elig;document.querySelectorAll('[data-elig]').forEach(x=>x.setAttribute('aria-pressed',x===b));apply();});
+  document.getElementById('elig').addEventListener('click',e=>{const b=e.target.closest('[data-elig]');if(!b)return;setElig(b.dataset.elig,'chip');});
+  document.getElementById('where-btn').addEventListener('click',()=>setElig('outside','hint'));
+  /* ?where=outside preselects the filter, e.g. for links shared in non-US communities */
+  let where=''; try{ where=new URLSearchParams(location.search).get('where')||''; }catch(err){}
+  if(where==='outside'){ setElig('outside','link'); return; }
+  /* offer the filter to visitors whose timezone isn't a US one */
+  let tz=''; try{ tz=Intl.DateTimeFormat().resolvedOptions().timeZone||''; }catch(err){}
+  const usTz=/^(America\/(New_York|Detroit|Chicago|Denver|Phoenix|Los_Angeles|Anchorage|Juneau|Sitka|Nome|Yakutat|Metlakatla|Adak|Boise|Menominee|Indiana\/.+|Kentucky\/.+|North_Dakota\/.+)|Pacific\/Honolulu|US\/.+)$/;
+  if(tz&&!usTz.test(tz)) hint.hidden=false;
 })();
 </script>
 <script>
