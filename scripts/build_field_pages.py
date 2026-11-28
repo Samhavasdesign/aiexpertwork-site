@@ -136,6 +136,78 @@ def replace_once(page, pattern, repl, flags=0):
     return new
 
 
+CURRENCY = {"$": "USD", "€": "EUR", "£": "GBP"}
+ELIG_MEANING = {
+    "Most countries": "The posting is open to applicants in most countries.",
+    "US only": "The posting is limited to applicants in the US.",
+    "Regional": "The posting is limited to certain countries or regions.",
+    "Not listed": "The posting doesn't say who can apply. Check the platform's page before applying.",
+}
+
+
+def slugify(s):
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+
+
+def job_entry(row):
+    attr = lambda k: re.search(rf'data-{k}="([^"]*)"', row).group(1)
+    title = text(re.search(r'class="role-link"[^>]*>(.*?)</a>', row).group(1))
+    meta = re.search(r'<span class="meta"><b>(.*?)</b>(.*?)</span>', row, re.S)
+    platform, summary = text(meta.group(1)), text(meta.group(2)).lstrip("· ").strip()
+    pay_html = re.search(r'<div class="pay-num">(.*?)</div>', row, re.S).group(1)
+    pay_text = text(pay_html)
+    unit = {"hr": "hour", "task": "task"}.get(text(re.search(r"<span>/(.*?)</span>", pay_html).group(1)))
+    amounts = [int(n) for n in re.findall(r"\d+", pay_text.replace(",", ""))]
+    up_to = pay_text.startswith("Up to")
+    sym = re.search(r"[$€£]", pay_text).group(0)
+    pay = {
+        "text": pay_text,
+        "currency": CURRENCY[sym],
+        "min": None if up_to else amounts[0],
+        "max": amounts[-1],
+        "unit": unit,
+    }
+    if sym != "$":
+        pay["approx_usd_min"] = None if up_to else int(attr("lo"))
+        pay["approx_usd_max"] = int(attr("hi"))
+    elig = attr("elig")
+    apply_url = html.unescape(re.search(r'<a class="apply" href="([^"]+)"', row).group(1))
+    return {
+        "id": slugify(f"{platform} {title}"),
+        "title": title,
+        "platform": platform,
+        "summary": summary,
+        "pay": pay,
+        "who_can_apply": elig,
+        "open_outside_us": elig != "US only",
+        "work_type": text(re.search(r'<td class="h meta">(.*?)</td>', row).group(1)),
+        "posted": attr("posted"),
+        "fields": fields_of(row),
+        "remote": True,
+        "apply_url": apply_url,
+    }
+
+
+def job_feed(page, rows, counts, updated):
+    # Same order as the page's default "Highest pay" sort.
+    num = lambda r, k: int(re.search(rf'data-{k}="(\d+)"', r).group(1))
+    jobs = [job_entry(r) for r in sorted(rows, key=lambda r: (-num(r, "hi"), -num(r, "lo")))]
+    disclose = text(re.search(r'<p class="disclose">(.*?)</p>', page, re.S).group(1))
+    return {
+        "name": "AI Expert Work: remote AI training jobs for designers and creatives",
+        "description": "Open, fully remote AI training and AI evaluation roles for designers, video, motion, 3D and photography professionals, with pay and who can apply. Hand-checked, not scraped.",
+        "url": f"{SITE}/jobs/",
+        "feed_url": f"{SITE}/jobs.json",
+        "updated": updated,
+        "count": len(jobs),
+        "curator": {"name": "Samantha Havas", "url": "https://samhavas.com/"},
+        "disclosure": disclose,
+        "who_can_apply_values": ELIG_MEANING,
+        "fields": [{"slug": f["slug"], "name": f["crumb"], "url": f"{SITE}/jobs/{f['slug']}/", "count": counts[f["slug"]]} for f in FIELDS],
+        "jobs": jobs,
+    }
+
+
 def build():
     jobs_path = ROOT / "jobs" / "index.html"
     base = jobs_path.read_text()
@@ -211,6 +283,10 @@ def build():
     entries = "".join(f"\n  <url><loc>{SITE}/jobs/{f['slug']}/</loc><lastmod>{updated}</lastmod></url>" for f in FIELDS)
     sm = sm.replace("\n</urlset>", entries + "\n</urlset>")
     sm_path.write_text(sm)
+
+    # Machine-readable feed of every open role, for apps and AI tools.
+    feed = job_feed(base, rows, counts, updated)
+    (ROOT / "jobs.json").write_text(json.dumps(feed, indent=2, ensure_ascii=False) + "\n")
 
     print(f"{total} roles; " + ", ".join(f"{f['slug']}: {counts[f['slug']]}" for f in FIELDS))
     if missing:
