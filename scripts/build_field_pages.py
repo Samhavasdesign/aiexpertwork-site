@@ -12,13 +12,15 @@ Run this after adding, removing or editing roles:
 
 It rewrites jobs/<field>/index.html for every field below, refreshes the
 "Browse by field" counts on the jobs page and homepage, updates sitemap.xml, and
-rebuilds the pay page (scripts/build_pay_page.py).
+rebuilds the pay page and the outside-the-US page (scripts/build_pay_page.py and
+scripts/build_outside_us_page.py). Page titles carry each field's typical pay.
 """
 import html
 import json
 import re
 from pathlib import Path
 
+import build_outside_us_page
 import build_pay_page
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -29,7 +31,9 @@ FIELDS = [
         "slug": "ux-design",
         "chip": "UX & product",
         "crumb": "UX & product design",
-        "title": "Remote AI Training Jobs for UX & Product Designers",
+        "title": "AI Training Jobs for UX & Product Designers",
+        # Four near-identical Begun listings push the typical rate up, so the title gives the role count instead.
+        "title_pay": False,
         "h1": "Remote AI training jobs for UX and product designers",
         "desc": "{n} open remote AI training jobs for UX, UI and product designers, from grading AI-made interfaces to building realistic Figma and Adobe XD tasks. Pay and who can apply for each.",
         "intro": "AI labs pay UX, UI and product designers to judge AI-generated interfaces, build realistic design tasks in tools like Figma and Adobe XD, and explain what makes an experience work or fail. These are the open remote roles I'm tracking for UX and product designers, with pay and who can apply for each.",
@@ -38,7 +42,7 @@ FIELDS = [
         "slug": "graphic-design",
         "chip": "Graphic & brand",
         "crumb": "Graphic & brand design",
-        "title": "Remote AI Training Jobs for Graphic & Brand Designers",
+        "title": "AI Training Jobs for Graphic Designers",
         "h1": "Remote AI training jobs for graphic and brand designers",
         "desc": "{n} open remote AI training jobs for graphic, brand, editorial and presentation designers, critiquing AI-made layouts, typography and campaigns. Pay and who can apply for each.",
         "intro": "AI labs pay graphic, brand, editorial and presentation designers to critique AI-made layouts, typography, decks and campaigns, and to create the reference work models learn from. These are the open remote roles I'm tracking for graphic and brand designers, with pay and who can apply for each.",
@@ -47,7 +51,7 @@ FIELDS = [
         "slug": "video-editing",
         "chip": "Video & film",
         "crumb": "Video & film",
-        "title": "Remote AI Training Jobs for Video Editors & Filmmakers",
+        "title": "AI Training Jobs for Video Editors",
         "h1": "Remote AI training jobs for video editors and filmmakers",
         "desc": "{n} open remote AI training jobs for video editors, post-production and video production specialists, judging AI-generated footage and edits. Pay and who can apply for each.",
         "intro": "AI labs building video models pay video editors, post-production and video production specialists to judge generated footage, explain what's wrong with an edit and produce reference work. These are the open remote roles I'm tracking for video and film professionals, with pay and who can apply for each.",
@@ -56,7 +60,7 @@ FIELDS = [
         "slug": "motion-design",
         "chip": "Motion & animation",
         "crumb": "Motion & animation",
-        "title": "Remote AI Training Jobs for Motion Designers & Animators",
+        "title": "AI Training Jobs for Motion Designers",
         "h1": "Remote AI training jobs for motion designers and animators",
         "desc": "{n} open remote AI training jobs for motion designers and animators, grading AI motion graphics and building reference animations. Pay and who can apply for each.",
         "intro": "AI labs pay motion designers and animators to grade AI-generated motion graphics and animation, and to build the reference animations models are measured against. These are the open remote roles I'm tracking for motion and animation work, with pay and who can apply for each.",
@@ -65,7 +69,7 @@ FIELDS = [
         "slug": "3d",
         "chip": "3D",
         "crumb": "3D",
-        "title": "Remote AI Training Jobs for 3D Artists",
+        "title": "AI Training Jobs for 3D Artists",
         "h1": "Remote AI training jobs for 3D artists",
         "desc": "{n} open remote AI training jobs for 3D artists working in Blender, Rhino, SketchUp and visualization, from modeling tasks to judging AI renders. Pay and who can apply for each.",
         "intro": "AI labs pay 3D artists to record real modeling, texturing and rendering work in tools like Blender, Rhino and SketchUp, and to judge AI-generated 3D and architectural visualization. These are the open remote roles I'm tracking for 3D artists, with pay and who can apply for each.",
@@ -74,7 +78,7 @@ FIELDS = [
         "slug": "photography",
         "chip": "Photography",
         "crumb": "Photography",
-        "title": "Remote AI Training Jobs for Photographers & Photo Editors",
+        "title": "AI Training Jobs for Photographers",
         "h1": "Remote AI training jobs for photographers and photo editors",
         "desc": "{n} open remote AI training jobs for photographers, photo editors and image specialists, judging AI-generated images against real photography. Pay and who can apply for each.",
         "intro": "AI labs pay photographers, photo editors and image specialists to compare AI-generated images with real photos, spot what's off, and choose and correct the strongest images. These are the open remote roles I'm tracking for photography work, with pay and who can apply for each.",
@@ -113,6 +117,13 @@ def field_nav(counts, total, current=None):
         links.append(f'<a class="chip" href="/jobs/{f["slug"]}/"{cur}>{html.escape(f["chip"])}<span class="n">{counts[f["slug"]]}</span></a>')
     return ('<nav class="fields" aria-label="Browse by field"><span class="lbl">Browse by field</span>'
             + "".join(links) + "</nav>")
+
+
+def page_title(f, pay, n):
+    """Search title: the field plus its typical pay, or the role count where that rate would mislead."""
+    if f.get("title_pay", True) and pay["lo"] is not None:
+        return f"{f['title']}: {build_pay_page.span(pay['lo'], pay['hi'])}/hr, Remote"
+    return f"{f['title']}: {n} Remote Roles"
 
 
 def set_counts(page, rows):
@@ -250,6 +261,13 @@ def build():
     # Main jobs page: refresh the field nav, role total and "Who can apply" counts.
     base = replace_once(base, r'<nav class="fields".*?</nav>', field_nav(counts, total), re.S)
     base = set_counts(base, rows)
+    feed = job_feed(base, rows, counts, updated)
+    pay_of = lambda test: build_pay_page.stats([j for j in feed["jobs"] if test(j) and j["pay"]["max"] and j["pay"]["unit"] == "hour" and j["pay"]["currency"] == "USD"])
+    every = pay_of(lambda j: True)
+    main_title = f"AI Training Jobs for Designers: {build_pay_page.span(every['lo'], every['hi'])}/hr, Remote"
+    base = replace_once(base, r"<title>.*?</title>", f"<title>{html.escape(main_title)}</title>")
+    base = replace_once(base, r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{html.escape(main_title)}">')
+    base = replace_once(base, r'("@type": "CollectionPage".*?"name": )"[^"]*"', f'"@type": "CollectionPage", "@id": "{SITE}/jobs/#page", "url": "{SITE}/jobs/", "name": {json.dumps(main_title)}')
     jobs_path.write_text(base)
 
     for f in FIELDS:
@@ -257,15 +275,16 @@ def build():
         n = len(sub)
         url = f"{SITE}/jobs/{f['slug']}/"
         desc = f["desc"].format(n=n)
+        title = page_title(f, pay_of(lambda j: f["slug"] in j["fields"]), n)
         page = base
-        page = replace_once(page, r"<title>.*?</title>", f"<title>{html.escape(f['title'])}</title>")
+        page = replace_once(page, r"<title>.*?</title>", f"<title>{html.escape(title)}</title>")
         page = replace_once(page, r'<meta name="description" content="[^"]*">', f'<meta name="description" content="{html.escape(desc)}">')
         page = replace_once(page, r'<meta property="og:description" content="[^"]*">', f'<meta property="og:description" content="{html.escape(desc)}">')
-        page = replace_once(page, r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{html.escape(f["title"])}">')
+        page = replace_once(page, r'<meta property="og:title" content="[^"]*">', f'<meta property="og:title" content="{html.escape(title)}">')
         page = replace_once(page, r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url}">')
         page = replace_once(page, r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{url}">')
         graph = {"@context": "https://schema.org", "@graph": [
-            {"@type": "CollectionPage", "@id": url + "#page", "url": url, "name": f["title"], "dateModified": updated,
+            {"@type": "CollectionPage", "@id": url + "#page", "url": url, "name": title, "dateModified": updated,
              "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "AI Expert Work", "url": SITE + "/"},
              "author": {"@type": "Person", "name": "Samantha Havas", "url": "https://samhavas.com/",
                         "sameAs": ["https://samhavas.com/", "https://www.linkedin.com/in/samanthahavas/"]},
@@ -282,7 +301,7 @@ def build():
         page = replace_once(page, r'<nav class="crumbs".*?</nav>',
                             f'<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/jobs/">Jobs</a> / <span aria-current="page">{html.escape(f["crumb"])}</span></nav>', re.S)
         page = replace_once(page, r"<h1>.*?</h1>", f"<h1>{html.escape(f['h1'])}</h1>", re.S)
-        intro = (f'{html.escape(f["intro"])} See <a href="/jobs/">all {total} roles</a>, <a href="/pay/">compare pay by field</a>, or start with the '
+        intro = (f'{html.escape(f["intro"])} See <a href="/jobs/">all {total} roles</a>, <a href="/jobs/outside-us/">roles open outside the US</a>, <a href="/pay/">compare pay by field</a>, or start with the '
                  f'<a href="/#hiring">guide to getting hired</a>.')
         page = replace_once(page, r'<p class="lede intro">.*?</p>', f'<p class="lede intro">{intro}</p>', re.S)
         page = replace_once(page, r'<nav class="fields".*?</nav>', field_nav(counts, total, f["slug"]), re.S)
@@ -316,9 +335,9 @@ def build():
     sm_path.write_text(sm)
 
     # Machine-readable feed of every open role, for apps and AI tools.
-    feed = job_feed(base, rows, counts, updated)
     (ROOT / "jobs.json").write_text(json.dumps(feed, indent=2, ensure_ascii=False) + "\n")
     build_pay_page.build(ROOT, SITE, base, rows, feed, FIELDS, replace_once)
+    build_outside_us_page.build(ROOT, SITE, base, rows, feed, replace_once)
 
     print(f"{total} roles; " + ", ".join(f"{f['slug']}: {counts[f['slug']]}" for f in FIELDS))
     if missing:

@@ -84,6 +84,39 @@ CSS = """
 """
 
 
+def shell(base, replace_once, site, title, desc, url, crumb, updated, css, main):
+    """The jobs page's head, menu, footer and scripts around different content."""
+    esc = html.escape
+    page = replace_once(base, r"<title>.*?</title>", f"<title>{esc(title)}</title>")
+    for attr, val in (('name="description"', desc), ('property="og:description"', desc), ('property="og:title"', title), ('property="og:url"', url)):
+        page = replace_once(page, rf'<meta {attr} content="[^"]*">', f'<meta {attr} content="{esc(val)}">')
+    page = replace_once(page, r'<meta property="og:type" content="[^"]*">', '<meta property="og:type" content="article">')
+    page = replace_once(page, r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url}">')
+    trail = [("Home", site + "/")] + ([("Jobs", site + "/jobs/")] if "/jobs/" in url else []) + [(crumb, url)]
+    graph = {"@context": "https://schema.org", "@graph": [
+        {"@type": "Article", "@id": url + "#article", "url": url, "headline": title, "description": desc,
+         "datePublished": "2026-12-26", "dateModified": updated, "inLanguage": "en", "image": f"{site}/og-image.png",
+         "author": {"@type": "Person", "name": "Samantha Havas", "url": "https://samhavas.com/",
+                    "sameAs": ["https://samhavas.com/", "https://www.linkedin.com/in/samanthahavas/"]}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": i + 1, "name": name, "item": href} for i, (name, href) in enumerate(trail)]}]}
+    page = replace_once(page, r'<script type="application/ld\+json">.*?</script>',
+                        f'<script type="application/ld+json">{json.dumps(graph, ensure_ascii=False)}</script>', re.S)
+    page = page.replace("</style>", css + "</style>", 1)
+    page = replace_once(page, r"<main>.*?</main>", main, re.S)
+    # The sort and filter script needs the jobs page's controls.
+    return replace_once(page, r"<script>\n/\* Rows are already in the HTML.*?</script>\n", "", re.S)
+
+
+def save(root, folder, page, url, updated):
+    out = root / folder / "index.html"
+    out.parent.mkdir(exist_ok=True)
+    out.write_text(page)
+    sm_path = root / "sitemap.xml"
+    sm = re.sub(rf"\n  <url><loc>{re.escape(url)}</loc>.*?</url>", "", sm_path.read_text())
+    sm_path.write_text(sm.replace("\n</urlset>", f"\n  <url><loc>{url}</loc><lastmod>{updated}</lastmod></url>\n</urlset>"))
+
+
 def build(root, site, base, rows, feed, fields, replace_once):
     jobs = [j for j in feed["jobs"] if j["pay"]["unit"] == "hour" and j["pay"]["currency"] == "USD" and j["pay"]["max"]]
     updated = feed["updated"]
@@ -136,7 +169,7 @@ def build(root, site, base, rows, feed, fields, replace_once):
 </section>
 <section class="block" id="by-location">
 <h2>Does pay depend on where you live?</h2>
-<p>It can. Some platforms pay different rates in different countries, and the top of a wide range may be the US rate only. This compares roles by who the listing says can apply.</p>
+<p>It can. Some platforms pay different rates in different countries, and the top of a wide range may be the US rate only. This compares roles by who the listing says can apply. <a href="/jobs/outside-us/">See the roles open outside the US</a>.</p>
 {elig_t}
 </section>
 <section class="block" id="top-roles">
@@ -162,34 +195,8 @@ def build(root, site, base, rows, feed, fields, replace_once):
 {signup}
 </main>"""
 
-    esc = html.escape
-    page = base
-    page = replace_once(page, r"<title>.*?</title>", f"<title>{esc(title)}</title>")
-    for attr, val in (('name="description"', desc), ('property="og:description"', desc), ('property="og:title"', title), ('property="og:url"', url)):
-        page = replace_once(page, rf'<meta {attr} content="[^"]*">', f'<meta {attr} content="{esc(val)}">')
-    page = replace_once(page, r'<meta property="og:type" content="[^"]*">', '<meta property="og:type" content="article">')
-    page = replace_once(page, r'<link rel="canonical" href="[^"]*">', f'<link rel="canonical" href="{url}">')
-    graph = {"@context": "https://schema.org", "@graph": [
-        {"@type": "Article", "@id": url + "#article", "url": url, "headline": title, "description": desc,
-         "datePublished": "2026-12-26", "dateModified": updated, "inLanguage": "en", "image": f"{site}/og-image.png",
-         "author": {"@type": "Person", "name": "Samantha Havas", "url": "https://samhavas.com/",
-                    "sameAs": ["https://samhavas.com/", "https://www.linkedin.com/in/samanthahavas/"]}},
-        {"@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": "Home", "item": site + "/"},
-            {"@type": "ListItem", "position": 2, "name": "Pay", "item": url}]}]}
-    page = replace_once(page, r'<script type="application/ld\+json">.*?</script>',
-                        f'<script type="application/ld+json">{json.dumps(graph, ensure_ascii=False)}</script>', re.S)
-    page = page.replace("</style>", CSS + "</style>", 1)
+    page = shell(base, replace_once, site, title, desc, url, "Pay", updated, CSS, main)
     page = page.replace('<a href="/jobs/" aria-current="page">Jobs</a>', '<a href="/jobs/">Jobs</a>', 1)
     page = page.replace('<a href="/pay/">Pay</a>', '<a href="/pay/" aria-current="page">Pay</a>', 1)
-    page = replace_once(page, r"<main>.*?</main>", main, re.S)
-    # The sort and filter script needs the jobs page's controls.
-    page = replace_once(page, r"<script>\n/\* Rows are already in the HTML.*?</script>\n", "", re.S)
-    out = root / "pay" / "index.html"
-    out.parent.mkdir(exist_ok=True)
-    out.write_text(page)
-
-    sm_path = root / "sitemap.xml"
-    sm = re.sub(rf"\n  <url><loc>{re.escape(url)}</loc>.*?</url>", "", sm_path.read_text())
-    sm_path.write_text(sm.replace("\n</urlset>", f"\n  <url><loc>{url}</loc><lastmod>{updated}</lastmod></url>\n</urlset>"))
+    save(root, "pay", page, url, updated)
     print(f"pay page: {every['n']} hourly roles, typical {span(every['lo'], every['hi'])}")
