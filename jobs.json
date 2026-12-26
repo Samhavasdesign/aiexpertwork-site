@@ -4,7 +4,7 @@
   "url": "https://aiexpertwork.com/jobs/",
   "feed_url": "https://aiexpertwork.com/jobs.json",
   "updated": "2026-12-26",
-  "count": 66,
+  "count": 59,
   "curator": {
     "name": "Samantha Havas",
     "url": "https://samhavas.com/"
@@ -27,25 +27,25 @@
       "slug": "graphic-design",
       "name": "Graphic & brand design",
       "url": "https://aiexpertwork.com/jobs/graphic-design/",
-      "count": 28
+      "count": 26
     },
     {
       "slug": "video-editing",
       "name": "Video & film",
       "url": "https://aiexpertwork.com/jobs/video-editing/",
-      "count": 11
+      "count": 10
     },
     {
       "slug": "motion-design",
       "name": "Motion & animation",
       "url": "https://aiexpertwork.com/jobs/motion-design/",
-      "count": 11
+      "count": 10
     },
     {
       "slug": "3d",
       "name": "3D",
       "url": "https://aiexpertwork.com/jobs/3d/",
-      "count": 16
+      "count": 14
     },
     {
       "slug": "photography",
@@ -827,52 +827,6 @@
       "apply_url": "https://experts.afterquery.com/apply/ui-ux-designer-expert?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2"
     },
     {
-      "id": "braintrust-architectural-interior-visualization-specialist-ai-training",
-      "title": "Architectural & Interior Visualization Specialist - AI Training",
-      "platform": "Braintrust",
-      "summary": "plan-to-render tasks and floor plan reviews for Google DeepMind (US only, 5+ yrs)",
-      "pay": {
-        "text": "$55–$85/hr",
-        "currency": "USD",
-        "min": 55,
-        "max": 85,
-        "unit": "hour"
-      },
-      "who_can_apply": "US only",
-      "open_outside_us": false,
-      "work_type": "20–39 hrs/wk",
-      "posted": "2026-12-01",
-      "fields": [
-        "3d"
-      ],
-      "remote": true,
-      "posting_url": "https://app.usebraintrust.com/jobs/19242?ref=samantha1362",
-      "apply_url": "https://app.usebraintrust.com/r/samantha1362/"
-    },
-    {
-      "id": "braintrust-3d-product-visualization-artist-blender-cad-ai-training",
-      "title": "3D Product Visualization Artist – Blender + CAD - AI Training",
-      "platform": "Braintrust",
-      "summary": "creating and reviewing photorealistic product visuals for Google DeepMind (US only, 5+ yrs)",
-      "pay": {
-        "text": "$55–$85/hr",
-        "currency": "USD",
-        "min": 55,
-        "max": 85,
-        "unit": "hour"
-      },
-      "who_can_apply": "US only",
-      "open_outside_us": false,
-      "work_type": "20 hrs/wk",
-      "posted": "2026-12-01",
-      "fields": [
-        "3d"
-      ],
-      "remote": true,
-      "posting_url": "https://app.usebraintrust.com/jobs/19240?ref=samantha1362",
-      "apply_url": "https://app.usebraintrust.com/r/samantha1362/"
-    },
-    {
       "id": "begun-creative-director-art-director",
       "title": "Creative Director / Art Director",
       "platform": "Begun",
@@ -1014,27 +968,6 @@
       "apply_url": "https://www.alignerr.com/jobs/61ea2734-6f35-409a-a6ba-c3ecb3c6f01a"
     },
     {
-      "id": "braintrust-music-producer-audio-post-specialist-ai-training",
-      "title": "Music Producer & Audio Post Specialist - AI Training",
-      "platform": "Braintrust",
-      "summary": "multi-stem music, voiceover and sound effects tasks for Google DeepMind (US only, 5+ yrs)",
-      "pay": {
-        "text": "$55–$80/hr",
-        "currency": "USD",
-        "min": 55,
-        "max": 80,
-        "unit": "hour"
-      },
-      "who_can_apply": "US only",
-      "open_outside_us": false,
-      "work_type": "20–39 hrs/wk",
-      "posted": "2026-12-01",
-      "fields": [],
-      "remote": true,
-      "posting_url": "https://app.usebraintrust.com/jobs/19243?ref=samantha1362",
-      "apply_url": "https://app.usebraintrust.com/r/samantha1362/"
-    },
-    {
       "id": "micro1-creative-professional-domain-expert",
       "title": "Creative Professional (Domain Expert)",
       "platform": "micro1",
@@ -1152,98 +1085,6 @@
       "remote": true,
       "posting_url": "https://experts.afterquery.com/apply/graphic-designer-expert?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2",
       "apply_url": "https://experts.afterquery.com/apply/graphic-designer-expert?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2"
-    },
-    {
-      "id": "braintrust-editorial-deck-document-designer-ai-training",
-      "title": "Editorial, Deck & Document Designer - AI Training",
-      "platform": "Braintrust",
-      "summary": "editorial, presentation and document design for Google DeepMind (US only, 5+ yrs)",
-      "pay": {
-        "text": "$40–$52/hr",
-        "currency": "USD",
-        "min": 40,
-        "max": 52,
-        "unit": "hour"
-      },
-      "who_can_apply": "US only",
-      "open_outside_us": false,
-      "work_type": "20–39 hrs/wk",
-      "posted": "2026-12-01",
-      "fields": [
-        "graphic-design"
-      ],
-      "remote": true,
-      "posting_url": "https://app.usebraintrust.com/jobs/19241?ref=samantha1362",
-      "apply_url": "https://app.usebraintrust.com/r/samantha1362/"
-    },
-    {
-      "id": "braintrust-brand-advertising-art-director",
-      "title": "Brand & Advertising Art Director",
-      "platform": "Braintrust",
-      "summary": "creating brand and ad references and judging AI-made designs for Google DeepMind (US only, 5+ yrs)",
-      "pay": {
-        "text": "$30–$52/hr",
-        "currency": "USD",
-        "min": 30,
-        "max": 52,
-        "unit": "hour"
-      },
-      "who_can_apply": "US only",
-      "open_outside_us": false,
-      "work_type": "20 hrs/wk",
-      "posted": "2026-12-01",
-      "fields": [
-        "graphic-design"
-      ],
-      "remote": true,
-      "posting_url": "https://app.usebraintrust.com/jobs/19238?ref=samantha1362",
-      "apply_url": "https://app.usebraintrust.com/r/samantha1362/"
-    },
-    {
-      "id": "braintrust-motion-designer-creative-technologist",
-      "title": "Motion Designer / Creative Technologist",
-      "platform": "Braintrust",
-      "summary": "animated ads and code-driven motion graphics for Google DeepMind (US only, 5+ yrs)",
-      "pay": {
-        "text": "$30–$52/hr",
-        "currency": "USD",
-        "min": 30,
-        "max": 52,
-        "unit": "hour"
-      },
-      "who_can_apply": "US only",
-      "open_outside_us": false,
-      "work_type": "39 hrs/wk",
-      "posted": "2026-12-01",
-      "fields": [
-        "motion-design"
-      ],
-      "remote": true,
-      "posting_url": "https://app.usebraintrust.com/jobs/19237?ref=samantha1362",
-      "apply_url": "https://app.usebraintrust.com/r/samantha1362/"
-    },
-    {
-      "id": "braintrust-commercial-video-editor-post-lead",
-      "title": "Commercial Video Editor & Post Lead",
-      "platform": "Braintrust",
-      "summary": "reference ad edits, pacing and continuity work for Google DeepMind (US only, 5+ yrs)",
-      "pay": {
-        "text": "$30–$52/hr",
-        "currency": "USD",
-        "min": 30,
-        "max": 52,
-        "unit": "hour"
-      },
-      "who_can_apply": "US only",
-      "open_outside_us": false,
-      "work_type": "20 hrs/wk",
-      "posted": "2026-12-01",
-      "fields": [
-        "video-editing"
-      ],
-      "remote": true,
-      "posting_url": "https://app.usebraintrust.com/jobs/19236?ref=samantha1362",
-      "apply_url": "https://app.usebraintrust.com/r/samantha1362/"
     },
     {
       "id": "sme-careers-senior-video-editor",
