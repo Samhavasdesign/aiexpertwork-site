@@ -283,6 +283,27 @@ a.apply:hover::after { transform: translateX(3px); }
 .crumbs [aria-current] { color: var(--ink); }
 .intro { max-width: 46em; }
 .intro a { color: var(--select); font-weight: 600; }
+/* Email signup between the roles and the FAQ (same form as the homepage) */
+.cta { margin-top: 40px; background: var(--sheet); border: 1px solid var(--rule); border-radius: 16px; padding: 32px; display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: center; }
+.cta > * { min-width: 0; }
+.cta h2 { font-size: clamp(24px, 3.4vw, 30px); margin-top: 10px; }
+.cta .sub { color: var(--muted); margin: 12px 0 0; }
+.signup { display: flex; flex-direction: column; gap: 10px; max-width: 480px; }
+.signup .row { display: flex; gap: 8px; flex-wrap: wrap; }
+.signup input {
+  flex: 1 1 200px; min-width: 0; font: inherit; font-size: 16px; padding: 13px 14px; scroll-margin-top: 160px;
+  border: 1.5px solid var(--rule); border-radius: 8px; background: var(--sheet); color: var(--ink);
+}
+.signup input:focus { border-color: var(--select); outline: none; }
+.signup button {
+  font: inherit; font-weight: 600; font-size: 16px; padding: 13px 20px; border: 0; border-radius: 8px;
+  background: var(--select); color: var(--on-accent); cursor: pointer; box-shadow: 0 6px 16px -8px var(--select);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+}
+.signup button:hover { filter: brightness(1.08); transform: translateY(-1px); box-shadow: 0 10px 22px -10px var(--select); }
+.signup button:active { transform: translateY(0); box-shadow: none; }
+.signup .msg { font-size: 14px; color: var(--pass); font-weight: 500; margin: 0; }
+@media (max-width: 720px) { .cta { grid-template-columns: 1fr; gap: 20px; padding: 24px 20px; } }
 .info { padding-block: 40px 0; max-width: 46em; }
 .info h2 { font-size: clamp(24px, 3.4vw, 30px); margin-bottom: 18px; }
 details { border-bottom: 1px solid var(--rule); padding-block: 18px; }
@@ -331,7 +352,7 @@ window.visitSource = (function () {
       <a href="/#hiring">Getting hired</a>
       <a href="/#pay">Pay</a>
       <a href="/#faq">FAQ</a>
-      <a class="nav-subscribe" href="/#email-top">Subscribe</a>
+      <a class="nav-subscribe" href="#email-jobs">Subscribe</a>
     </nav>
   </div>
 </header>
@@ -396,6 +417,21 @@ window.visitSource = (function () {
 <td class="a"><a class="apply" href="https://jobs.micro1.ai/post/5d87f34f-80f5-40c9-bceb-031d2c881d82?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&amp;utm_source=referral&amp;utm_medium=share&amp;utm_campaign=job_referral" rel="sponsored noopener" target="_blank">Apply<span class="sr-only"> to Photographer</span></a></td></tr>
 </tbody></table>
 </div>
+<section class="cta" id="signup" aria-labelledby="signup-h">
+<div>
+<p class="label">New design roles, by email</p>
+<h2 id="signup-h">Hear about the next role first</h2>
+<p class="sub">One email a week, plus a heads-up when a high-paying role opens. Unsubscribe any time.</p>
+</div>
+<form class="signup" id="signup-jobs" novalidate>
+<label class="label" for="email-jobs">Your email</label>
+<div class="row">
+<input id="email-jobs" type="email" name="email" placeholder="you@studio.com" autocomplete="email" required>
+<button type="submit">Get the alerts</button>
+</div>
+<p class="msg" role="status" hidden></p>
+</form>
+</section>
 <section class="info" aria-labelledby="faq-h">
 <h2 id="faq-h">Questions about these roles</h2>
 <details><summary>How often is this list updated?</summary><p>The date at the top of the page shows when the roles were last checked. Good roles can fill within days, so if one has closed by the time you click through, check the next one down rather than giving up.</p></details>
@@ -511,6 +547,54 @@ window.visitSource = (function () {
   });
   desktop.addEventListener("change", function () { if (desktop.matches) setOpen(false, false); });
 })();
+</script>
+<script>
+/* Signup: posts to a Kit (ConvertKit) form. Set KIT_FORM_ID to your form's numeric ID
+   (Kit > Grow > Landing Pages & Forms > your form; it's the number in the embed code). */
+var KIT_FORM_ID = '10033471';
+var KIT_ENDPOINT = 'https://app.kit.com/forms/' + KIT_FORM_ID + '/subscriptions';
+function showMsg(msg, text, color) {
+  msg.hidden = false;
+  msg.style.color = color;
+  msg.textContent = text;
+}
+function handleSignup(form) {
+  const input = form.querySelector('input[type="email"]');
+  const button = form.querySelector('button[type="submit"]');
+  const msg = form.querySelector('.msg');
+  const email = input.value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    showMsg(msg, 'Enter a valid email address, like you@studio.com.', 'var(--flag)');
+    input.focus();
+    return;
+  }
+  if (!KIT_FORM_ID) {
+    showMsg(msg, 'Preview only: this form isn\u2019t connected to an email service yet.', 'var(--muted)');
+    return;
+  }
+  const data = new FormData();
+  data.append('email_address', email);
+  button.disabled = true;
+  showMsg(msg, 'Signing you up\u2026', 'var(--muted)');
+  fetch(KIT_ENDPOINT, { method: 'POST', body: data, headers: { Accept: 'application/json' } })
+    .then(function (res) { return res.json().catch(function () { return {}; }).then(function (j) { return { ok: res.ok, body: j }; }); })
+    .then(function (r) {
+      if (r.ok && r.body.status !== 'error') {
+        form.reset();
+        if (window.va) window.va('event', { name: 'signup', data: { form: form.id, source: window.visitSource || 'unknown' } });
+        showMsg(msg, 'You\u2019re in. Check your inbox to confirm your email.', 'var(--pass)');
+      } else {
+        showMsg(msg, 'That didn\u2019t go through. Please try again in a moment.', 'var(--flag)');
+      }
+    })
+    .catch(function () {
+      showMsg(msg, 'Network error. Please check your connection and try again.', 'var(--flag)');
+    })
+    .then(function () { button.disabled = false; });
+}
+document.querySelectorAll('form.signup').forEach(function (f) {
+  f.addEventListener('submit', function (e) { e.preventDefault(); handleSignup(f); });
+});
 </script>
 <script>
 /* Analytics events (Vercel Web Analytics): outbound Apply / role clicks, by platform and role. */
