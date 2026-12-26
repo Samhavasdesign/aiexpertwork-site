@@ -4,7 +4,7 @@
   "url": "https://aiexpertwork.com/jobs/",
   "feed_url": "https://aiexpertwork.com/jobs.json",
   "updated": "2026-12-26",
-  "count": 85,
+  "count": 76,
   "curator": {
     "name": "Samantha Havas",
     "url": "https://samhavas.com/"
@@ -21,37 +21,37 @@
       "slug": "ux-design",
       "name": "UX & product design",
       "url": "https://aiexpertwork.com/jobs/ux-design/",
-      "count": 16
+      "count": 15
     },
     {
       "slug": "graphic-design",
       "name": "Graphic & brand design",
       "url": "https://aiexpertwork.com/jobs/graphic-design/",
-      "count": 35
+      "count": 32
     },
     {
       "slug": "video-editing",
       "name": "Video & film",
       "url": "https://aiexpertwork.com/jobs/video-editing/",
-      "count": 18
+      "count": 15
     },
     {
       "slug": "motion-design",
       "name": "Motion & animation",
       "url": "https://aiexpertwork.com/jobs/motion-design/",
-      "count": 13
+      "count": 11
     },
     {
       "slug": "3d",
       "name": "3D",
       "url": "https://aiexpertwork.com/jobs/3d/",
-      "count": 19
+      "count": 17
     },
     {
       "slug": "photography",
       "name": "Photography",
       "url": "https://aiexpertwork.com/jobs/photography/",
-      "count": 12
+      "count": 11
     }
   ],
   "jobs": [
@@ -407,29 +407,6 @@
       "apply_url": "https://experts.afterquery.com/apply/creative-technologist-audio-design?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2"
     },
     {
-      "id": "ixo-product-designer",
-      "title": "Product Designer",
-      "platform": "IXO",
-      "summary": "building Figma exercises and critiquing AI-generated interfaces (2+ yrs)",
-      "pay": {
-        "text": "$63–$126/hr",
-        "currency": "USD",
-        "min": 63,
-        "max": 126,
-        "unit": "hour"
-      },
-      "who_can_apply": "Not listed",
-      "open_outside_us": true,
-      "work_type": "10+ hrs/wk",
-      "posted": "2026-09-22",
-      "fields": [
-        "ux-design"
-      ],
-      "remote": true,
-      "posting_url": "https://ixotalent.com/opportunities/shipped-product-ui-figma-benchmark-designer",
-      "apply_url": "https://ixotalent.com/opportunities/shipped-product-ui-figma-benchmark-designer"
-    },
-    {
       "id": "dataannotation-designer-ai-training",
       "title": "Designer – AI Training",
       "platform": "DataAnnotation",
@@ -781,53 +758,6 @@
       "apply_url": "https://experts.risedatalabs.com/jobs/product-ux%2Fui-design-expert-%E2%80%94-ai-training-evaluation-60bbs"
     },
     {
-      "id": "ixo-visual-art-curator",
-      "title": "Visual Art Curator",
-      "platform": "IXO",
-      "summary": "picking the strongest images and explaining why",
-      "pay": {
-        "text": "$23–$111/hr",
-        "currency": "USD",
-        "min": 23,
-        "max": 111,
-        "unit": "hour"
-      },
-      "who_can_apply": "Not listed",
-      "open_outside_us": true,
-      "work_type": "Contract",
-      "posted": "2026-10-06",
-      "fields": [
-        "graphic-design",
-        "photography"
-      ],
-      "remote": true,
-      "posting_url": "https://ixotalent.com/opportunities/visual-art-aesthetic-evaluation-specialist",
-      "apply_url": "https://ixotalent.com/opportunities/visual-art-aesthetic-evaluation-specialist"
-    },
-    {
-      "id": "ixo-graphic-designer",
-      "title": "Graphic Designer",
-      "platform": "IXO",
-      "summary": "creating and annotating layouts to test AI on type, brand and structure",
-      "pay": {
-        "text": "$21–$111/hr",
-        "currency": "USD",
-        "min": 21,
-        "max": 111,
-        "unit": "hour"
-      },
-      "who_can_apply": "Not listed",
-      "open_outside_us": true,
-      "work_type": "Contract",
-      "posted": "2026-09-22",
-      "fields": [
-        "graphic-design"
-      ],
-      "remote": true,
-      "posting_url": "https://ixotalent.com/opportunities/brand-typography-layout-benchmark-designer",
-      "apply_url": "https://ixotalent.com/opportunities/brand-typography-layout-benchmark-designer"
-    },
-    {
       "id": "mercor-senior-3d-creative-technologist-real-time-3d-and-web",
       "title": "Senior 3D Creative Technologist (Real-time 3D and Web)",
       "platform": "Mercor",
@@ -1050,29 +980,6 @@
       }
     },
     {
-      "id": "ixo-video-editing-expert",
-      "title": "Video Editing Expert",
-      "platform": "IXO",
-      "summary": "building editing exercises and judging AI-made video for pacing and continuity (2+ yrs)",
-      "pay": {
-        "text": "$53–$95/hr",
-        "currency": "USD",
-        "min": 53,
-        "max": 95,
-        "unit": "hour"
-      },
-      "who_can_apply": "Not listed",
-      "open_outside_us": true,
-      "work_type": "10+ hrs/wk",
-      "posted": "2026-10-08",
-      "fields": [
-        "video-editing"
-      ],
-      "remote": true,
-      "posting_url": "https://ixotalent.com/opportunities/video-editing-expert",
-      "apply_url": "https://ixotalent.com/opportunities/video-editing-expert"
-    },
-    {
       "id": "ypai-3d-technical-artist",
       "title": "3D Technical Artist",
       "platform": "YPAI",
@@ -1170,29 +1077,6 @@
       "remote": true,
       "posting_url": "https://app.usebraintrust.com/jobs/19240?ref=samantha1362",
       "apply_url": "https://app.usebraintrust.com/r/samantha1362/"
-    },
-    {
-      "id": "ixo-video-editor",
-      "title": "Video Editor",
-      "platform": "IXO",
-      "summary": "segmenting and labeling footage in Premiere Pro, Resolve, Final Cut or Avid",
-      "pay": {
-        "text": "$16–$84/hr",
-        "currency": "USD",
-        "min": 16,
-        "max": 84,
-        "unit": "hour"
-      },
-      "who_can_apply": "Not listed",
-      "open_outside_us": true,
-      "work_type": "Contract",
-      "posted": "2026-09-22",
-      "fields": [
-        "video-editing"
-      ],
-      "remote": true,
-      "posting_url": "https://ixotalent.com/opportunities/avid-media-composer-video-data-annotation-specialist",
-      "apply_url": "https://ixotalent.com/opportunities/avid-media-composer-video-data-annotation-specialist"
     },
     {
       "id": "begun-creative-director-art-director",
@@ -1497,29 +1381,6 @@
       "remote": true,
       "posting_url": "https://experts.afterquery.com/apply/graphic-designer-expert?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2",
       "apply_url": "https://experts.afterquery.com/apply/graphic-designer-expert?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2"
-    },
-    {
-      "id": "ixo-powerpoint-design-specialist",
-      "title": "PowerPoint Design Specialist",
-      "platform": "IXO",
-      "summary": "writing and reviewing slide layout, chart and animation exercises",
-      "pay": {
-        "text": "$53/hr",
-        "currency": "USD",
-        "min": 53,
-        "max": 53,
-        "unit": "hour"
-      },
-      "who_can_apply": "Not listed",
-      "open_outside_us": true,
-      "work_type": "Contract",
-      "posted": "2026-09-22",
-      "fields": [
-        "graphic-design"
-      ],
-      "remote": true,
-      "posting_url": "https://ixotalent.com/opportunities/office-document-and-presentation-evaluator",
-      "apply_url": "https://ixotalent.com/opportunities/office-document-and-presentation-evaluator"
     },
     {
       "id": "braintrust-editorial-deck-document-designer-ai-training",
@@ -2000,54 +1861,6 @@
       }
     },
     {
-      "id": "ixo-cgi-video-editor",
-      "title": "CGI Video Editor",
-      "platform": "IXO",
-      "summary": "editing animation and robotics footage for AI training (degree required)",
-      "pay": {
-        "text": "$23–$37/hr",
-        "currency": "USD",
-        "min": 23,
-        "max": 37,
-        "unit": "hour"
-      },
-      "who_can_apply": "Not listed",
-      "open_outside_us": true,
-      "work_type": "Contract",
-      "posted": "2026-10-08",
-      "fields": [
-        "video-editing",
-        "motion-design"
-      ],
-      "remote": true,
-      "posting_url": "https://ixotalent.com/opportunities/cgi-video-editor",
-      "apply_url": "https://ixotalent.com/opportunities/cgi-video-editor"
-    },
-    {
-      "id": "ixo-3d-animator-and-cgi-artist",
-      "title": "3D Animator and CGI Artist",
-      "platform": "IXO",
-      "summary": "animating characters and labeling motion, rigging and effects",
-      "pay": {
-        "text": "$23–$37/hr",
-        "currency": "USD",
-        "min": 23,
-        "max": 37,
-        "unit": "hour"
-      },
-      "who_can_apply": "Not listed",
-      "open_outside_us": true,
-      "work_type": "Contract",
-      "posted": "2026-09-22",
-      "fields": [
-        "3d",
-        "motion-design"
-      ],
-      "remote": true,
-      "posting_url": "https://ixotalent.com/opportunities/3d-character-motion-annotation-contributor",
-      "apply_url": "https://ixotalent.com/opportunities/3d-character-motion-annotation-contributor"
-    },
-    {
       "id": "micro1-video-annotation",
       "title": "Video Annotation",
       "platform": "micro1",
@@ -2069,29 +1882,6 @@
       "remote": true,
       "posting_url": "https://jobs.micro1.ai/post/b3160bd4-f048-4273-9ad0-066d0f53801c?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
       "apply_url": "https://jobs.micro1.ai/post/b3160bd4-f048-4273-9ad0-066d0f53801c?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "id": "ixo-blender-artist",
-      "title": "Blender Artist",
-      "platform": "IXO",
-      "summary": "building and documenting 3D assets (1–3 yrs; fee agreed before work starts)",
-      "pay": {
-        "text": "Per project",
-        "currency": "USD",
-        "min": null,
-        "max": null,
-        "unit": "project"
-      },
-      "who_can_apply": "Not listed",
-      "open_outside_us": true,
-      "work_type": "10–20 hrs/wk",
-      "posted": "2026-09-22",
-      "fields": [
-        "3d"
-      ],
-      "remote": true,
-      "posting_url": "https://ixotalent.com/opportunities/blender-asset-scene-production-specialist",
-      "apply_url": "https://ixotalent.com/opportunities/blender-asset-scene-production-specialist"
     }
   ]
 }
