@@ -187,7 +187,11 @@ def job_entry(row):
     apply_url = html.unescape(re.search(r'<a class="apply" href="([^"]+)"', row).group(1))
     # Differs from apply_url where Apply opens a platform's referral sign-up page.
     posting_url = html.unescape(re.search(r'<a class="role-link" href="([^"]+)"', row).group(1))
-    return {
+    # Rows with a separate application page per region list them under the summary.
+    reg_m = re.search(r'<span class="regions">(.*?)</span>', row, re.S)
+    region_urls = {text(name): html.unescape(url) for url, name in
+                   re.findall(r'<a href="([^"]+)"[^>]*>(.*?)</a>', reg_m.group(1))} if reg_m else {}
+    entry = {
         "id": slugify(f"{platform} {title}"),
         "title": title,
         "platform": platform,
@@ -202,6 +206,10 @@ def job_entry(row):
         "posting_url": posting_url,
         "apply_url": apply_url,
     }
+    if region_urls:
+        # apply_url covers the US and Canada; these cover everywhere else.
+        entry["region_apply_urls"] = region_urls
+    return entry
 
 
 def job_feed(page, rows, counts, updated):

@@ -4,7 +4,7 @@
   "url": "https://aiexpertwork.com/jobs/",
   "feed_url": "https://aiexpertwork.com/jobs.json",
   "updated": "2026-12-26",
-  "count": 82,
+  "count": 85,
   "curator": {
     "name": "Samantha Havas",
     "url": "https://samhavas.com/"
@@ -33,19 +33,19 @@
       "slug": "video-editing",
       "name": "Video & film",
       "url": "https://aiexpertwork.com/jobs/video-editing/",
-      "count": 15
+      "count": 18
     },
     {
       "slug": "motion-design",
       "name": "Motion & animation",
       "url": "https://aiexpertwork.com/jobs/motion-design/",
-      "count": 12
+      "count": 13
     },
     {
       "slug": "3d",
       "name": "3D",
       "url": "https://aiexpertwork.com/jobs/3d/",
-      "count": 18
+      "count": 19
     },
     {
       "slug": "photography",
@@ -733,6 +733,31 @@
       "apply_url": "https://work.mercor.com/jobs/list_AAABoa1sLA0lq8iNfmRFUqbI/music-producer-audio-post-specialist-ai-evaluation?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
     },
     {
+      "id": "micro1-media-programmer-audio-video-graphics-3d",
+      "title": "Media Programmer (Audio, Video, Graphics & 3D)",
+      "platform": "micro1",
+      "summary": "writing scripts, plugins and checks for media workflows; needs coding experience, not just creative software (15+ hrs/wk; paid per accepted task)",
+      "pay": {
+        "text": "$60–$120/hr",
+        "currency": "USD",
+        "min": 60,
+        "max": 120,
+        "unit": "hour"
+      },
+      "who_can_apply": "Most countries",
+      "open_outside_us": true,
+      "work_type": "Contract",
+      "posted": "2026-12-11",
+      "fields": [
+        "3d",
+        "motion-design",
+        "video-editing"
+      ],
+      "remote": true,
+      "posting_url": "https://jobs.micro1.ai/post/2fb3f266-b5b2-4faa-aafa-c8adca096373?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
+      "apply_url": "https://jobs.micro1.ai/post/2fb3f266-b5b2-4faa-aafa-c8adca096373?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
       "id": "rise-data-labs-product-ux-ui-design-expert",
       "title": "Product & UX/UI Design Expert",
       "platform": "Rise Data Labs",
@@ -876,7 +901,7 @@
       "id": "ypai-photo-editor-or-retoucher",
       "title": "Photo Editor or Retoucher",
       "platform": "YPAI",
-      "summary": "checking AI-made and AI-edited images for skin, edges, masks and color (US and Canada; rate varies by project)",
+      "summary": "checking AI-made and AI-edited images for skin, edges, masks and color (144 countries; rate varies by project)",
       "pay": {
         "text": "$48–$100/hr",
         "currency": "USD",
@@ -884,7 +909,7 @@
         "max": 100,
         "unit": "hour"
       },
-      "who_can_apply": "Regional",
+      "who_can_apply": "Most countries",
       "open_outside_us": true,
       "work_type": "Freelance",
       "posted": "2026-12-20",
@@ -893,13 +918,20 @@
       ],
       "remote": true,
       "posting_url": "https://freelancer.ypai.ai/jobs/openings/photo-editor-retoucher-ai-training-north-america?via=BBJQC9PC",
-      "apply_url": "https://freelancer.ypai.ai/jobs/openings/photo-editor-retoucher-ai-training-north-america?via=BBJQC9PC"
+      "apply_url": "https://freelancer.ypai.ai/jobs/openings/photo-editor-retoucher-ai-training-north-america?via=BBJQC9PC",
+      "region_apply_urls": {
+        "Europe": "https://freelancer.ypai.ai/jobs/openings/photo-editor-retoucher-ai-training-europe?via=BBJQC9PC",
+        "Asia-Pacific": "https://freelancer.ypai.ai/jobs/openings/photo-editor-retoucher-ai-training-asia-pacific?via=BBJQC9PC",
+        "Latin America": "https://freelancer.ypai.ai/jobs/openings/photo-editor-retoucher-ai-training-latin-america?via=BBJQC9PC",
+        "Middle East & Africa": "https://freelancer.ypai.ai/jobs/openings/photo-editor-retoucher-ai-training-middle-east-africa?via=BBJQC9PC",
+        "Eastern Europe & Central Asia": "https://freelancer.ypai.ai/jobs/openings/photo-editor-retoucher-ai-training-eastern-europe-central-asia?via=BBJQC9PC"
+      }
     },
     {
       "id": "ypai-photographer-or-cinematographer",
       "title": "Photographer or Cinematographer",
       "platform": "YPAI",
-      "summary": "judging AI-made photos and film stills on light, lens and composition (US and Canada; rate varies by project)",
+      "summary": "judging AI-made photos and film stills on light, lens and composition (144 countries; rate varies by project)",
       "pay": {
         "text": "$48–$100/hr",
         "currency": "USD",
@@ -907,7 +939,7 @@
         "max": 100,
         "unit": "hour"
       },
-      "who_can_apply": "Regional",
+      "who_can_apply": "Most countries",
       "open_outside_us": true,
       "work_type": "Freelance",
       "posted": "2026-12-20",
@@ -917,13 +949,20 @@
       ],
       "remote": true,
       "posting_url": "https://freelancer.ypai.ai/jobs/openings/photographer-cinematographer-ai-training-north-america?via=BBJQC9PC",
-      "apply_url": "https://freelancer.ypai.ai/jobs/openings/photographer-cinematographer-ai-training-north-america?via=BBJQC9PC"
+      "apply_url": "https://freelancer.ypai.ai/jobs/openings/photographer-cinematographer-ai-training-north-america?via=BBJQC9PC",
+      "region_apply_urls": {
+        "Europe": "https://freelancer.ypai.ai/jobs/openings/photographer-cinematographer-ai-training-europe?via=BBJQC9PC",
+        "Asia-Pacific": "https://freelancer.ypai.ai/jobs/openings/photographer-cinematographer-ai-training-asia-pacific?via=BBJQC9PC",
+        "Latin America": "https://freelancer.ypai.ai/jobs/openings/photographer-cinematographer-ai-training-latin-america?via=BBJQC9PC",
+        "Middle East & Africa": "https://freelancer.ypai.ai/jobs/openings/photographer-cinematographer-ai-training-middle-east-africa?via=BBJQC9PC",
+        "Eastern Europe & Central Asia": "https://freelancer.ypai.ai/jobs/openings/photographer-cinematographer-ai-training-eastern-europe-central-asia?via=BBJQC9PC"
+      }
     },
     {
       "id": "ypai-set-or-production-designer",
       "title": "Set or Production Designer",
       "platform": "YPAI",
-      "summary": "reviewing AI-made sets and environments for space, period and materials (US and Canada; rate varies by project)",
+      "summary": "reviewing AI-made sets and environments for space, period and materials (144 countries; rate varies by project)",
       "pay": {
         "text": "$48–$100/hr",
         "currency": "USD",
@@ -931,7 +970,7 @@
         "max": 100,
         "unit": "hour"
       },
-      "who_can_apply": "Regional",
+      "who_can_apply": "Most countries",
       "open_outside_us": true,
       "work_type": "Freelance",
       "posted": "2026-12-20",
@@ -940,13 +979,20 @@
       ],
       "remote": true,
       "posting_url": "https://freelancer.ypai.ai/jobs/openings/set-production-designer-ai-training-north-america?via=BBJQC9PC",
-      "apply_url": "https://freelancer.ypai.ai/jobs/openings/set-production-designer-ai-training-north-america?via=BBJQC9PC"
+      "apply_url": "https://freelancer.ypai.ai/jobs/openings/set-production-designer-ai-training-north-america?via=BBJQC9PC",
+      "region_apply_urls": {
+        "Europe": "https://freelancer.ypai.ai/jobs/openings/set-production-designer-ai-training-europe?via=BBJQC9PC",
+        "Asia-Pacific": "https://freelancer.ypai.ai/jobs/openings/set-production-designer-ai-training-asia-pacific?via=BBJQC9PC",
+        "Latin America": "https://freelancer.ypai.ai/jobs/openings/set-production-designer-ai-training-latin-america?via=BBJQC9PC",
+        "Middle East & Africa": "https://freelancer.ypai.ai/jobs/openings/set-production-designer-ai-training-middle-east-africa?via=BBJQC9PC",
+        "Eastern Europe & Central Asia": "https://freelancer.ypai.ai/jobs/openings/set-production-designer-ai-training-eastern-europe-central-asia?via=BBJQC9PC"
+      }
     },
     {
       "id": "ypai-art-buyer-or-creative-producer",
       "title": "Art Buyer or Creative Producer",
       "platform": "YPAI",
-      "summary": "deciding whether AI-made images are good enough to buy (US and Canada; rate varies by project)",
+      "summary": "deciding whether AI-made images are good enough to buy (144 countries; rate varies by project)",
       "pay": {
         "text": "$48–$100/hr",
         "currency": "USD",
@@ -954,7 +1000,7 @@
         "max": 100,
         "unit": "hour"
       },
-      "who_can_apply": "Regional",
+      "who_can_apply": "Most countries",
       "open_outside_us": true,
       "work_type": "Freelance",
       "posted": "2026-12-19",
@@ -964,13 +1010,20 @@
       ],
       "remote": true,
       "posting_url": "https://freelancer.ypai.ai/jobs/openings/art-buyer-creative-producer-ai-training-north-america?via=BBJQC9PC",
-      "apply_url": "https://freelancer.ypai.ai/jobs/openings/art-buyer-creative-producer-ai-training-north-america?via=BBJQC9PC"
+      "apply_url": "https://freelancer.ypai.ai/jobs/openings/art-buyer-creative-producer-ai-training-north-america?via=BBJQC9PC",
+      "region_apply_urls": {
+        "Europe": "https://freelancer.ypai.ai/jobs/openings/art-buyer-creative-producer-ai-training-europe?via=BBJQC9PC",
+        "Asia-Pacific": "https://freelancer.ypai.ai/jobs/openings/art-buyer-creative-producer-ai-training-asia-pacific?via=BBJQC9PC",
+        "Latin America": "https://freelancer.ypai.ai/jobs/openings/art-buyer-creative-producer-ai-training-latin-america?via=BBJQC9PC",
+        "Middle East & Africa": "https://freelancer.ypai.ai/jobs/openings/art-buyer-creative-producer-ai-training-middle-east-africa?via=BBJQC9PC",
+        "Eastern Europe & Central Asia": "https://freelancer.ypai.ai/jobs/openings/art-buyer-creative-producer-ai-training-eastern-europe-central-asia?via=BBJQC9PC"
+      }
     },
     {
       "id": "ypai-graphic-and-editorial-designer",
       "title": "Graphic and Editorial Designer",
       "platform": "YPAI",
-      "summary": "critiquing AI-made images, layouts and pages on hierarchy, type and grid (US and Canada; rate varies by project)",
+      "summary": "critiquing AI-made images, layouts and pages on hierarchy, type and grid (144 countries; $48–$100 outside the US and Canada)",
       "pay": {
         "text": "$20–$100/hr",
         "currency": "USD",
@@ -978,7 +1031,7 @@
         "max": 100,
         "unit": "hour"
       },
-      "who_can_apply": "Regional",
+      "who_can_apply": "Most countries",
       "open_outside_us": true,
       "work_type": "Freelance",
       "posted": "2026-12-20",
@@ -987,7 +1040,14 @@
       ],
       "remote": true,
       "posting_url": "https://freelancer.ypai.ai/jobs/openings/graphic-editorial-designer-ai-training-north-america?via=BBJQC9PC",
-      "apply_url": "https://freelancer.ypai.ai/jobs/openings/graphic-editorial-designer-ai-training-north-america?via=BBJQC9PC"
+      "apply_url": "https://freelancer.ypai.ai/jobs/openings/graphic-editorial-designer-ai-training-north-america?via=BBJQC9PC",
+      "region_apply_urls": {
+        "Europe": "https://freelancer.ypai.ai/jobs/openings/graphic-editorial-designer-ai-training-europe?via=BBJQC9PC",
+        "Asia-Pacific": "https://freelancer.ypai.ai/jobs/openings/graphic-editorial-designer-ai-training-asia-pacific?via=BBJQC9PC",
+        "Latin America": "https://freelancer.ypai.ai/jobs/openings/graphic-editorial-designer-ai-training-latin-america?via=BBJQC9PC",
+        "Middle East & Africa": "https://freelancer.ypai.ai/jobs/openings/graphic-editorial-designer-ai-training-middle-east-africa?via=BBJQC9PC",
+        "Eastern Europe & Central Asia": "https://freelancer.ypai.ai/jobs/openings/graphic-editorial-designer-ai-training-eastern-europe-central-asia?via=BBJQC9PC"
+      }
     },
     {
       "id": "ixo-video-editing-expert",
@@ -1016,7 +1076,7 @@
       "id": "ypai-3d-technical-artist",
       "title": "3D Technical Artist",
       "platform": "YPAI",
-      "summary": "building clean, correctly scaled 3D assets for AI simulation (US and Canada; rate varies by project)",
+      "summary": "building clean, correctly scaled 3D assets for AI simulation (144 countries; rate varies by project)",
       "pay": {
         "text": "$29–$95/hr",
         "currency": "USD",
@@ -1024,7 +1084,7 @@
         "max": 95,
         "unit": "hour"
       },
-      "who_can_apply": "Regional",
+      "who_can_apply": "Most countries",
       "open_outside_us": true,
       "work_type": "Freelance",
       "posted": "2026-12-19",
@@ -1033,7 +1093,14 @@
       ],
       "remote": true,
       "posting_url": "https://freelancer.ypai.ai/jobs/openings/3d-technical-artist-ai-training-north-america?via=BBJQC9PC",
-      "apply_url": "https://freelancer.ypai.ai/jobs/openings/3d-technical-artist-ai-training-north-america?via=BBJQC9PC"
+      "apply_url": "https://freelancer.ypai.ai/jobs/openings/3d-technical-artist-ai-training-north-america?via=BBJQC9PC",
+      "region_apply_urls": {
+        "Europe": "https://freelancer.ypai.ai/jobs/openings/3d-technical-artist-ai-training-europe?via=BBJQC9PC",
+        "Asia-Pacific": "https://freelancer.ypai.ai/jobs/openings/3d-technical-artist-ai-training-asia-pacific?via=BBJQC9PC",
+        "Latin America": "https://freelancer.ypai.ai/jobs/openings/3d-technical-artist-ai-training-latin-america?via=BBJQC9PC",
+        "Middle East & Africa": "https://freelancer.ypai.ai/jobs/openings/3d-technical-artist-ai-training-middle-east-africa?via=BBJQC9PC",
+        "Eastern Europe & Central Asia": "https://freelancer.ypai.ai/jobs/openings/3d-technical-artist-ai-training-eastern-europe-central-asia?via=BBJQC9PC"
+      }
     },
     {
       "id": "afterquery-ui-ux-designer-expert",
@@ -1616,6 +1683,36 @@
       "apply_url": "https://joinhandshake.com/move-program/referral?referralCode=ABCCF6&utm_source=referral"
     },
     {
+      "id": "ypai-video-editor",
+      "title": "Video Editor",
+      "platform": "YPAI",
+      "summary": "marking pacing, continuity, color and sync faults in AI-made and edited video (144 countries; up to $48 in the US, Canada, Europe and Asia-Pacific, $38 elsewhere)",
+      "pay": {
+        "text": "$10–$48/hr",
+        "currency": "USD",
+        "min": 10,
+        "max": 48,
+        "unit": "hour"
+      },
+      "who_can_apply": "Most countries",
+      "open_outside_us": true,
+      "work_type": "Freelance",
+      "posted": "2026-12-20",
+      "fields": [
+        "video-editing"
+      ],
+      "remote": true,
+      "posting_url": "https://freelancer.ypai.ai/jobs/openings/video-editor-ai-training-north-america?via=BBJQC9PC",
+      "apply_url": "https://freelancer.ypai.ai/jobs/openings/video-editor-ai-training-north-america?via=BBJQC9PC",
+      "region_apply_urls": {
+        "Europe": "https://freelancer.ypai.ai/jobs/openings/video-editor-ai-training-europe?via=BBJQC9PC",
+        "Asia-Pacific": "https://freelancer.ypai.ai/jobs/openings/video-editor-ai-training-asia-pacific?via=BBJQC9PC",
+        "Latin America": "https://freelancer.ypai.ai/jobs/openings/video-editor-ai-training-latin-america?via=BBJQC9PC",
+        "Middle East & Africa": "https://freelancer.ypai.ai/jobs/openings/video-editor-ai-training-middle-east-africa?via=BBJQC9PC",
+        "Eastern Europe & Central Asia": "https://freelancer.ypai.ai/jobs/openings/video-editor-ai-training-eastern-europe-central-asia?via=BBJQC9PC"
+      }
+    },
+    {
       "id": "afterquery-3d-designer-blender-expert",
       "title": "3D Designer/Blender Expert",
       "platform": "AfterQuery",
@@ -1871,6 +1968,36 @@
       "remote": true,
       "posting_url": "https://jobs.micro1.ai/post/90aad87f-d015-470f-bbc4-35844448ab65?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
       "apply_url": "https://jobs.micro1.ai/post/90aad87f-d015-470f-bbc4-35844448ab65?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "id": "ypai-video-producer",
+      "title": "Video Producer",
+      "platform": "YPAI",
+      "summary": "judging AI-made video against its brief and writing briefs, shot lists and scripts (144 countries; rate varies by project)",
+      "pay": {
+        "text": "$19–$38/hr",
+        "currency": "USD",
+        "min": 19,
+        "max": 38,
+        "unit": "hour"
+      },
+      "who_can_apply": "Most countries",
+      "open_outside_us": true,
+      "work_type": "Freelance",
+      "posted": "2026-12-20",
+      "fields": [
+        "video-editing"
+      ],
+      "remote": true,
+      "posting_url": "https://freelancer.ypai.ai/jobs/openings/video-producer-ai-training-north-america?via=BBJQC9PC",
+      "apply_url": "https://freelancer.ypai.ai/jobs/openings/video-producer-ai-training-north-america?via=BBJQC9PC",
+      "region_apply_urls": {
+        "Europe": "https://freelancer.ypai.ai/jobs/openings/video-producer-ai-training-europe?via=BBJQC9PC",
+        "Asia-Pacific": "https://freelancer.ypai.ai/jobs/openings/video-producer-ai-training-asia-pacific?via=BBJQC9PC",
+        "Latin America": "https://freelancer.ypai.ai/jobs/openings/video-producer-ai-training-latin-america?via=BBJQC9PC",
+        "Middle East & Africa": "https://freelancer.ypai.ai/jobs/openings/video-producer-ai-training-middle-east-africa?via=BBJQC9PC",
+        "Eastern Europe & Central Asia": "https://freelancer.ypai.ai/jobs/openings/video-producer-ai-training-eastern-europe-central-asia?via=BBJQC9PC"
+      }
     },
     {
       "id": "ixo-cgi-video-editor",
