@@ -46,8 +46,8 @@ FIELDS = [
         "crumb": "Video & film",
         "title": "Remote AI Training Jobs for Video Editors & Filmmakers",
         "h1": "Remote AI training jobs for video editors and filmmakers",
-        "desc": "{n} open remote AI training jobs for video editors, cinematographers, colorists and VFX artists, judging AI-generated footage and edits. Pay and who can apply for each.",
-        "intro": "AI labs building video models pay editors, cinematographers, colorists and VFX artists to judge generated footage, explain what's wrong with an edit and produce reference work. These are the open remote roles I'm tracking for video and film professionals, with pay and who can apply for each.",
+        "desc": "{n} open remote AI training jobs for video editors, post-production and video production specialists, judging AI-generated footage and edits. Pay and who can apply for each.",
+        "intro": "AI labs building video models pay video editors, post-production and video production specialists to judge generated footage, explain what's wrong with an edit and produce reference work. These are the open remote roles I'm tracking for video and film professionals, with pay and who can apply for each.",
     },
     {
         "slug": "motion-design",

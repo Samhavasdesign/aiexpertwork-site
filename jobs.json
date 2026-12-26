@@ -4,7 +4,7 @@
   "url": "https://aiexpertwork.com/jobs/",
   "feed_url": "https://aiexpertwork.com/jobs.json",
   "updated": "2026-12-26",
-  "count": 30,
+  "count": 40,
   "curator": {
     "name": "Samantha Havas",
     "url": "https://samhavas.com/"
@@ -21,13 +21,13 @@
       "slug": "ux-design",
       "name": "UX & product design",
       "url": "https://aiexpertwork.com/jobs/ux-design/",
-      "count": 5
+      "count": 11
     },
     {
       "slug": "graphic-design",
       "name": "Graphic & brand design",
       "url": "https://aiexpertwork.com/jobs/graphic-design/",
-      "count": 11
+      "count": 19
     },
     {
       "slug": "video-editing",
@@ -39,13 +39,13 @@
       "slug": "motion-design",
       "name": "Motion & animation",
       "url": "https://aiexpertwork.com/jobs/motion-design/",
-      "count": 4
+      "count": 6
     },
     {
       "slug": "3d",
       "name": "3D",
       "url": "https://aiexpertwork.com/jobs/3d/",
-      "count": 5
+      "count": 7
     },
     {
       "slug": "photography",
@@ -55,6 +55,73 @@
     }
   ],
   "jobs": [
+    {
+      "id": "terac-senior-designers-art-directors",
+      "title": "Senior Designers & Art Directors",
+      "platform": "Terac",
+      "summary": "creating original designs and critiquing AI-made work ($350/hr in week one, then $250/hr; 3–5 weeks)",
+      "pay": {
+        "text": "$250–$350/hr",
+        "currency": "USD",
+        "min": 250,
+        "max": 350,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "10–20 hrs/wk",
+      "posted": "2026-12-04",
+      "fields": [
+        "graphic-design",
+        "ux-design"
+      ],
+      "remote": true,
+      "apply_url": "https://terac.com/opportunities/qlduP6QFzFhLPZCt"
+    },
+    {
+      "id": "begun-product-designer",
+      "title": "Product Designer",
+      "platform": "Begun",
+      "summary": "comparing AI-generated product interfaces and websites for layout, interaction and polish",
+      "pay": {
+        "text": "$150–$175/hr",
+        "currency": "USD",
+        "min": 150,
+        "max": 175,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "Flexible hours",
+      "posted": "2026-12-10",
+      "fields": [
+        "ux-design"
+      ],
+      "remote": true,
+      "apply_url": "https://app.begun.com/opportunities/expert-opportunity-web-and-product-designer-100-125-hr?ref=kienzyh44eo2"
+    },
+    {
+      "id": "begun-ux-and-interaction-designer",
+      "title": "UX and Interaction Designer",
+      "platform": "Begun",
+      "summary": "judging AI-generated apps and websites on usability, flow and hierarchy",
+      "pay": {
+        "text": "$150–$175/hr",
+        "currency": "USD",
+        "min": 150,
+        "max": 175,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "Flexible hours",
+      "posted": "2026-12-10",
+      "fields": [
+        "ux-design"
+      ],
+      "remote": true,
+      "apply_url": "https://app.begun.com/opportunities/expert-opportunity-ux-and-interaction-designer-150-175-hr?ref=kienzyh44eo2"
+    },
     {
       "id": "sme-careers-adobe-xd-specialist",
       "title": "Adobe XD Specialist",
@@ -145,6 +212,54 @@
       "apply_url": "https://sme.careers/apply?referral=ff26a7bc-ba83-4504-a20d-8a65589f22d3"
     },
     {
+      "id": "ypai-design-software-expert",
+      "title": "Design Software Expert",
+      "platform": "YPAI",
+      "summary": "AI training projects for graphic, interface and layout designers (US and Canada; typical rate, varies by project)",
+      "pay": {
+        "text": "$143/hr",
+        "currency": "USD",
+        "min": 143,
+        "max": 143,
+        "unit": "hour"
+      },
+      "who_can_apply": "Regional",
+      "open_outside_us": true,
+      "work_type": "Freelance",
+      "posted": "2026-12-20",
+      "fields": [
+        "graphic-design",
+        "ux-design"
+      ],
+      "remote": true,
+      "apply_url": "https://freelancer.ypai.ai/jobs/openings/design-software-expert-ai-training-north-america"
+    },
+    {
+      "id": "mercor-creative-ui-ux-3d-flagships-must-own-macbook",
+      "title": "Creative, UI/UX & 3D Flagships (Must own MacBook)",
+      "platform": "Mercor",
+      "summary": "completing and narrating real UI, brand, 3D and motion tasks on your own Mac",
+      "pay": {
+        "text": "$40–$140/hr",
+        "currency": "USD",
+        "min": 40,
+        "max": 140,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "10–20 hrs/wk",
+      "posted": "2026-11-26",
+      "fields": [
+        "ux-design",
+        "graphic-design",
+        "3d",
+        "motion-design"
+      ],
+      "remote": true,
+      "apply_url": "https://work.mercor.com/jobs/list_AAABofcbjm27drKp6eNLVJSx/creative-ui-ux-3-d-flagships-must-own-macbook?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
+    },
+    {
       "id": "afterquery-creative-technologist-audio-design-ux",
       "title": "Creative Technologist – Audio, Design & UX",
       "platform": "AfterQuery",
@@ -165,6 +280,51 @@
       ],
       "remote": true,
       "apply_url": "https://experts.afterquery.com/apply/creative-technologist-audio-design?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2"
+    },
+    {
+      "id": "dataannotation-designer-ai-training",
+      "title": "Designer – AI Training",
+      "platform": "DataAnnotation",
+      "summary": "AI training work for product, UX and visual designers (rate depends on task difficulty)",
+      "pay": {
+        "text": "Up to $125+/hr",
+        "currency": "USD",
+        "min": null,
+        "max": 125,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "Flexible hours",
+      "posted": "2026-12-26",
+      "fields": [
+        "ux-design",
+        "graphic-design"
+      ],
+      "remote": true,
+      "apply_url": "https://www.dataannotation.tech/job-board/designer"
+    },
+    {
+      "id": "begun-graphic-and-information-designer",
+      "title": "Graphic and Information Designer",
+      "platform": "Begun",
+      "summary": "checking AI-made decks, reports, infographics and data visualizations against their briefs",
+      "pay": {
+        "text": "$100–$125/hr",
+        "currency": "USD",
+        "min": 100,
+        "max": 125,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "Flexible hours",
+      "posted": "2026-12-02",
+      "fields": [
+        "graphic-design"
+      ],
+      "remote": true,
+      "apply_url": "https://app.begun.com/opportunities/expert-opportunity-graphic-and-information-designer-100-hr?ref=kienzyh44eo2"
     },
     {
       "id": "handshake-visual-design-professional",
@@ -411,6 +571,52 @@
       "apply_url": "https://work.mercor.com/jobs/list_AAABoKOQYnwSIWKGcHtHKYnW/arts-design-expert?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
     },
     {
+      "id": "alignerr-creative-design-expert-ai-output-review",
+      "title": "Creative Design Expert: AI Output Review",
+      "platform": "Alignerr",
+      "summary": "reviewing AI work across brand, editorial, motion, 3D and architectural visualization (US only, 5+ yrs)",
+      "pay": {
+        "text": "$60–$80/hr",
+        "currency": "USD",
+        "min": 60,
+        "max": 80,
+        "unit": "hour"
+      },
+      "who_can_apply": "US only",
+      "open_outside_us": false,
+      "work_type": "39 hrs/wk",
+      "posted": "2026-12-04",
+      "fields": [
+        "graphic-design",
+        "motion-design",
+        "3d"
+      ],
+      "remote": true,
+      "apply_url": "https://www.alignerr.com/jobs/906b1e0a-97c9-4d9b-ab5a-1a63b4243dc2"
+    },
+    {
+      "id": "alignerr-editorial-and-deck-design-expert-ai-output-review",
+      "title": "Editorial and Deck Design Expert: AI Output Review",
+      "platform": "Alignerr",
+      "summary": "reviewing AI-made editorial, deck and document design (US only, 5+ yrs)",
+      "pay": {
+        "text": "$60–$80/hr",
+        "currency": "USD",
+        "min": 60,
+        "max": 80,
+        "unit": "hour"
+      },
+      "who_can_apply": "US only",
+      "open_outside_us": false,
+      "work_type": "39 hrs/wk",
+      "posted": "2026-12-11",
+      "fields": [
+        "graphic-design"
+      ],
+      "remote": true,
+      "apply_url": "https://www.alignerr.com/jobs/61ea2734-6f35-409a-a6ba-c3ecb3c6f01a"
+    },
+    {
       "id": "afterquery-video-editor-post-production-expert",
       "title": "Video Editor & Post Production Expert",
       "platform": "AfterQuery",
@@ -476,6 +682,28 @@
       ],
       "remote": true,
       "apply_url": "https://experts.afterquery.com/apply/graphic-designer-expert?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2"
+    },
+    {
+      "id": "braintrust-editorial-deck-document-designer-ai-training",
+      "title": "Editorial, Deck & Document Designer - AI Training",
+      "platform": "Braintrust",
+      "summary": "editorial, presentation and document design for Google DeepMind (US only, 5+ yrs)",
+      "pay": {
+        "text": "$40–$52/hr",
+        "currency": "USD",
+        "min": 40,
+        "max": 52,
+        "unit": "hour"
+      },
+      "who_can_apply": "US only",
+      "open_outside_us": false,
+      "work_type": "Part-time",
+      "posted": "2026-12-01",
+      "fields": [
+        "graphic-design"
+      ],
+      "remote": true,
+      "apply_url": "https://app.usebraintrust.com/jobs/19241"
     },
     {
       "id": "sme-careers-senior-video-editor",
