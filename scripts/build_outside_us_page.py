@@ -48,9 +48,11 @@ def build(root, site, base, rows, feed, replace_once):
     desc = (f"{confirmed} remote AI training jobs for designers and creatives that confirm they're open outside the US, "
             f"including {len(most)} open in most countries. Pay and location rules for each.")
 
+    by_region = (" Where a role has links by region, use yours, because each region has its own application page."
+                 if any('class="regions"' in r for _, r in most) else "")
     sections = [f"""<section class="block" id="most-countries">
 <h2>Open in most countries</h2>
-<p>These {roles(len(most))} accept people in most places and typically list <b>{span(pay['lo'], pay['hi'])} an hour</b>, though the rate can depend on your country. Where a role has links by region, use yours, because each region has its own application page.</p>
+<p>These {roles(len(most))} accept people in most places and typically list <b>{span(pay['lo'], pay['hi'])} an hour</b>, though the rate can depend on your country.{by_region}</p>
 {table(most)}
 </section>"""]
     if some:
