@@ -4,7 +4,7 @@
   "url": "https://aiexpertwork.com/jobs/",
   "feed_url": "https://aiexpertwork.com/jobs.json",
   "updated": "2026-12-26",
-  "count": 55,
+  "count": 30,
   "curator": {
     "name": "Samantha Havas",
     "url": "https://samhavas.com/"
@@ -21,63 +21,40 @@
       "slug": "ux-design",
       "name": "UX & product design",
       "url": "https://aiexpertwork.com/jobs/ux-design/",
-      "count": 7
+      "count": 5
     },
     {
       "slug": "graphic-design",
       "name": "Graphic & brand design",
       "url": "https://aiexpertwork.com/jobs/graphic-design/",
-      "count": 20
+      "count": 11
     },
     {
       "slug": "video-editing",
       "name": "Video & film",
       "url": "https://aiexpertwork.com/jobs/video-editing/",
-      "count": 16
+      "count": 7
     },
     {
       "slug": "motion-design",
       "name": "Motion & animation",
       "url": "https://aiexpertwork.com/jobs/motion-design/",
-      "count": 7
+      "count": 4
     },
     {
       "slug": "3d",
       "name": "3D",
       "url": "https://aiexpertwork.com/jobs/3d/",
-      "count": 7
+      "count": 5
     },
     {
       "slug": "photography",
       "name": "Photography",
       "url": "https://aiexpertwork.com/jobs/photography/",
-      "count": 14
+      "count": 5
     }
   ],
   "jobs": [
-    {
-      "id": "outlier-design-expert",
-      "title": "Design Expert",
-      "platform": "Outlier",
-      "summary": "crafting hard design problems in Figma, Illustrator, or InDesign",
-      "pay": {
-        "text": "Up to $320/task",
-        "currency": "USD",
-        "min": null,
-        "max": 320,
-        "unit": "task"
-      },
-      "who_can_apply": "Most countries",
-      "open_outside_us": true,
-      "work_type": "Per task",
-      "posted": "2026-10-10",
-      "fields": [
-        "graphic-design",
-        "ux-design"
-      ],
-      "remote": true,
-      "apply_url": "https://outlier.ai/experts/design"
-    },
     {
       "id": "sme-careers-adobe-xd-specialist",
       "title": "Adobe XD Specialist",
@@ -367,409 +344,6 @@
       "apply_url": "https://work.mercor.com/jobs/list_AAABoa1sLA0lq8iNfmRFUqbI/music-producer-audio-post-specialist-ai-evaluation?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
     },
     {
-      "id": "10x-team-visual-designer-ai-trainer",
-      "title": "Visual Designer - AI Trainer",
-      "platform": "10x Team",
-      "summary": "reviewing and refining AI-generated visual design (EU/UK only)",
-      "pay": {
-        "text": "€61–€100/hr",
-        "currency": "EUR",
-        "min": 61,
-        "max": 100,
-        "unit": "hour",
-        "approx_usd_min": 70,
-        "approx_usd_max": 115
-      },
-      "who_can_apply": "Regional",
-      "open_outside_us": true,
-      "work_type": "8–20 hrs/wk",
-      "posted": "2026-07-07",
-      "fields": [
-        "graphic-design"
-      ],
-      "remote": true,
-      "apply_url": "https://jobs.ashbyhq.com/10xteam/f855de79-8005-40cb-b954-adaf438b6f7e"
-    },
-    {
-      "id": "10x-team-graphic-designer-ai-trainer",
-      "title": "Graphic Designer - AI Trainer",
-      "platform": "10x Team",
-      "summary": "evaluating AI-generated graphic design and writing scenarios (EU/UK only)",
-      "pay": {
-        "text": "€54–€100/hr",
-        "currency": "EUR",
-        "min": 54,
-        "max": 100,
-        "unit": "hour",
-        "approx_usd_min": 62,
-        "approx_usd_max": 115
-      },
-      "who_can_apply": "Regional",
-      "open_outside_us": true,
-      "work_type": "8–20 hrs/wk",
-      "posted": "2026-07-07",
-      "fields": [
-        "graphic-design"
-      ],
-      "remote": true,
-      "apply_url": "https://jobs.ashbyhq.com/10xteam/ceed48ff-dfa1-42e6-88ae-df93ac93d0d3"
-    },
-    {
-      "id": "mercor-cinematographer",
-      "title": "Cinematographer",
-      "platform": "Mercor",
-      "summary": "defining what great camera and lighting work looks like and judging AI-generated footage (US only)",
-      "pay": {
-        "text": "$70–$110/hr",
-        "currency": "USD",
-        "min": 70,
-        "max": 110,
-        "unit": "hour"
-      },
-      "who_can_apply": "US only",
-      "open_outside_us": false,
-      "work_type": "Full-time",
-      "posted": "2026-11-24",
-      "fields": [
-        "video-editing",
-        "photography"
-      ],
-      "remote": true,
-      "apply_url": "https://work.mercor.com/jobs/list_AAABoWTgIFc6PljFQHhBDpYR/cinematographer?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
-    },
-    {
-      "id": "mercor-vfx-compositing-supervisor",
-      "title": "VFX & Compositing Supervisor",
-      "platform": "Mercor",
-      "summary": "critiquing AI-generated VFX, compositing and previs frame by frame (US only)",
-      "pay": {
-        "text": "$70–$110/hr",
-        "currency": "USD",
-        "min": 70,
-        "max": 110,
-        "unit": "hour"
-      },
-      "who_can_apply": "US only",
-      "open_outside_us": false,
-      "work_type": "Full-time",
-      "posted": "2026-11-24",
-      "fields": [
-        "video-editing",
-        "motion-design"
-      ],
-      "remote": true,
-      "apply_url": "https://work.mercor.com/jobs/list_AAABoWTgSJZkV8di89dEJ5Z3/vfx-compositing-supervisor?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
-    },
-    {
-      "id": "mercor-colorist-finishing-editor",
-      "title": "Colorist & Finishing Editor",
-      "platform": "Mercor",
-      "summary": "setting standards for color, skin tones and multi-shot edits and grading AI output (US only)",
-      "pay": {
-        "text": "$70–$110/hr",
-        "currency": "USD",
-        "min": 70,
-        "max": 110,
-        "unit": "hour"
-      },
-      "who_can_apply": "US only",
-      "open_outside_us": false,
-      "work_type": "Full-time",
-      "posted": "2026-11-24",
-      "fields": [
-        "video-editing"
-      ],
-      "remote": true,
-      "apply_url": "https://work.mercor.com/jobs/list_AAABoWTgVrfzF78gL6BI_brn/colorist-finishing-editor?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
-    },
-    {
-      "id": "micro1-senior-photographer",
-      "title": "Senior Photographer",
-      "platform": "micro1",
-      "summary": "supplying images and photography expertise to train AI systems",
-      "pay": {
-        "text": "$55–$105/hr",
-        "currency": "USD",
-        "min": 55,
-        "max": 105,
-        "unit": "hour"
-      },
-      "who_can_apply": "Not listed",
-      "open_outside_us": true,
-      "work_type": "Hourly contract",
-      "posted": "2026-10-28",
-      "fields": [
-        "photography"
-      ],
-      "remote": true,
-      "apply_url": "https://jobs.micro1.ai/post/a4d53b22-5a99-42c4-b0ed-6e6f41d74ee5?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "id": "micro1-graphic-and-editorial-design-expert",
-      "title": "Graphic and Editorial Design Expert",
-      "platform": "micro1",
-      "summary": "judging layouts, typography and brief fit in graphic and editorial design",
-      "pay": {
-        "text": "$50–$105/hr",
-        "currency": "USD",
-        "min": 50,
-        "max": 105,
-        "unit": "hour"
-      },
-      "who_can_apply": "Most countries",
-      "open_outside_us": true,
-      "work_type": "Hourly contract",
-      "posted": "2026-11-05",
-      "fields": [
-        "graphic-design"
-      ],
-      "remote": true,
-      "apply_url": "https://jobs.micro1.ai/post/3adfc3a1-f9a6-4df2-bca4-56bae2a2ebc1?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "id": "micro1-set-and-production-design-expert",
-      "title": "Set and Production Design Expert",
-      "platform": "micro1",
-      "summary": "judging set designs against the script, space and camera",
-      "pay": {
-        "text": "$50–$105/hr",
-        "currency": "USD",
-        "min": 50,
-        "max": 105,
-        "unit": "hour"
-      },
-      "who_can_apply": "Most countries",
-      "open_outside_us": true,
-      "work_type": "Hourly contract",
-      "posted": "2026-11-05",
-      "fields": [
-        "3d"
-      ],
-      "remote": true,
-      "apply_url": "https://jobs.micro1.ai/post/5eac67b3-dea2-40b1-bab3-b36607847f74?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "id": "opentrain-ai-brand-and-social-creative-expert",
-      "title": "Brand and Social Creative Expert",
-      "platform": "OpenTrain AI",
-      "summary": "reviewing brand and social creative for audience fit, platform and policy",
-      "pay": {
-        "text": "$50–$105/hr",
-        "currency": "USD",
-        "min": 50,
-        "max": 105,
-        "unit": "hour"
-      },
-      "who_can_apply": "Regional",
-      "open_outside_us": true,
-      "work_type": "Part-time contract",
-      "posted": "2026-11-04",
-      "fields": [
-        "graphic-design"
-      ],
-      "remote": true,
-      "apply_url": "https://www.opentrain.ai/jobs/brand-and-social-creative-expert--cmw1g0929004108ldwzby2ot7/"
-    },
-    {
-      "id": "micro1-art-buying-and-photography-representation-expert",
-      "title": "Art Buying and Photography Representation Expert",
-      "platform": "micro1",
-      "summary": "judging briefs, estimates and image licensing as an art buyer or photo agent",
-      "pay": {
-        "text": "$50–$105/hr",
-        "currency": "USD",
-        "min": 50,
-        "max": 105,
-        "unit": "hour"
-      },
-      "who_can_apply": "Most countries",
-      "open_outside_us": true,
-      "work_type": "Hourly contract",
-      "posted": "2026-11-05",
-      "fields": [
-        "photography"
-      ],
-      "remote": true,
-      "apply_url": "https://jobs.micro1.ai/post/515ae213-2193-4711-88b8-1d89d1281dda?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "id": "micro1-art-and-photography-curators",
-      "title": "Art and Photography Curators",
-      "platform": "micro1",
-      "summary": "judging attribution, provenance and presentation of art and photography",
-      "pay": {
-        "text": "$50–$105/hr",
-        "currency": "USD",
-        "min": 50,
-        "max": 105,
-        "unit": "hour"
-      },
-      "who_can_apply": "Most countries",
-      "open_outside_us": true,
-      "work_type": "Hourly contract",
-      "posted": "2026-11-05",
-      "fields": [
-        "photography"
-      ],
-      "remote": true,
-      "apply_url": "https://jobs.micro1.ai/post/4cb20660-d3e5-409a-9417-071a88777a60?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "id": "micro1-photography-and-cinematography-expert",
-      "title": "Photography and Cinematography Expert",
-      "platform": "micro1",
-      "summary": "judging photo and video work for light, framing and brief fit (worldwide)",
-      "pay": {
-        "text": "$50–$105/hr",
-        "currency": "USD",
-        "min": 50,
-        "max": 105,
-        "unit": "hour"
-      },
-      "who_can_apply": "Most countries",
-      "open_outside_us": true,
-      "work_type": "Hourly contract",
-      "posted": "2026-11-04",
-      "fields": [
-        "photography",
-        "video-editing"
-      ],
-      "remote": true,
-      "apply_url": "https://jobs.micro1.ai/post/1388efaf-870e-4edb-8f4a-9ba283cee4ec?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "id": "micro1-photo-and-visual-editors",
-      "title": "Photo and Visual Editors",
-      "platform": "micro1",
-      "summary": "picking the strongest images, fixing technical problems and explaining why (worldwide)",
-      "pay": {
-        "text": "$50–$105/hr",
-        "currency": "USD",
-        "min": 50,
-        "max": 105,
-        "unit": "hour"
-      },
-      "who_can_apply": "Most countries",
-      "open_outside_us": true,
-      "work_type": "Hourly contract",
-      "posted": "2026-11-04",
-      "fields": [
-        "photography"
-      ],
-      "remote": true,
-      "apply_url": "https://jobs.micro1.ai/post/04f23177-3b57-4811-b80d-9c47cce2779a?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "id": "micro1-brand-and-social-creative-expert",
-      "title": "Brand and Social Creative Expert",
-      "platform": "micro1",
-      "summary": "judging brand, marketing and social creative for quality and platform fit (worldwide)",
-      "pay": {
-        "text": "$50–$105/hr",
-        "currency": "USD",
-        "min": 50,
-        "max": 105,
-        "unit": "hour"
-      },
-      "who_can_apply": "Most countries",
-      "open_outside_us": true,
-      "work_type": "Hourly contract",
-      "posted": "2026-11-04",
-      "fields": [
-        "graphic-design"
-      ],
-      "remote": true,
-      "apply_url": "https://jobs.micro1.ai/post/b0604cc5-9d49-4d74-b579-fe7f38fd5fd5?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "id": "micro1-art-related-professional",
-      "title": "Art Related Professional",
-      "platform": "micro1",
-      "summary": "selecting and critiquing images for artistic quality",
-      "pay": {
-        "text": "$35–$105/hr",
-        "currency": "USD",
-        "min": 35,
-        "max": 105,
-        "unit": "hour"
-      },
-      "who_can_apply": "Most countries",
-      "open_outside_us": true,
-      "work_type": "Hourly contract",
-      "posted": "2026-10-06",
-      "fields": [
-        "photography"
-      ],
-      "remote": true,
-      "apply_url": "https://jobs.micro1.ai/post/9ca6654e-b787-4571-9d2e-ef5bbb9ad2c7?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "id": "opentrain-ai-graphic-designer-english-ai-training-assets",
-      "title": "Graphic Designer (English) AI Training Assets",
-      "platform": "OpenTrain AI",
-      "summary": "creating and reviewing illustrations, layouts and graphics used to train AI",
-      "pay": {
-        "text": "$35–$105/hr",
-        "currency": "USD",
-        "min": 35,
-        "max": 105,
-        "unit": "hour"
-      },
-      "who_can_apply": "Regional",
-      "open_outside_us": true,
-      "work_type": "Part-time contract",
-      "posted": "2026-10-08",
-      "fields": [
-        "graphic-design"
-      ],
-      "remote": true,
-      "apply_url": "https://www.opentrain.ai/jobs/graphic-design-asset-creator-and-reviewer--cmuz0g7pw001606q8nou5jbmh/"
-    },
-    {
-      "id": "mercor-film-video-craft-expert-camera-vfx-editing-performance",
-      "title": "Film & Video Craft Expert (Camera, VFX, Editing & Performance)",
-      "platform": "Mercor",
-      "summary": "comparing AI-generated videos on camera, lighting and performance",
-      "pay": {
-        "text": "$70–$100/hr",
-        "currency": "USD",
-        "min": 70,
-        "max": 100,
-        "unit": "hour"
-      },
-      "who_can_apply": "Not listed",
-      "open_outside_us": true,
-      "work_type": "20+ hrs/wk",
-      "posted": "2026-10-16",
-      "fields": [
-        "video-editing"
-      ],
-      "remote": true,
-      "apply_url": "https://work.mercor.com/jobs/list_AAABoUYJgC6FFGQLBmRFJZvf/film-video-craft-expert-camera-vfx-editing-performance?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
-    },
-    {
-      "id": "micro1-frontend-ui-engineer",
-      "title": "Frontend / UI Engineer",
-      "platform": "micro1",
-      "summary": "turning UI screenshots and mockups into verifiable coding tasks",
-      "pay": {
-        "text": "$70–$100/hr",
-        "currency": "USD",
-        "min": 70,
-        "max": 100,
-        "unit": "hour"
-      },
-      "who_can_apply": "Most countries",
-      "open_outside_us": true,
-      "work_type": "Per task",
-      "posted": "2026-11-05",
-      "fields": [
-        "ux-design"
-      ],
-      "remote": true,
-      "apply_url": "https://jobs.micro1.ai/post/526b27c6-df46-441e-b04d-97dbeb4f5904?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
       "id": "afterquery-ui-ux-designer-expert",
       "title": "UI/UX Designer Expert",
       "platform": "AfterQuery",
@@ -790,52 +364,6 @@
       ],
       "remote": true,
       "apply_url": "https://experts.afterquery.com/apply/ui-ux-designer-expert?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2"
-    },
-    {
-      "id": "mercor-creative-media-expert",
-      "title": "Creative & Media Expert",
-      "platform": "Mercor",
-      "summary": "building creative briefs and judging AI decks, video, audio, campaigns and web work",
-      "pay": {
-        "text": "$80–$90/hr",
-        "currency": "USD",
-        "min": 80,
-        "max": 90,
-        "unit": "hour"
-      },
-      "who_can_apply": "Not listed",
-      "open_outside_us": true,
-      "work_type": "Hourly contract",
-      "posted": "2026-11-09",
-      "fields": [
-        "graphic-design",
-        "video-editing"
-      ],
-      "remote": true,
-      "apply_url": "https://work.mercor.com/jobs/list_AAABocI-OkrOixS81NNDVrWt/creative-media-expert?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
-    },
-    {
-      "id": "mercor-senior-character-animator",
-      "title": "Senior Character Animator",
-      "platform": "Mercor",
-      "summary": "judging AI performance transfer on acting, timing and facial nuance (CA or NY)",
-      "pay": {
-        "text": "$60–$90/hr",
-        "currency": "USD",
-        "min": 60,
-        "max": 90,
-        "unit": "hour"
-      },
-      "who_can_apply": "US only",
-      "open_outside_us": false,
-      "work_type": "Part-time",
-      "posted": "2026-10-16",
-      "fields": [
-        "motion-design",
-        "3d"
-      ],
-      "remote": true,
-      "apply_url": "https://work.mercor.com/jobs/list_AAABoUX0FsrPqLbZr_lPg4xU/senior-character-animator?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
     },
     {
       "id": "mercor-graphic-ux-ui-designer-talent-network",
@@ -881,29 +409,6 @@
       ],
       "remote": true,
       "apply_url": "https://work.mercor.com/jobs/list_AAABoKOQYnwSIWKGcHtHKYnW/arts-design-expert?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
-    },
-    {
-      "id": "micro1-creative-professional-domain-expert",
-      "title": "Creative Professional (Domain Expert)",
-      "platform": "micro1",
-      "summary": "reviewing AI briefs, concepts and edits for craft and fit; must work full time in a creative role (US or Canada)",
-      "pay": {
-        "text": "$20–$80/hr",
-        "currency": "USD",
-        "min": 20,
-        "max": 80,
-        "unit": "hour"
-      },
-      "who_can_apply": "Regional",
-      "open_outside_us": true,
-      "work_type": "Hourly contract",
-      "posted": "2026-11-24",
-      "fields": [
-        "graphic-design",
-        "video-editing"
-      ],
-      "remote": true,
-      "apply_url": "https://jobs.micro1.ai/post/77822f84-13a2-4ff0-a106-abf2176d0397?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "id": "afterquery-video-editor-post-production-expert",
@@ -1017,29 +522,6 @@
       "apply_url": "https://experts.afterquery.com/apply/powerpoint?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2"
     },
     {
-      "id": "alignerr-cinematography-analysis",
-      "title": "Cinematography Analysis",
-      "platform": "Alignerr",
-      "summary": "analyzing camera work, framing and lighting in film clips to train AI",
-      "pay": {
-        "text": "$30–$50/hr",
-        "currency": "USD",
-        "min": 30,
-        "max": 50,
-        "unit": "hour"
-      },
-      "who_can_apply": "Not listed",
-      "open_outside_us": true,
-      "work_type": "15+ hrs/wk",
-      "posted": "2026-10-26",
-      "fields": [
-        "video-editing",
-        "photography"
-      ],
-      "remote": true,
-      "apply_url": "https://www.alignerr.com/jobs/11314131-0ed0-4f51-aca1-941757c7244c"
-    },
-    {
       "id": "afterquery-3d-designer-blender-expert",
       "title": "3D Designer/Blender Expert",
       "platform": "AfterQuery",
@@ -1061,28 +543,6 @@
       ],
       "remote": true,
       "apply_url": "https://experts.afterquery.com/apply/3d?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2"
-    },
-    {
-      "id": "micro1-ai-image-specialist-us-based",
-      "title": "AI Image Specialist (US Based)",
-      "platform": "micro1",
-      "summary": "comparing your own photos with AI-generated images to flag flaws (US only)",
-      "pay": {
-        "text": "$21–$45/hr",
-        "currency": "USD",
-        "min": 21,
-        "max": 45,
-        "unit": "hour"
-      },
-      "who_can_apply": "US only",
-      "open_outside_us": false,
-      "work_type": "Hourly contract",
-      "posted": "2026-11-05",
-      "fields": [
-        "photography"
-      ],
-      "remote": true,
-      "apply_url": "https://jobs.micro1.ai/post/32dd2150-5c80-486b-bdb1-19223b728f33?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "id": "micro1-digital-designer",
@@ -1195,29 +655,6 @@
       ],
       "remote": true,
       "apply_url": "https://jobs.micro1.ai/post/5d87f34f-80f5-40c9-bceb-031d2c881d82?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
-    },
-    {
-      "id": "micro1-ai-video-editor-premiere-pro-after-effects",
-      "title": "AI Video Editor (Premiere Pro & After Effects)",
-      "platform": "micro1",
-      "summary": "comparing AI-generated videos and explaining which is better edited",
-      "pay": {
-        "text": "$20–$40/hr",
-        "currency": "USD",
-        "min": 20,
-        "max": 40,
-        "unit": "hour"
-      },
-      "who_can_apply": "Not listed",
-      "open_outside_us": true,
-      "work_type": "Hourly contract",
-      "posted": "2026-11-09",
-      "fields": [
-        "video-editing",
-        "motion-design"
-      ],
-      "remote": true,
-      "apply_url": "https://jobs.micro1.ai/post/39b344d9-4774-4c9e-8220-620084da3df5?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "id": "micro1-video-production-specialist",
