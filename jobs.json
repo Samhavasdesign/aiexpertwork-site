@@ -291,7 +291,7 @@
       "id": "ypai-design-software-expert",
       "title": "Design Software Expert",
       "platform": "YPAI",
-      "summary": "AI training projects for graphic, interface and layout designers (US and Canada; typical rate, varies by project)",
+      "summary": "recording your screen while you do real design work in tools like Figma and Photoshop (US and Canada; typical rate, varies by project)",
       "pay": {
         "text": "$143/hr",
         "currency": "USD",
@@ -546,29 +546,6 @@
       "remote": true,
       "posting_url": "https://joinhandshake.com/ai/opportunities/3d-modeler/",
       "apply_url": "https://joinhandshake.com/move-program/referral?referralCode=ABCCF6&utm_source=referral"
-    },
-    {
-      "id": "begun-graphic-and-information-designer",
-      "title": "Graphic and Information Designer",
-      "platform": "Begun",
-      "summary": "checking AI-made decks, reports, infographics and data visualizations against their briefs",
-      "pay": {
-        "text": "$100–$125/hr",
-        "currency": "USD",
-        "min": 100,
-        "max": 125,
-        "unit": "hour"
-      },
-      "who_can_apply": "Not listed",
-      "open_outside_us": true,
-      "work_type": "Flexible hours",
-      "posted": "2026-12-02",
-      "fields": [
-        "graphic-design"
-      ],
-      "remote": true,
-      "posting_url": "https://app.begun.com/opportunities/expert-opportunity-graphic-and-information-designer-100-hr?ref=kienzyh44eo2",
-      "apply_url": "https://app.begun.com/opportunities/expert-opportunity-graphic-and-information-designer-100-hr?ref=kienzyh44eo2"
     },
     {
       "id": "handshake-visual-design-professional",
@@ -871,6 +848,29 @@
       "remote": true,
       "posting_url": "https://work.mercor.com/jobs/list_AAABohP5LZ6aNkRjkl1FMIMu/senior-game-designer-ai-prototyping?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform",
       "apply_url": "https://work.mercor.com/jobs/list_AAABohP5LZ6aNkRjkl1FMIMu/senior-game-designer-ai-prototyping?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
+    },
+    {
+      "id": "begun-graphic-and-information-designer",
+      "title": "Graphic and Information Designer",
+      "platform": "Begun",
+      "summary": "checking AI-made decks, reports, infographics and data visualizations against their briefs",
+      "pay": {
+        "text": "$100/hr",
+        "currency": "USD",
+        "min": 100,
+        "max": 100,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "Flexible hours",
+      "posted": "2026-12-02",
+      "fields": [
+        "graphic-design"
+      ],
+      "remote": true,
+      "posting_url": "https://app.begun.com/opportunities/expert-opportunity-graphic-and-information-designer-100-hr?ref=kienzyh44eo2",
+      "apply_url": "https://app.begun.com/opportunities/expert-opportunity-graphic-and-information-designer-100-hr?ref=kienzyh44eo2"
     },
     {
       "id": "ypai-photo-editor-or-retoucher",
@@ -1468,7 +1468,7 @@
       },
       "who_can_apply": "US only",
       "open_outside_us": false,
-      "work_type": "Part-time",
+      "work_type": "20–39 hrs/wk",
       "posted": "2026-12-01",
       "fields": [
         "graphic-design"
