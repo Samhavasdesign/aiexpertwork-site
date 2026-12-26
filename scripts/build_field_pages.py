@@ -291,6 +291,7 @@ def build():
     home = home_path.read_text()
     links = " · ".join(f'<a href="/jobs/{f["slug"]}/">{html.escape(f["chip"])} ({counts[f["slug"]]})</a>' for f in FIELDS)
     home = replace_once(home, r'<p class="checked fields-links">.*?</p>', f'<p class="checked fields-links">Browse by field: {links}</p>', re.S)
+    home = replace_once(home, r'<a href="/jobs/">See all \d+ roles', f'<a href="/jobs/">See all {total} roles')
     home_path.write_text(home)
 
     # Sitemap: one entry per field page, dated with the jobs page.
