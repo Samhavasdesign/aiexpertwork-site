@@ -247,8 +247,9 @@ def build():
     counts = {f["slug"]: sum(f["slug"] in fields_of(r) for r in rows) for f in FIELDS}
     updated = re.search(r'<time datetime="([\d-]+)">', base).group(1)
 
-    # Main jobs page: refresh the field nav counts.
+    # Main jobs page: refresh the field nav, role total and "Who can apply" counts.
     base = replace_once(base, r'<nav class="fields".*?</nav>', field_nav(counts, total), re.S)
+    base = set_counts(base, rows)
     jobs_path.write_text(base)
 
     for f in FIELDS:
