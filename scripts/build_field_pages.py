@@ -11,12 +11,15 @@ Run this after adding, removing or editing roles:
     python3 scripts/build_field_pages.py
 
 It rewrites jobs/<field>/index.html for every field below, refreshes the
-"Browse by field" counts on the jobs page and homepage, and updates sitemap.xml.
+"Browse by field" counts on the jobs page and homepage, updates sitemap.xml, and
+rebuilds the pay page (scripts/build_pay_page.py).
 """
 import html
 import json
 import re
 from pathlib import Path
+
+import build_pay_page
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://aiexpertwork.com"
@@ -278,7 +281,7 @@ def build():
         page = replace_once(page, r'<nav class="crumbs".*?</nav>',
                             f'<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/jobs/">Jobs</a> / <span aria-current="page">{html.escape(f["crumb"])}</span></nav>', re.S)
         page = replace_once(page, r"<h1>.*?</h1>", f"<h1>{html.escape(f['h1'])}</h1>", re.S)
-        intro = (f'{html.escape(f["intro"])} See <a href="/jobs/">all {total} roles</a>, or start with the '
+        intro = (f'{html.escape(f["intro"])} See <a href="/jobs/">all {total} roles</a>, <a href="/pay/">compare pay by field</a>, or start with the '
                  f'<a href="/#hiring">guide to getting hired</a>.')
         page = replace_once(page, r'<p class="lede intro">.*?</p>', f'<p class="lede intro">{intro}</p>', re.S)
         page = replace_once(page, r'<nav class="fields".*?</nav>', field_nav(counts, total, f["slug"]), re.S)
@@ -314,6 +317,7 @@ def build():
     # Machine-readable feed of every open role, for apps and AI tools.
     feed = job_feed(base, rows, counts, updated)
     (ROOT / "jobs.json").write_text(json.dumps(feed, indent=2, ensure_ascii=False) + "\n")
+    build_pay_page.build(ROOT, SITE, base, rows, feed, FIELDS, replace_once)
 
     print(f"{total} roles; " + ", ".join(f"{f['slug']}: {counts[f['slug']]}" for f in FIELDS))
     if missing:
