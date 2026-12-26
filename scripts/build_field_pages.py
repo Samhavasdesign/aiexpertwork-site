@@ -166,15 +166,18 @@ def job_entry(row):
     platform, summary = text(meta.group(1)), text(meta.group(2)).lstrip("· ").strip()
     pay_html = re.search(r'<div class="pay-num">(.*?)</div>', row, re.S).group(1)
     pay_text = text(pay_html)
-    unit = {"hr": "hour", "task": "task"}.get(text(re.search(r"<span>/(.*?)</span>", pay_html).group(1)))
+    unit_m = re.search(r"<span>/(.*?)</span>", pay_html)
+    # "Per project" rows publish no amount, so min and max stay empty.
+    unit = {"hr": "hour", "task": "task"}.get(text(unit_m.group(1))) if unit_m else "project"
     amounts = [int(n) for n in re.findall(r"\d+", pay_text.replace(",", ""))]
     up_to = pay_text.startswith("Up to")
-    sym = re.search(r"[$€£]", pay_text).group(0)
+    sym_m = re.search(r"[$€£]", pay_text)
+    sym = sym_m.group(0) if sym_m else "$"
     pay = {
         "text": pay_text,
         "currency": CURRENCY[sym],
-        "min": None if up_to else amounts[0],
-        "max": amounts[-1],
+        "min": None if up_to or not amounts else amounts[0],
+        "max": amounts[-1] if amounts else None,
         "unit": unit,
     }
     if sym != "$":
@@ -182,6 +185,8 @@ def job_entry(row):
         pay["approx_usd_max"] = int(attr("hi"))
     elig = attr("elig")
     apply_url = html.unescape(re.search(r'<a class="apply" href="([^"]+)"', row).group(1))
+    # Differs from apply_url where Apply opens a platform's referral sign-up page.
+    posting_url = html.unescape(re.search(r'<a class="role-link" href="([^"]+)"', row).group(1))
     return {
         "id": slugify(f"{platform} {title}"),
         "title": title,
@@ -194,6 +199,7 @@ def job_entry(row):
         "posted": attr("posted"),
         "fields": fields_of(row),
         "remote": True,
+        "posting_url": posting_url,
         "apply_url": apply_url,
     }
 

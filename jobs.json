@@ -4,7 +4,7 @@
   "url": "https://aiexpertwork.com/jobs/",
   "feed_url": "https://aiexpertwork.com/jobs.json",
   "updated": "2026-12-26",
-  "count": 40,
+  "count": 82,
   "curator": {
     "name": "Samantha Havas",
     "url": "https://samhavas.com/"
@@ -21,37 +21,37 @@
       "slug": "ux-design",
       "name": "UX & product design",
       "url": "https://aiexpertwork.com/jobs/ux-design/",
-      "count": 11
+      "count": 16
     },
     {
       "slug": "graphic-design",
       "name": "Graphic & brand design",
       "url": "https://aiexpertwork.com/jobs/graphic-design/",
-      "count": 19
+      "count": 35
     },
     {
       "slug": "video-editing",
       "name": "Video & film",
       "url": "https://aiexpertwork.com/jobs/video-editing/",
-      "count": 7
+      "count": 15
     },
     {
       "slug": "motion-design",
       "name": "Motion & animation",
       "url": "https://aiexpertwork.com/jobs/motion-design/",
-      "count": 6
+      "count": 12
     },
     {
       "slug": "3d",
       "name": "3D",
       "url": "https://aiexpertwork.com/jobs/3d/",
-      "count": 7
+      "count": 18
     },
     {
       "slug": "photography",
       "name": "Photography",
       "url": "https://aiexpertwork.com/jobs/photography/",
-      "count": 5
+      "count": 12
     }
   ],
   "jobs": [
@@ -76,7 +76,31 @@
         "ux-design"
       ],
       "remote": true,
+      "posting_url": "https://terac.com/opportunities/qlduP6QFzFhLPZCt",
       "apply_url": "https://terac.com/opportunities/qlduP6QFzFhLPZCt"
+    },
+    {
+      "id": "micro1-communications-marketing-design-expert",
+      "title": "Communications/Marketing & Design Expert",
+      "platform": "micro1",
+      "summary": "reviewing AI-made documents, spreadsheets and presentations for messaging and visual quality (3+ yrs)",
+      "pay": {
+        "text": "$240–$280/hr",
+        "currency": "USD",
+        "min": 240,
+        "max": 280,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "Contract",
+      "posted": "2026-12-02",
+      "fields": [
+        "graphic-design"
+      ],
+      "remote": true,
+      "posting_url": "https://jobs.micro1.ai/post/4ca71b0f-b902-4afd-9f5e-9420e73371d6?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
+      "apply_url": "https://jobs.micro1.ai/post/4ca71b0f-b902-4afd-9f5e-9420e73371d6?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "id": "begun-product-designer",
@@ -98,6 +122,7 @@
         "ux-design"
       ],
       "remote": true,
+      "posting_url": "https://app.begun.com/opportunities/expert-opportunity-web-and-product-designer-100-125-hr?ref=kienzyh44eo2",
       "apply_url": "https://app.begun.com/opportunities/expert-opportunity-web-and-product-designer-100-125-hr?ref=kienzyh44eo2"
     },
     {
@@ -120,7 +145,54 @@
         "ux-design"
       ],
       "remote": true,
+      "posting_url": "https://app.begun.com/opportunities/expert-opportunity-ux-and-interaction-designer-150-175-hr?ref=kienzyh44eo2",
       "apply_url": "https://app.begun.com/opportunities/expert-opportunity-ux-and-interaction-designer-150-175-hr?ref=kienzyh44eo2"
+    },
+    {
+      "id": "begun-web-and-digital-designer",
+      "title": "Web and Digital Designer",
+      "platform": "Begun",
+      "summary": "comparing AI-generated websites and landing pages for layout, type and polish",
+      "pay": {
+        "text": "$150–$175/hr",
+        "currency": "USD",
+        "min": 150,
+        "max": 175,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "Flexible hours",
+      "posted": "2026-12-10",
+      "fields": [
+        "ux-design"
+      ],
+      "remote": true,
+      "posting_url": "https://app.begun.com/opportunities/expert-opportunity-web-and-digital-designer-150-175-hr?ref=kienzyh44eo2",
+      "apply_url": "https://app.begun.com/opportunities/expert-opportunity-web-and-digital-designer-150-175-hr?ref=kienzyh44eo2"
+    },
+    {
+      "id": "begun-design-engineer-and-creative-developer",
+      "title": "Design Engineer and Creative Developer",
+      "platform": "Begun",
+      "summary": "judging AI-generated websites and apps on design, interaction, motion and front-end craft",
+      "pay": {
+        "text": "$150–$175/hr",
+        "currency": "USD",
+        "min": 150,
+        "max": 175,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "Flexible hours",
+      "posted": "2026-12-10",
+      "fields": [
+        "ux-design"
+      ],
+      "remote": true,
+      "posting_url": "https://app.begun.com/opportunities/expert-opportunity-design-engineer-and-creative-developer-150-175-hr?ref=kienzyh44eo2",
+      "apply_url": "https://app.begun.com/opportunities/expert-opportunity-design-engineer-and-creative-developer-150-175-hr?ref=kienzyh44eo2"
     },
     {
       "id": "sme-careers-adobe-xd-specialist",
@@ -142,6 +214,7 @@
         "ux-design"
       ],
       "remote": true,
+      "posting_url": "https://sme.careers/apply?referral=ff26a7bc-ba83-4504-a20d-8a65589f22d3",
       "apply_url": "https://sme.careers/apply?referral=ff26a7bc-ba83-4504-a20d-8a65589f22d3"
     },
     {
@@ -165,6 +238,7 @@
         "ux-design"
       ],
       "remote": true,
+      "posting_url": "https://sme.careers/apply?referral=ff26a7bc-ba83-4504-a20d-8a65589f22d3",
       "apply_url": "https://sme.careers/apply?referral=ff26a7bc-ba83-4504-a20d-8a65589f22d3"
     },
     {
@@ -187,6 +261,7 @@
         "3d"
       ],
       "remote": true,
+      "posting_url": "https://sme.careers/apply?referral=ff26a7bc-ba83-4504-a20d-8a65589f22d3",
       "apply_url": "https://sme.careers/apply?referral=ff26a7bc-ba83-4504-a20d-8a65589f22d3"
     },
     {
@@ -209,6 +284,7 @@
         "3d"
       ],
       "remote": true,
+      "posting_url": "https://sme.careers/apply?referral=ff26a7bc-ba83-4504-a20d-8a65589f22d3",
       "apply_url": "https://sme.careers/apply?referral=ff26a7bc-ba83-4504-a20d-8a65589f22d3"
     },
     {
@@ -232,7 +308,8 @@
         "ux-design"
       ],
       "remote": true,
-      "apply_url": "https://freelancer.ypai.ai/jobs/openings/design-software-expert-ai-training-north-america"
+      "posting_url": "https://freelancer.ypai.ai/jobs/openings/design-software-expert-ai-training-north-america?via=BBJQC9PC",
+      "apply_url": "https://freelancer.ypai.ai/jobs/openings/design-software-expert-ai-training-north-america?via=BBJQC9PC"
     },
     {
       "id": "mercor-creative-ui-ux-3d-flagships-must-own-macbook",
@@ -257,7 +334,54 @@
         "motion-design"
       ],
       "remote": true,
+      "posting_url": "https://work.mercor.com/jobs/list_AAABofcbjm27drKp6eNLVJSx/creative-ui-ux-3-d-flagships-must-own-macbook?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform",
       "apply_url": "https://work.mercor.com/jobs/list_AAABofcbjm27drKp6eNLVJSx/creative-ui-ux-3-d-flagships-must-own-macbook?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
+    },
+    {
+      "id": "mercor-architecture-landscape-interior-trade-show-design-must-own-macbook",
+      "title": "Architecture, Landscape & Interior / Trade Show Design (Must own MacBook)",
+      "platform": "Mercor",
+      "summary": "completing and narrating real space planning, 3D modeling and rendering tasks on your own Mac",
+      "pay": {
+        "text": "$40–$140/hr",
+        "currency": "USD",
+        "min": 40,
+        "max": 140,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "10–20 hrs/wk",
+      "posted": "2026-11-20",
+      "fields": [
+        "3d"
+      ],
+      "remote": true,
+      "posting_url": "https://work.mercor.com/jobs/list_AAABofcigrTn7JN3rd9MdKRV/architecture-landscape-interior-trade-show-design-must-own-macbook?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform",
+      "apply_url": "https://work.mercor.com/jobs/list_AAABofcigrTn7JN3rd9MdKRV/architecture-landscape-interior-trade-show-design-must-own-macbook?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
+    },
+    {
+      "id": "mercor-game-dev-nft-ar-vr-game-art-must-own-macbook",
+      "title": "Game Dev, NFT/AR/VR & Game Art (Must own MacBook)",
+      "platform": "Mercor",
+      "summary": "completing and narrating real game art, level and AR/VR tasks on your own Mac",
+      "pay": {
+        "text": "$40–$140/hr",
+        "currency": "USD",
+        "min": 40,
+        "max": 140,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "10–20 hrs/wk",
+      "posted": "2026-11-20",
+      "fields": [
+        "3d"
+      ],
+      "remote": true,
+      "posting_url": "https://work.mercor.com/jobs/list_AAABofcbjc-ERYffi41N_LGL/game-dev-nft-ar-vr-game-art-must-own-macbook?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform",
+      "apply_url": "https://work.mercor.com/jobs/list_AAABofcbjc-ERYffi41N_LGL/game-dev-nft-ar-vr-game-art-must-own-macbook?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
     },
     {
       "id": "afterquery-creative-technologist-audio-design-ux",
@@ -279,7 +403,31 @@
         "ux-design"
       ],
       "remote": true,
+      "posting_url": "https://experts.afterquery.com/apply/creative-technologist-audio-design?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2",
       "apply_url": "https://experts.afterquery.com/apply/creative-technologist-audio-design?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2"
+    },
+    {
+      "id": "ixo-product-designer",
+      "title": "Product Designer",
+      "platform": "IXO",
+      "summary": "building Figma exercises and critiquing AI-generated interfaces (2+ yrs)",
+      "pay": {
+        "text": "$63–$126/hr",
+        "currency": "USD",
+        "min": 63,
+        "max": 126,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "10+ hrs/wk",
+      "posted": "2026-09-22",
+      "fields": [
+        "ux-design"
+      ],
+      "remote": true,
+      "posting_url": "https://ixotalent.com/opportunities/shipped-product-ui-figma-benchmark-designer",
+      "apply_url": "https://ixotalent.com/opportunities/shipped-product-ui-figma-benchmark-designer"
     },
     {
       "id": "dataannotation-designer-ai-training",
@@ -302,7 +450,102 @@
         "graphic-design"
       ],
       "remote": true,
+      "posting_url": "https://www.dataannotation.tech/job-board/designer",
       "apply_url": "https://www.dataannotation.tech/job-board/designer"
+    },
+    {
+      "id": "handshake-2d-design-expert",
+      "title": "2D Design Expert",
+      "platform": "Handshake",
+      "summary": "writing and reviewing pixel art, sprite and 2D animation tasks (degree, 2+ yrs using LibreSprite)",
+      "pay": {
+        "text": "Up to $125/hr",
+        "currency": "USD",
+        "min": null,
+        "max": 125,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "Flexible hours",
+      "posted": "2026-11-01",
+      "fields": [
+        "motion-design",
+        "graphic-design"
+      ],
+      "remote": true,
+      "posting_url": "https://joinhandshake.com/ai/opportunities/2d-design-expert/",
+      "apply_url": "https://joinhandshake.com/move-program/referral?referralCode=ABCCF6&utm_source=referral"
+    },
+    {
+      "id": "handshake-digital-illustrator",
+      "title": "Digital Illustrator",
+      "platform": "Handshake",
+      "summary": "testing AI on illustration work in tools like GIMP, Inkscape and Krita (degree required)",
+      "pay": {
+        "text": "Up to $125/hr",
+        "currency": "USD",
+        "min": null,
+        "max": 125,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "Flexible hours",
+      "posted": "2026-11-01",
+      "fields": [
+        "graphic-design"
+      ],
+      "remote": true,
+      "posting_url": "https://joinhandshake.com/ai/opportunities/digital-illustrator/",
+      "apply_url": "https://joinhandshake.com/move-program/referral?referralCode=ABCCF6&utm_source=referral"
+    },
+    {
+      "id": "handshake-video-editors",
+      "title": "Video Editors",
+      "platform": "Handshake",
+      "summary": "writing and reviewing editing tasks from real timelines (OpenShot experience)",
+      "pay": {
+        "text": "Up to $125/hr",
+        "currency": "USD",
+        "min": null,
+        "max": 125,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "Flexible hours",
+      "posted": "2026-11-01",
+      "fields": [
+        "video-editing",
+        "motion-design"
+      ],
+      "remote": true,
+      "posting_url": "https://joinhandshake.com/ai/opportunities/video-editors/",
+      "apply_url": "https://joinhandshake.com/move-program/referral?referralCode=ABCCF6&utm_source=referral"
+    },
+    {
+      "id": "handshake-3d-modeler",
+      "title": "3D Modeler",
+      "platform": "Handshake",
+      "summary": "writing and reviewing modeling, texturing and rigging tasks in Blender",
+      "pay": {
+        "text": "Up to $125/hr",
+        "currency": "USD",
+        "min": null,
+        "max": 125,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "Flexible hours",
+      "posted": "2026-11-01",
+      "fields": [
+        "3d"
+      ],
+      "remote": true,
+      "posting_url": "https://joinhandshake.com/ai/opportunities/3d-modeler/",
+      "apply_url": "https://joinhandshake.com/move-program/referral?referralCode=ABCCF6&utm_source=referral"
     },
     {
       "id": "begun-graphic-and-information-designer",
@@ -324,6 +567,7 @@
         "graphic-design"
       ],
       "remote": true,
+      "posting_url": "https://app.begun.com/opportunities/expert-opportunity-graphic-and-information-designer-100-hr?ref=kienzyh44eo2",
       "apply_url": "https://app.begun.com/opportunities/expert-opportunity-graphic-and-information-designer-100-hr?ref=kienzyh44eo2"
     },
     {
@@ -346,6 +590,7 @@
         "graphic-design"
       ],
       "remote": true,
+      "posting_url": "https://joinhandshake.com/ai/opportunities/visual-design-professional/",
       "apply_url": "https://joinhandshake.com/move-program/referral?referralCode=ABCCF6&utm_source=referral"
     },
     {
@@ -368,6 +613,7 @@
         "motion-design"
       ],
       "remote": true,
+      "posting_url": "https://work.mercor.com/jobs/list_AAABoa1rvJBdN-DTyENP7KJ4/senior-motion-designer-creative-technologist-ai-evaluation?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform",
       "apply_url": "https://work.mercor.com/jobs/list_AAABoa1rvJBdN-DTyENP7KJ4/senior-motion-designer-creative-technologist-ai-evaluation?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
     },
     {
@@ -390,6 +636,7 @@
         "graphic-design"
       ],
       "remote": true,
+      "posting_url": "https://work.mercor.com/jobs/list_AAABoa1r0Q2Xlj69bvJGq7d-/brand-advertising-art-director-ai-evaluation?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform",
       "apply_url": "https://work.mercor.com/jobs/list_AAABoa1r0Q2Xlj69bvJGq7d-/brand-advertising-art-director-ai-evaluation?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
     },
     {
@@ -412,6 +659,7 @@
         "graphic-design"
       ],
       "remote": true,
+      "posting_url": "https://work.mercor.com/jobs/list_AAABoa1r6s480sXRHpNIq6eg/editorial-deck-document-designer-ai-evaluation?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform",
       "apply_url": "https://work.mercor.com/jobs/list_AAABoa1r6s480sXRHpNIq6eg/editorial-deck-document-designer-ai-evaluation?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
     },
     {
@@ -434,6 +682,7 @@
         "video-editing"
       ],
       "remote": true,
+      "posting_url": "https://work.mercor.com/jobs/list_AAABoa1gUkpcGLZXlqdBXK5J/commercial-video-editor-post-production-lead-ai-evaluation?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform",
       "apply_url": "https://work.mercor.com/jobs/list_AAABoa1gUkpcGLZXlqdBXK5J/commercial-video-editor-post-production-lead-ai-evaluation?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
     },
     {
@@ -456,6 +705,7 @@
         "3d"
       ],
       "remote": true,
+      "posting_url": "https://work.mercor.com/jobs/list_AAABoa1sG_xxohFZc4dMB4BX?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform",
       "apply_url": "https://work.mercor.com/jobs/list_AAABoa1sG_xxohFZc4dMB4BX?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
     },
     {
@@ -479,6 +729,7 @@
         "motion-design"
       ],
       "remote": true,
+      "posting_url": "https://work.mercor.com/jobs/list_AAABoa1sCbPwvr1_PhpCHLux?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform",
       "apply_url": "https://work.mercor.com/jobs/list_AAABoa1sCbPwvr1_PhpCHLux?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
     },
     {
@@ -501,7 +752,288 @@
         "video-editing"
       ],
       "remote": true,
+      "posting_url": "https://work.mercor.com/jobs/list_AAABoa1sLA0lq8iNfmRFUqbI/music-producer-audio-post-specialist-ai-evaluation?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform",
       "apply_url": "https://work.mercor.com/jobs/list_AAABoa1sLA0lq8iNfmRFUqbI/music-producer-audio-post-specialist-ai-evaluation?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
+    },
+    {
+      "id": "rise-data-labs-product-ux-ui-design-expert",
+      "title": "Product & UX/UI Design Expert",
+      "platform": "Rise Data Labs",
+      "summary": "writing design briefs and reviewing AI-made mockups for usability and accessibility",
+      "pay": {
+        "text": "$60–$120/hr",
+        "currency": "USD",
+        "min": 60,
+        "max": 120,
+        "unit": "hour"
+      },
+      "who_can_apply": "Most countries",
+      "open_outside_us": true,
+      "work_type": "Contract",
+      "posted": "2026-11-19",
+      "fields": [
+        "ux-design"
+      ],
+      "remote": true,
+      "posting_url": "https://experts.risedatalabs.com/jobs/product-ux%2Fui-design-expert-%E2%80%94-ai-training-evaluation-60bbs",
+      "apply_url": "https://experts.risedatalabs.com/jobs/product-ux%2Fui-design-expert-%E2%80%94-ai-training-evaluation-60bbs"
+    },
+    {
+      "id": "ixo-visual-art-curator",
+      "title": "Visual Art Curator",
+      "platform": "IXO",
+      "summary": "picking the strongest images and explaining why",
+      "pay": {
+        "text": "$23–$111/hr",
+        "currency": "USD",
+        "min": 23,
+        "max": 111,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "Contract",
+      "posted": "2026-10-06",
+      "fields": [
+        "graphic-design",
+        "photography"
+      ],
+      "remote": true,
+      "posting_url": "https://ixotalent.com/opportunities/visual-art-aesthetic-evaluation-specialist",
+      "apply_url": "https://ixotalent.com/opportunities/visual-art-aesthetic-evaluation-specialist"
+    },
+    {
+      "id": "ixo-graphic-designer",
+      "title": "Graphic Designer",
+      "platform": "IXO",
+      "summary": "creating and annotating layouts to test AI on type, brand and structure",
+      "pay": {
+        "text": "$21–$111/hr",
+        "currency": "USD",
+        "min": 21,
+        "max": 111,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "Contract",
+      "posted": "2026-09-22",
+      "fields": [
+        "graphic-design"
+      ],
+      "remote": true,
+      "posting_url": "https://ixotalent.com/opportunities/brand-typography-layout-benchmark-designer",
+      "apply_url": "https://ixotalent.com/opportunities/brand-typography-layout-benchmark-designer"
+    },
+    {
+      "id": "mercor-senior-3d-creative-technologist-real-time-3d-and-web",
+      "title": "Senior 3D Creative Technologist (Real-time 3D and Web)",
+      "platform": "Mercor",
+      "summary": "building and judging interactive 3D scenes with Three.js, WebGL and Blender (US only, W-2, 7+ yrs)",
+      "pay": {
+        "text": "$80–$110/hr",
+        "currency": "USD",
+        "min": 80,
+        "max": 110,
+        "unit": "hour"
+      },
+      "who_can_apply": "US only",
+      "open_outside_us": false,
+      "work_type": "40 hrs/wk",
+      "posted": "2026-11-25",
+      "fields": [
+        "3d"
+      ],
+      "remote": true,
+      "posting_url": "https://work.mercor.com/jobs/list_AAABohP5Jqaj1-rfqpJFXrRD/senior-3-d-creative-technologist-real-time-3-d-and-web?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform",
+      "apply_url": "https://work.mercor.com/jobs/list_AAABohP5Jqaj1-rfqpJFXrRD/senior-3-d-creative-technologist-real-time-3-d-and-web?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
+    },
+    {
+      "id": "mercor-senior-game-designer-ai-prototyping",
+      "title": "Senior Game Designer (AI Prototyping)",
+      "platform": "Mercor",
+      "summary": "prototyping games with AI tools and judging mechanics, feel and HUD design (US only, W-2, 7+ yrs)",
+      "pay": {
+        "text": "$80–$110/hr",
+        "currency": "USD",
+        "min": 80,
+        "max": 110,
+        "unit": "hour"
+      },
+      "who_can_apply": "US only",
+      "open_outside_us": false,
+      "work_type": "40 hrs/wk",
+      "posted": "2026-11-25",
+      "fields": [
+        "ux-design",
+        "3d"
+      ],
+      "remote": true,
+      "posting_url": "https://work.mercor.com/jobs/list_AAABohP5LZ6aNkRjkl1FMIMu/senior-game-designer-ai-prototyping?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform",
+      "apply_url": "https://work.mercor.com/jobs/list_AAABohP5LZ6aNkRjkl1FMIMu/senior-game-designer-ai-prototyping?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
+    },
+    {
+      "id": "ypai-photo-editor-or-retoucher",
+      "title": "Photo Editor or Retoucher",
+      "platform": "YPAI",
+      "summary": "checking AI-made and AI-edited images for skin, edges, masks and color (US and Canada; rate varies by project)",
+      "pay": {
+        "text": "$48–$100/hr",
+        "currency": "USD",
+        "min": 48,
+        "max": 100,
+        "unit": "hour"
+      },
+      "who_can_apply": "Regional",
+      "open_outside_us": true,
+      "work_type": "Freelance",
+      "posted": "2026-12-20",
+      "fields": [
+        "photography"
+      ],
+      "remote": true,
+      "posting_url": "https://freelancer.ypai.ai/jobs/openings/photo-editor-retoucher-ai-training-north-america?via=BBJQC9PC",
+      "apply_url": "https://freelancer.ypai.ai/jobs/openings/photo-editor-retoucher-ai-training-north-america?via=BBJQC9PC"
+    },
+    {
+      "id": "ypai-photographer-or-cinematographer",
+      "title": "Photographer or Cinematographer",
+      "platform": "YPAI",
+      "summary": "judging AI-made photos and film stills on light, lens and composition (US and Canada; rate varies by project)",
+      "pay": {
+        "text": "$48–$100/hr",
+        "currency": "USD",
+        "min": 48,
+        "max": 100,
+        "unit": "hour"
+      },
+      "who_can_apply": "Regional",
+      "open_outside_us": true,
+      "work_type": "Freelance",
+      "posted": "2026-12-20",
+      "fields": [
+        "photography",
+        "video-editing"
+      ],
+      "remote": true,
+      "posting_url": "https://freelancer.ypai.ai/jobs/openings/photographer-cinematographer-ai-training-north-america?via=BBJQC9PC",
+      "apply_url": "https://freelancer.ypai.ai/jobs/openings/photographer-cinematographer-ai-training-north-america?via=BBJQC9PC"
+    },
+    {
+      "id": "ypai-set-or-production-designer",
+      "title": "Set or Production Designer",
+      "platform": "YPAI",
+      "summary": "reviewing AI-made sets and environments for space, period and materials (US and Canada; rate varies by project)",
+      "pay": {
+        "text": "$48–$100/hr",
+        "currency": "USD",
+        "min": 48,
+        "max": 100,
+        "unit": "hour"
+      },
+      "who_can_apply": "Regional",
+      "open_outside_us": true,
+      "work_type": "Freelance",
+      "posted": "2026-12-20",
+      "fields": [
+        "video-editing"
+      ],
+      "remote": true,
+      "posting_url": "https://freelancer.ypai.ai/jobs/openings/set-production-designer-ai-training-north-america?via=BBJQC9PC",
+      "apply_url": "https://freelancer.ypai.ai/jobs/openings/set-production-designer-ai-training-north-america?via=BBJQC9PC"
+    },
+    {
+      "id": "ypai-art-buyer-or-creative-producer",
+      "title": "Art Buyer or Creative Producer",
+      "platform": "YPAI",
+      "summary": "deciding whether AI-made images are good enough to buy (US and Canada; rate varies by project)",
+      "pay": {
+        "text": "$48–$100/hr",
+        "currency": "USD",
+        "min": 48,
+        "max": 100,
+        "unit": "hour"
+      },
+      "who_can_apply": "Regional",
+      "open_outside_us": true,
+      "work_type": "Freelance",
+      "posted": "2026-12-19",
+      "fields": [
+        "photography",
+        "graphic-design"
+      ],
+      "remote": true,
+      "posting_url": "https://freelancer.ypai.ai/jobs/openings/art-buyer-creative-producer-ai-training-north-america?via=BBJQC9PC",
+      "apply_url": "https://freelancer.ypai.ai/jobs/openings/art-buyer-creative-producer-ai-training-north-america?via=BBJQC9PC"
+    },
+    {
+      "id": "ypai-graphic-and-editorial-designer",
+      "title": "Graphic and Editorial Designer",
+      "platform": "YPAI",
+      "summary": "critiquing AI-made images, layouts and pages on hierarchy, type and grid (US and Canada; rate varies by project)",
+      "pay": {
+        "text": "$20–$100/hr",
+        "currency": "USD",
+        "min": 20,
+        "max": 100,
+        "unit": "hour"
+      },
+      "who_can_apply": "Regional",
+      "open_outside_us": true,
+      "work_type": "Freelance",
+      "posted": "2026-12-20",
+      "fields": [
+        "graphic-design"
+      ],
+      "remote": true,
+      "posting_url": "https://freelancer.ypai.ai/jobs/openings/graphic-editorial-designer-ai-training-north-america?via=BBJQC9PC",
+      "apply_url": "https://freelancer.ypai.ai/jobs/openings/graphic-editorial-designer-ai-training-north-america?via=BBJQC9PC"
+    },
+    {
+      "id": "ixo-video-editing-expert",
+      "title": "Video Editing Expert",
+      "platform": "IXO",
+      "summary": "building editing exercises and judging AI-made video for pacing and continuity (2+ yrs)",
+      "pay": {
+        "text": "$53–$95/hr",
+        "currency": "USD",
+        "min": 53,
+        "max": 95,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "10+ hrs/wk",
+      "posted": "2026-10-08",
+      "fields": [
+        "video-editing"
+      ],
+      "remote": true,
+      "posting_url": "https://ixotalent.com/opportunities/video-editing-expert",
+      "apply_url": "https://ixotalent.com/opportunities/video-editing-expert"
+    },
+    {
+      "id": "ypai-3d-technical-artist",
+      "title": "3D Technical Artist",
+      "platform": "YPAI",
+      "summary": "building clean, correctly scaled 3D assets for AI simulation (US and Canada; rate varies by project)",
+      "pay": {
+        "text": "$29–$95/hr",
+        "currency": "USD",
+        "min": 29,
+        "max": 95,
+        "unit": "hour"
+      },
+      "who_can_apply": "Regional",
+      "open_outside_us": true,
+      "work_type": "Freelance",
+      "posted": "2026-12-19",
+      "fields": [
+        "3d"
+      ],
+      "remote": true,
+      "posting_url": "https://freelancer.ypai.ai/jobs/openings/3d-technical-artist-ai-training-north-america?via=BBJQC9PC",
+      "apply_url": "https://freelancer.ypai.ai/jobs/openings/3d-technical-artist-ai-training-north-america?via=BBJQC9PC"
     },
     {
       "id": "afterquery-ui-ux-designer-expert",
@@ -523,7 +1055,123 @@
         "ux-design"
       ],
       "remote": true,
+      "posting_url": "https://experts.afterquery.com/apply/ui-ux-designer-expert?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2",
       "apply_url": "https://experts.afterquery.com/apply/ui-ux-designer-expert?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2"
+    },
+    {
+      "id": "braintrust-architectural-interior-visualization-specialist-ai-training",
+      "title": "Architectural & Interior Visualization Specialist - AI Training",
+      "platform": "Braintrust",
+      "summary": "plan-to-render tasks and floor plan reviews for Google DeepMind (US only, 5+ yrs)",
+      "pay": {
+        "text": "$55–$85/hr",
+        "currency": "USD",
+        "min": 55,
+        "max": 85,
+        "unit": "hour"
+      },
+      "who_can_apply": "US only",
+      "open_outside_us": false,
+      "work_type": "20 hrs/wk",
+      "posted": "2026-12-01",
+      "fields": [
+        "3d"
+      ],
+      "remote": true,
+      "posting_url": "https://app.usebraintrust.com/jobs/19242?ref=samantha1362",
+      "apply_url": "https://app.usebraintrust.com/r/samantha1362/"
+    },
+    {
+      "id": "braintrust-3d-product-visualization-artist-blender-cad-ai-training",
+      "title": "3D Product Visualization Artist – Blender + CAD - AI Training",
+      "platform": "Braintrust",
+      "summary": "creating and reviewing photorealistic product visuals for Google DeepMind (US only, 5+ yrs)",
+      "pay": {
+        "text": "$55–$85/hr",
+        "currency": "USD",
+        "min": 55,
+        "max": 85,
+        "unit": "hour"
+      },
+      "who_can_apply": "US only",
+      "open_outside_us": false,
+      "work_type": "20 hrs/wk",
+      "posted": "2026-12-01",
+      "fields": [
+        "3d"
+      ],
+      "remote": true,
+      "posting_url": "https://app.usebraintrust.com/jobs/19240?ref=samantha1362",
+      "apply_url": "https://app.usebraintrust.com/r/samantha1362/"
+    },
+    {
+      "id": "ixo-video-editor",
+      "title": "Video Editor",
+      "platform": "IXO",
+      "summary": "segmenting and labeling footage in Premiere Pro, Resolve, Final Cut or Avid",
+      "pay": {
+        "text": "$16–$84/hr",
+        "currency": "USD",
+        "min": 16,
+        "max": 84,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "Contract",
+      "posted": "2026-09-22",
+      "fields": [
+        "video-editing"
+      ],
+      "remote": true,
+      "posting_url": "https://ixotalent.com/opportunities/avid-media-composer-video-data-annotation-specialist",
+      "apply_url": "https://ixotalent.com/opportunities/avid-media-composer-video-data-annotation-specialist"
+    },
+    {
+      "id": "begun-creative-director-art-director",
+      "title": "Creative Director / Art Director",
+      "platform": "Begun",
+      "summary": "creating and refining AI-made pitch decks, concept boards and campaign presentations (6+ yrs)",
+      "pay": {
+        "text": "$80/hr",
+        "currency": "USD",
+        "min": 80,
+        "max": 80,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "Flexible hours",
+      "posted": "2026-07-11",
+      "fields": [
+        "graphic-design"
+      ],
+      "remote": true,
+      "posting_url": "https://app.begun.com/opportunities/creative-director-art-director?ref=kienzyh44eo2",
+      "apply_url": "https://app.begun.com/opportunities/creative-director-art-director?ref=kienzyh44eo2"
+    },
+    {
+      "id": "begun-brand-creative-direction-marketing-collateral",
+      "title": "Brand / Creative Direction & Marketing Collateral",
+      "platform": "Begun",
+      "summary": "creating and refining AI-made brand decks, creative briefs and identity guidelines (5+ yrs)",
+      "pay": {
+        "text": "$80/hr",
+        "currency": "USD",
+        "min": 80,
+        "max": 80,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "Flexible hours",
+      "posted": "2026-08-15",
+      "fields": [
+        "graphic-design"
+      ],
+      "remote": true,
+      "posting_url": "https://app.begun.com/opportunities/brand-creative-direction-marketing-collateral?ref=kienzyh44eo2",
+      "apply_url": "https://app.begun.com/opportunities/brand-creative-direction-marketing-collateral?ref=kienzyh44eo2"
     },
     {
       "id": "mercor-graphic-ux-ui-designer-talent-network",
@@ -546,6 +1194,7 @@
         "graphic-design"
       ],
       "remote": true,
+      "posting_url": "https://work.mercor.com/jobs/list_AAABnJ0LvLdNuRT_1I9Iib8_?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform",
       "apply_url": "https://work.mercor.com/jobs/list_AAABnJ0LvLdNuRT_1I9Iib8_?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
     },
     {
@@ -568,6 +1217,7 @@
         "graphic-design"
       ],
       "remote": true,
+      "posting_url": "https://work.mercor.com/jobs/list_AAABoKOQYnwSIWKGcHtHKYnW/arts-design-expert?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform",
       "apply_url": "https://work.mercor.com/jobs/list_AAABoKOQYnwSIWKGcHtHKYnW/arts-design-expert?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
     },
     {
@@ -592,6 +1242,7 @@
         "3d"
       ],
       "remote": true,
+      "posting_url": "https://www.alignerr.com/jobs/906b1e0a-97c9-4d9b-ab5a-1a63b4243dc2",
       "apply_url": "https://www.alignerr.com/jobs/906b1e0a-97c9-4d9b-ab5a-1a63b4243dc2"
     },
     {
@@ -614,7 +1265,78 @@
         "graphic-design"
       ],
       "remote": true,
+      "posting_url": "https://www.alignerr.com/jobs/61ea2734-6f35-409a-a6ba-c3ecb3c6f01a",
       "apply_url": "https://www.alignerr.com/jobs/61ea2734-6f35-409a-a6ba-c3ecb3c6f01a"
+    },
+    {
+      "id": "braintrust-music-producer-audio-post-specialist-ai-training",
+      "title": "Music Producer & Audio Post Specialist - AI Training",
+      "platform": "Braintrust",
+      "summary": "multi-stem music, voiceover and sound effects tasks for Google DeepMind (US only, 5+ yrs)",
+      "pay": {
+        "text": "$55–$80/hr",
+        "currency": "USD",
+        "min": 55,
+        "max": 80,
+        "unit": "hour"
+      },
+      "who_can_apply": "US only",
+      "open_outside_us": false,
+      "work_type": "20 hrs/wk",
+      "posted": "2026-12-01",
+      "fields": [],
+      "remote": true,
+      "posting_url": "https://app.usebraintrust.com/jobs/19243?ref=samantha1362",
+      "apply_url": "https://app.usebraintrust.com/r/samantha1362/"
+    },
+    {
+      "id": "micro1-creative-professional-domain-expert",
+      "title": "Creative Professional (Domain Expert)",
+      "platform": "micro1",
+      "summary": "judging AI-made concepts, design direction, storyboards and edits (US or Canada; must work full time in a creative role)",
+      "pay": {
+        "text": "$20–$80/hr",
+        "currency": "USD",
+        "min": 20,
+        "max": 80,
+        "unit": "hour"
+      },
+      "who_can_apply": "Regional",
+      "open_outside_us": true,
+      "work_type": "Contract",
+      "posted": "2026-12-06",
+      "fields": [
+        "graphic-design",
+        "video-editing",
+        "motion-design",
+        "photography"
+      ],
+      "remote": true,
+      "posting_url": "https://jobs.micro1.ai/post/1dbbf244-6499-4ad8-8472-7063034bcd61?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
+      "apply_url": "https://jobs.micro1.ai/post/1dbbf244-6499-4ad8-8472-7063034bcd61?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "id": "ypai-creative-industry-professional",
+      "title": "Creative Industry Professional",
+      "platform": "YPAI",
+      "summary": "critiquing AI-made creative work against its brief (US and Canada; rate varies by project)",
+      "pay": {
+        "text": "$19–$76/hr",
+        "currency": "USD",
+        "min": 19,
+        "max": 76,
+        "unit": "hour"
+      },
+      "who_can_apply": "Regional",
+      "open_outside_us": true,
+      "work_type": "Freelance",
+      "posted": "2026-12-20",
+      "fields": [
+        "graphic-design"
+      ],
+      "remote": true,
+      "posting_url": "https://freelancer.ypai.ai/jobs/openings/creative-industry-professional-ai-training-north-america?via=BBJQC9PC",
+      "apply_url": "https://freelancer.ypai.ai/jobs/openings/creative-industry-professional-ai-training-north-america?via=BBJQC9PC"
     },
     {
       "id": "afterquery-video-editor-post-production-expert",
@@ -637,7 +1359,31 @@
         "motion-design"
       ],
       "remote": true,
+      "posting_url": "https://experts.afterquery.com/apply/video-editor-post-production-expert?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2",
       "apply_url": "https://experts.afterquery.com/apply/video-editor-post-production-expert?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2"
+    },
+    {
+      "id": "begun-presentation-specialist-visual-graphics-designer",
+      "title": "Presentation Specialist / Visual Graphics Designer",
+      "platform": "Begun",
+      "summary": "improving AI-made slides, charts and templates (4+ yrs in consulting presentation services)",
+      "pay": {
+        "text": "$70/hr",
+        "currency": "USD",
+        "min": 70,
+        "max": 70,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "Flexible hours",
+      "posted": "2026-07-11",
+      "fields": [
+        "graphic-design"
+      ],
+      "remote": true,
+      "posting_url": "https://app.begun.com/opportunities/presentation-specialist?ref=kienzyh44eo2",
+      "apply_url": "https://app.begun.com/opportunities/presentation-specialist?ref=kienzyh44eo2"
     },
     {
       "id": "mercor-application-users-powerpoint-on-windows",
@@ -659,6 +1405,7 @@
         "graphic-design"
       ],
       "remote": true,
+      "posting_url": "https://work.mercor.com/jobs/list_AAABoJgvaf2xJcx9tANJF5O8/application-users-powerpoint-on-windows-professionals?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform",
       "apply_url": "https://work.mercor.com/jobs/list_AAABoJgvaf2xJcx9tANJF5O8/application-users-powerpoint-on-windows-professionals?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
     },
     {
@@ -681,7 +1428,31 @@
         "graphic-design"
       ],
       "remote": true,
+      "posting_url": "https://experts.afterquery.com/apply/graphic-designer-expert?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2",
       "apply_url": "https://experts.afterquery.com/apply/graphic-designer-expert?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2"
+    },
+    {
+      "id": "ixo-powerpoint-design-specialist",
+      "title": "PowerPoint Design Specialist",
+      "platform": "IXO",
+      "summary": "writing and reviewing slide layout, chart and animation exercises",
+      "pay": {
+        "text": "$53/hr",
+        "currency": "USD",
+        "min": 53,
+        "max": 53,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "Contract",
+      "posted": "2026-09-22",
+      "fields": [
+        "graphic-design"
+      ],
+      "remote": true,
+      "posting_url": "https://ixotalent.com/opportunities/office-document-and-presentation-evaluator",
+      "apply_url": "https://ixotalent.com/opportunities/office-document-and-presentation-evaluator"
     },
     {
       "id": "braintrust-editorial-deck-document-designer-ai-training",
@@ -703,7 +1474,77 @@
         "graphic-design"
       ],
       "remote": true,
-      "apply_url": "https://app.usebraintrust.com/jobs/19241"
+      "posting_url": "https://app.usebraintrust.com/jobs/19241?ref=samantha1362",
+      "apply_url": "https://app.usebraintrust.com/r/samantha1362/"
+    },
+    {
+      "id": "braintrust-brand-advertising-art-director",
+      "title": "Brand & Advertising Art Director",
+      "platform": "Braintrust",
+      "summary": "creating brand and ad references and judging AI-made designs for Google DeepMind (US only, 3+ yrs)",
+      "pay": {
+        "text": "$30–$52/hr",
+        "currency": "USD",
+        "min": 30,
+        "max": 52,
+        "unit": "hour"
+      },
+      "who_can_apply": "US only",
+      "open_outside_us": false,
+      "work_type": "20 hrs/wk",
+      "posted": "2026-12-01",
+      "fields": [
+        "graphic-design"
+      ],
+      "remote": true,
+      "posting_url": "https://app.usebraintrust.com/jobs/19238?ref=samantha1362",
+      "apply_url": "https://app.usebraintrust.com/r/samantha1362/"
+    },
+    {
+      "id": "braintrust-motion-designer-creative-technologist",
+      "title": "Motion Designer / Creative Technologist",
+      "platform": "Braintrust",
+      "summary": "animated ads and code-driven motion graphics for Google DeepMind (US only, 3+ yrs)",
+      "pay": {
+        "text": "$30–$52/hr",
+        "currency": "USD",
+        "min": 30,
+        "max": 52,
+        "unit": "hour"
+      },
+      "who_can_apply": "US only",
+      "open_outside_us": false,
+      "work_type": "39 hrs/wk",
+      "posted": "2026-12-01",
+      "fields": [
+        "motion-design"
+      ],
+      "remote": true,
+      "posting_url": "https://app.usebraintrust.com/jobs/19237?ref=samantha1362",
+      "apply_url": "https://app.usebraintrust.com/r/samantha1362/"
+    },
+    {
+      "id": "braintrust-commercial-video-editor-post-lead",
+      "title": "Commercial Video Editor & Post Lead",
+      "platform": "Braintrust",
+      "summary": "reference ad edits, pacing and continuity work for Google DeepMind (US only, 3+ yrs)",
+      "pay": {
+        "text": "$30–$52/hr",
+        "currency": "USD",
+        "min": 30,
+        "max": 52,
+        "unit": "hour"
+      },
+      "who_can_apply": "US only",
+      "open_outside_us": false,
+      "work_type": "20 hrs/wk",
+      "posted": "2026-12-01",
+      "fields": [
+        "video-editing"
+      ],
+      "remote": true,
+      "posting_url": "https://app.usebraintrust.com/jobs/19236?ref=samantha1362",
+      "apply_url": "https://app.usebraintrust.com/r/samantha1362/"
     },
     {
       "id": "sme-careers-senior-video-editor",
@@ -725,6 +1566,7 @@
         "video-editing"
       ],
       "remote": true,
+      "posting_url": "https://sme.careers/apply?referral=ff26a7bc-ba83-4504-a20d-8a65589f22d3",
       "apply_url": "https://sme.careers/apply?referral=ff26a7bc-ba83-4504-a20d-8a65589f22d3"
     },
     {
@@ -747,7 +1589,31 @@
         "graphic-design"
       ],
       "remote": true,
+      "posting_url": "https://experts.afterquery.com/apply/powerpoint?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2",
       "apply_url": "https://experts.afterquery.com/apply/powerpoint?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2"
+    },
+    {
+      "id": "handshake-photo-editing-expert",
+      "title": "Photo Editing Expert",
+      "platform": "Handshake",
+      "summary": "writing photo editing prompts and evaluating AI responses (degree required)",
+      "pay": {
+        "text": "Up to $50/hr",
+        "currency": "USD",
+        "min": null,
+        "max": 50,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "Flexible hours",
+      "posted": "2026-11-01",
+      "fields": [
+        "photography"
+      ],
+      "remote": true,
+      "posting_url": "https://joinhandshake.com/ai/opportunities/photo-editing-expert/",
+      "apply_url": "https://joinhandshake.com/move-program/referral?referralCode=ABCCF6&utm_source=referral"
     },
     {
       "id": "afterquery-3d-designer-blender-expert",
@@ -770,6 +1636,7 @@
         "motion-design"
       ],
       "remote": true,
+      "posting_url": "https://experts.afterquery.com/apply/3d?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2",
       "apply_url": "https://experts.afterquery.com/apply/3d?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2"
     },
     {
@@ -793,6 +1660,7 @@
         "graphic-design"
       ],
       "remote": true,
+      "posting_url": "https://jobs.micro1.ai/post/98885f6c-0276-4d24-a965-76f7520a8975?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
       "apply_url": "https://jobs.micro1.ai/post/98885f6c-0276-4d24-a965-76f7520a8975?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
@@ -816,6 +1684,7 @@
         "photography"
       ],
       "remote": true,
+      "posting_url": "https://jobs.micro1.ai/post/ab1ebb4a-5a7a-44c3-81e2-226bbcf2ff74?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
       "apply_url": "https://jobs.micro1.ai/post/ab1ebb4a-5a7a-44c3-81e2-226bbcf2ff74?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
@@ -838,6 +1707,7 @@
         "photography"
       ],
       "remote": true,
+      "posting_url": "https://jobs.micro1.ai/post/2208e450-8d5c-4f72-9b6e-a70e71c9e049?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
       "apply_url": "https://jobs.micro1.ai/post/2208e450-8d5c-4f72-9b6e-a70e71c9e049?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
@@ -860,6 +1730,7 @@
         "photography"
       ],
       "remote": true,
+      "posting_url": "https://jobs.micro1.ai/post/e4103061-f0e7-49a2-8fb2-e1a81e762cd0?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
       "apply_url": "https://jobs.micro1.ai/post/e4103061-f0e7-49a2-8fb2-e1a81e762cd0?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
@@ -882,7 +1753,78 @@
         "photography"
       ],
       "remote": true,
+      "posting_url": "https://jobs.micro1.ai/post/5d87f34f-80f5-40c9-bceb-031d2c881d82?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
       "apply_url": "https://jobs.micro1.ai/post/5d87f34f-80f5-40c9-bceb-031d2c881d82?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "id": "mercor-application-users-photoshop-on-windows",
+      "title": "Application Users - Photoshop on Windows",
+      "platform": "Mercor",
+      "summary": "using Photoshop on your own Windows PC to train AI",
+      "pay": {
+        "text": "$30–$40/hr",
+        "currency": "USD",
+        "min": 30,
+        "max": 40,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "Hourly contract",
+      "posted": "2026-09-23",
+      "fields": [
+        "photography",
+        "graphic-design"
+      ],
+      "remote": true,
+      "posting_url": "https://work.mercor.com/jobs/list_AAABoJgmvv154mBck81Ez4MZ/application-users-photoshop-on-windows-generalist?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform",
+      "apply_url": "https://work.mercor.com/jobs/list_AAABoJgmvv154mBck81Ez4MZ/application-users-photoshop-on-windows-generalist?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
+    },
+    {
+      "id": "mercor-application-users-adobe-illustrator-on-windows",
+      "title": "Application Users - Adobe Illustrator on Windows",
+      "platform": "Mercor",
+      "summary": "using Illustrator on your own Windows PC to train AI",
+      "pay": {
+        "text": "$30–$40/hr",
+        "currency": "USD",
+        "min": 30,
+        "max": 40,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "Hourly contract",
+      "posted": "2026-09-23",
+      "fields": [
+        "graphic-design"
+      ],
+      "remote": true,
+      "posting_url": "https://work.mercor.com/jobs/list_AAABoJgm29LSpSu7mYtHu76n/application-users-adobe-illustrator-on-windows-generalist?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform",
+      "apply_url": "https://work.mercor.com/jobs/list_AAABoJgm29LSpSu7mYtHu76n/application-users-adobe-illustrator-on-windows-generalist?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
+    },
+    {
+      "id": "mercor-application-users-blender-on-windows",
+      "title": "Application Users - Blender on Windows",
+      "platform": "Mercor",
+      "summary": "using Blender on your own Windows PC to train AI",
+      "pay": {
+        "text": "$30–$40/hr",
+        "currency": "USD",
+        "min": 30,
+        "max": 40,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "Hourly contract",
+      "posted": "2026-09-23",
+      "fields": [
+        "3d"
+      ],
+      "remote": true,
+      "posting_url": "https://work.mercor.com/jobs/list_AAABoJgm6x9CphybYGBCw71A/application-users-blender-on-windows-generalist?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform",
+      "apply_url": "https://work.mercor.com/jobs/list_AAABoJgm6x9CphybYGBCw71A/application-users-blender-on-windows-generalist?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
     },
     {
       "id": "micro1-video-production-specialist",
@@ -904,6 +1846,7 @@
         "video-editing"
       ],
       "remote": true,
+      "posting_url": "https://jobs.micro1.ai/post/96670012-085e-4670-b6f6-df92381fb572?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
       "apply_url": "https://jobs.micro1.ai/post/96670012-085e-4670-b6f6-df92381fb572?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
@@ -926,7 +1869,56 @@
         "video-editing"
       ],
       "remote": true,
+      "posting_url": "https://jobs.micro1.ai/post/90aad87f-d015-470f-bbc4-35844448ab65?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
       "apply_url": "https://jobs.micro1.ai/post/90aad87f-d015-470f-bbc4-35844448ab65?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "id": "ixo-cgi-video-editor",
+      "title": "CGI Video Editor",
+      "platform": "IXO",
+      "summary": "editing animation and robotics footage for AI training (degree required)",
+      "pay": {
+        "text": "$23–$37/hr",
+        "currency": "USD",
+        "min": 23,
+        "max": 37,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "Contract",
+      "posted": "2026-10-08",
+      "fields": [
+        "video-editing",
+        "motion-design"
+      ],
+      "remote": true,
+      "posting_url": "https://ixotalent.com/opportunities/cgi-video-editor",
+      "apply_url": "https://ixotalent.com/opportunities/cgi-video-editor"
+    },
+    {
+      "id": "ixo-3d-animator-and-cgi-artist",
+      "title": "3D Animator and CGI Artist",
+      "platform": "IXO",
+      "summary": "animating characters and labeling motion, rigging and effects",
+      "pay": {
+        "text": "$23–$37/hr",
+        "currency": "USD",
+        "min": 23,
+        "max": 37,
+        "unit": "hour"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "Contract",
+      "posted": "2026-09-22",
+      "fields": [
+        "3d",
+        "motion-design"
+      ],
+      "remote": true,
+      "posting_url": "https://ixotalent.com/opportunities/3d-character-motion-annotation-contributor",
+      "apply_url": "https://ixotalent.com/opportunities/3d-character-motion-annotation-contributor"
     },
     {
       "id": "micro1-video-annotation",
@@ -948,7 +1940,31 @@
         "video-editing"
       ],
       "remote": true,
+      "posting_url": "https://jobs.micro1.ai/post/b3160bd4-f048-4273-9ad0-066d0f53801c?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
       "apply_url": "https://jobs.micro1.ai/post/b3160bd4-f048-4273-9ad0-066d0f53801c?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
+    },
+    {
+      "id": "ixo-blender-artist",
+      "title": "Blender Artist",
+      "platform": "IXO",
+      "summary": "building and documenting 3D assets (1–3 yrs; fee agreed before work starts)",
+      "pay": {
+        "text": "Per project",
+        "currency": "USD",
+        "min": null,
+        "max": null,
+        "unit": "project"
+      },
+      "who_can_apply": "Not listed",
+      "open_outside_us": true,
+      "work_type": "10–20 hrs/wk",
+      "posted": "2026-09-22",
+      "fields": [
+        "3d"
+      ],
+      "remote": true,
+      "posting_url": "https://ixotalent.com/opportunities/blender-asset-scene-production-specialist",
+      "apply_url": "https://ixotalent.com/opportunities/blender-asset-scene-production-specialist"
     }
   ]
 }
