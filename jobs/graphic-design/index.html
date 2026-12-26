@@ -458,7 +458,7 @@ window.visitSource = (function () {
 (function(){
   const tb=document.getElementById('rows'), rows=[...tb.children], count=document.getElementById('count');
   const hint=document.getElementById('where-hint');
-  let sort='top', elig='';
+  let sort='top', elig='', carry=false;
   const match=(r)=>!elig||(elig==='outside'?r.dataset.elig!=='US only':r.dataset.elig===elig);
   function apply(){
     const list=rows.slice().sort(sort==='top'
@@ -472,8 +472,8 @@ window.visitSource = (function () {
     try{ const u=new URL(href,location.href); if(on) u.searchParams.set('where','outside'); else u.searchParams.delete('where'); return u.pathname+u.search+u.hash; }catch(err){ return href; }
   }
   function syncWhere(){
-    const on=elig==='outside';
-    document.querySelectorAll('a[href^="/jobs/"]').forEach(a=>a.setAttribute('href',withWhere(a.getAttribute('href'),on)));
+    const on=elig==='outside'||carry;
+    document.querySelectorAll('a[href^="/jobs/"]:not(#where-link)').forEach(a=>a.setAttribute('href',withWhere(a.getAttribute('href'),on)));
     try{ history.replaceState(history.state,'',withWhere(location.href,on)); }catch(err){}
   }
   function setElig(v,via){
@@ -485,16 +485,20 @@ window.visitSource = (function () {
   }
   /* keep the counts right as roles are added or removed */
   const nOut=rows.filter(r=>r.dataset.elig!=='US only').length;
-  document.getElementById('n-outside').textContent=nOut;
-  document.getElementById('n-outside2').textContent=nOut;
-  document.getElementById('n-us').textContent=rows.length-nOut;
+  const setN=(id,n)=>{const el=document.getElementById(id); if(el) el.textContent=n;};
+  setN('n-outside',nOut); setN('n-outside2',nOut); setN('n-us',rows.length-nOut);
   document.querySelectorAll('[data-sort]').forEach(b=>b.addEventListener('click',()=>{sort=b.dataset.sort;document.querySelectorAll('[data-sort]').forEach(x=>x.setAttribute('aria-pressed',x===b));apply();}));
   document.getElementById('elig').addEventListener('click',e=>{const b=e.target.closest('[data-elig]');if(!b)return;setElig(b.dataset.elig,'chip');});
-  document.getElementById('where-btn').addEventListener('click',()=>setElig('outside','hint'));
+  const whereBtn=document.getElementById('where-btn');
+  if(whereBtn) whereBtn.addEventListener('click',()=>setElig('outside','hint'));
   /* match the pressed "Highest pay" chip on load, whatever order the rows are in the HTML */
   apply();
   /* ?where=outside preselects the filter, e.g. for links shared in non-US communities */
   let where=''; try{ where=new URLSearchParams(location.search).get('where')||''; }catch(err){}
+  if(where==='outside'&&!nOut){
+    /* every role here is US-only: keep the list, point to the full one, and carry the choice to other pages */
+    carry=true; hint.hidden=false; syncWhere(); return;
+  }
   if(where==='outside'){
     /* count it once, as 'link', when it comes from a shared link; moving between our own pages or reloading isn't a new choice */
     let own=false; try{ own=new URL(document.referrer).host===location.host; }catch(err){}

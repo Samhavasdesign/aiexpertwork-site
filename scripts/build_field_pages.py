@@ -129,6 +129,16 @@ def set_counts(page, rows):
     return page
 
 
+def us_only_page(page, n, total_outside):
+    """No role here is open outside the US: drop that filter and point to the full list instead."""
+    page = replace_once(page, r'<button class="chip" type="button" data-elig="outside"',
+                        '<button class="chip" type="button" hidden data-elig="outside"')
+    roles = f"All {n} of these roles are" if n > 1 else "This role is"
+    return replace_once(page, r'<p class="where-hint".*?</p>',
+                        f'<p class="where-hint" id="where-hint" hidden>Based outside the US? {roles} US-only. '
+                        f'<a class="link-btn" id="where-link" href="/jobs/?where=outside">See the {total_outside} roles open to you</a></p>', re.S)
+
+
 def replace_once(page, pattern, repl, flags=0):
     new, count = re.subn(pattern, lambda m: repl, page, count=1, flags=flags)
     if count != 1:
@@ -261,6 +271,8 @@ def build():
         page = re.sub(r'(<tbody id="rows">\n).*?(</tbody>)', lambda m: m.group(1) + "\n".join(sub) + "\n" + m.group(2),
                       page, count=1, flags=re.S)
         page = set_counts(page, sub)
+        if not any('data-elig="US only"' not in r for r in sub):
+            page = us_only_page(page, n, sum('data-elig="US only"' not in r for r in rows))
         page = re.sub(r'content="\d+ open remote[^"]*"', f'content="{html.escape(desc)}"', page)
         # Keep only the FAQ answers that are still true for this subset.
         page = re.sub(r"<details>.*?</details>\n?", lambda m: m.group(0) if any(k in m.group(0) for k in KEEP_FAQ) else "", page, flags=re.S)
