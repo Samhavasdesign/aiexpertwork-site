@@ -4,7 +4,7 @@
   "url": "https://aiexpertwork.com/jobs/",
   "feed_url": "https://aiexpertwork.com/jobs.json",
   "updated": "2026-12-29",
-  "count": 62,
+  "count": 58,
   "curator": {
     "name": "Samantha Havas",
     "url": "https://samhavas.com/"
@@ -21,13 +21,13 @@
       "slug": "ux-design",
       "name": "UX & product design",
       "url": "https://aiexpertwork.com/jobs/ux-design/",
-      "count": 14
+      "count": 13
     },
     {
       "slug": "graphic-design",
       "name": "Graphic & brand design",
       "url": "https://aiexpertwork.com/jobs/graphic-design/",
-      "count": 26
+      "count": 24
     },
     {
       "slug": "video-editing",
@@ -39,13 +39,13 @@
       "slug": "motion-design",
       "name": "Motion & animation",
       "url": "https://aiexpertwork.com/jobs/motion-design/",
-      "count": 10
+      "count": 9
     },
     {
       "slug": "3d",
       "name": "3D",
       "url": "https://aiexpertwork.com/jobs/3d/",
-      "count": 15
+      "count": 12
     },
     {
       "slug": "photography",
@@ -78,29 +78,6 @@
       "remote": true,
       "posting_url": "https://terac.com/opportunities/qlduP6QFzFhLPZCt",
       "apply_url": "https://terac.com/opportunities/qlduP6QFzFhLPZCt"
-    },
-    {
-      "id": "micro1-communications-marketing-design-expert",
-      "title": "Communications/Marketing & Design Expert",
-      "platform": "micro1",
-      "summary": "reviewing AI-made documents, spreadsheets and presentations for messaging and visual quality (3+ yrs)",
-      "pay": {
-        "text": "$240–$280/hr",
-        "currency": "USD",
-        "min": 240,
-        "max": 280,
-        "unit": "hour"
-      },
-      "who_can_apply": "Not listed",
-      "open_outside_us": true,
-      "work_type": "Contract",
-      "posted": "2026-12-02",
-      "fields": [
-        "graphic-design"
-      ],
-      "remote": true,
-      "posting_url": "https://jobs.micro1.ai/post/4ca71b0f-b902-4afd-9f5e-9420e73371d6?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral",
-      "apply_url": "https://jobs.micro1.ai/post/4ca71b0f-b902-4afd-9f5e-9420e73371d6?referralCode=803d4c8c-bbab-4bff-a1a4-604319186666&utm_source=referral&utm_medium=share&utm_campaign=job_referral"
     },
     {
       "id": "begun-product-designer",
@@ -286,78 +263,6 @@
       "remote": true,
       "posting_url": "https://sme.careers/apply?referral=ff26a7bc-ba83-4504-a20d-8a65589f22d3",
       "apply_url": "https://sme.careers/apply?referral=ff26a7bc-ba83-4504-a20d-8a65589f22d3"
-    },
-    {
-      "id": "mercor-creative-ui-ux-3d-flagships-must-own-macbook",
-      "title": "Creative, UI/UX & 3D Flagships (Must own MacBook)",
-      "platform": "Mercor",
-      "summary": "completing and narrating real UI, brand, 3D and motion tasks on your own Mac",
-      "pay": {
-        "text": "$40–$140/hr",
-        "currency": "USD",
-        "min": 40,
-        "max": 140,
-        "unit": "hour"
-      },
-      "who_can_apply": "Not listed",
-      "open_outside_us": true,
-      "work_type": "10–20 hrs/wk",
-      "posted": "2026-11-26",
-      "fields": [
-        "ux-design",
-        "graphic-design",
-        "3d",
-        "motion-design"
-      ],
-      "remote": true,
-      "posting_url": "https://work.mercor.com/jobs/list_AAABofcbjm27drKp6eNLVJSx/creative-ui-ux-3-d-flagships-must-own-macbook?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform",
-      "apply_url": "https://work.mercor.com/jobs/list_AAABofcbjm27drKp6eNLVJSx/creative-ui-ux-3-d-flagships-must-own-macbook?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
-    },
-    {
-      "id": "mercor-architecture-landscape-interior-trade-show-design-must-own-macbook",
-      "title": "Architecture, Landscape & Interior / Trade Show Design (Must own MacBook)",
-      "platform": "Mercor",
-      "summary": "completing and narrating real space planning, 3D modeling and rendering tasks on your own Mac",
-      "pay": {
-        "text": "$40–$140/hr",
-        "currency": "USD",
-        "min": 40,
-        "max": 140,
-        "unit": "hour"
-      },
-      "who_can_apply": "Not listed",
-      "open_outside_us": true,
-      "work_type": "10–20 hrs/wk",
-      "posted": "2026-11-20",
-      "fields": [
-        "3d"
-      ],
-      "remote": true,
-      "posting_url": "https://work.mercor.com/jobs/list_AAABofcigrTn7JN3rd9MdKRV/architecture-landscape-interior-trade-show-design-must-own-macbook?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform",
-      "apply_url": "https://work.mercor.com/jobs/list_AAABofcigrTn7JN3rd9MdKRV/architecture-landscape-interior-trade-show-design-must-own-macbook?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
-    },
-    {
-      "id": "mercor-game-dev-nft-ar-vr-game-art-must-own-macbook",
-      "title": "Game Dev, NFT/AR/VR & Game Art (Must own MacBook)",
-      "platform": "Mercor",
-      "summary": "completing and narrating real game art, level and AR/VR tasks on your own Mac",
-      "pay": {
-        "text": "$40–$140/hr",
-        "currency": "USD",
-        "min": 40,
-        "max": 140,
-        "unit": "hour"
-      },
-      "who_can_apply": "Not listed",
-      "open_outside_us": true,
-      "work_type": "10–20 hrs/wk",
-      "posted": "2026-11-20",
-      "fields": [
-        "3d"
-      ],
-      "remote": true,
-      "posting_url": "https://work.mercor.com/jobs/list_AAABofcbjc-ERYffi41N_LGL/game-dev-nft-ar-vr-game-art-must-own-macbook?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform",
-      "apply_url": "https://work.mercor.com/jobs/list_AAABofcbjc-ERYffi41N_LGL/game-dev-nft-ar-vr-game-art-must-own-macbook?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
     },
     {
       "id": "afterquery-creative-technologist-audio-design-ux",
