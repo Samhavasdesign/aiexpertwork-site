@@ -3,8 +3,8 @@
   "description": "Open, fully remote AI training and AI evaluation roles for designers, video, motion, 3D and photography professionals, with pay and who can apply. Hand-checked, not scraped.",
   "url": "https://aiexpertwork.com/jobs/",
   "feed_url": "https://aiexpertwork.com/jobs.json",
-  "updated": "2026-12-29",
-  "count": 58,
+  "updated": "2026-12-31",
+  "count": 59,
   "curator": {
     "name": "Samantha Havas",
     "url": "https://samhavas.com/"
@@ -21,13 +21,13 @@
       "slug": "ux-design",
       "name": "UX & product design",
       "url": "https://aiexpertwork.com/jobs/ux-design/",
-      "count": 13
+      "count": 14
     },
     {
       "slug": "graphic-design",
       "name": "Graphic & brand design",
       "url": "https://aiexpertwork.com/jobs/graphic-design/",
-      "count": 24
+      "count": 25
     },
     {
       "slug": "video-editing",
@@ -170,6 +170,30 @@
       "remote": true,
       "posting_url": "https://app.begun.com/opportunities/expert-opportunity-design-engineer-and-creative-developer-150-175-hr?ref=kienzyh44eo2",
       "apply_url": "https://app.begun.com/opportunities/expert-opportunity-design-engineer-and-creative-developer-150-175-hr?ref=kienzyh44eo2"
+    },
+    {
+      "id": "mercor-web-visual-design-expert",
+      "title": "Web & Visual Design Expert",
+      "platform": "Mercor",
+      "summary": "ranking websites on visual quality—layout, typography, color, hierarchy (4+ yrs; portfolio required)",
+      "pay": {
+        "text": "$100–$150/hr",
+        "currency": "USD",
+        "min": 100,
+        "max": 150,
+        "unit": "hour"
+      },
+      "who_can_apply": "Regional",
+      "open_outside_us": true,
+      "work_type": "Part-time",
+      "posted": "2026-12-30",
+      "fields": [
+        "ux-design",
+        "graphic-design"
+      ],
+      "remote": true,
+      "posting_url": "https://work.mercor.com/jobs/list_AAABosmwihmVv3RO5FBBq4OD/web-visual-design-expert?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform",
+      "apply_url": "https://work.mercor.com/jobs/list_AAABosmwihmVv3RO5FBBq4OD/web-visual-design-expert?referralCode=2e814a6b-7cbb-4df2-813c-4278e78b9a99&utm_source=referral&utm_medium=direct&utm_campaign=platform"
     },
     {
       "id": "sme-careers-adobe-xd-specialist",
