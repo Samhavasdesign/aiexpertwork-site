@@ -20,6 +20,7 @@ import json
 import re
 from pathlib import Path
 
+import build_faq_pages
 import build_outside_us_page
 import build_pay_page
 
@@ -87,7 +88,9 @@ FIELDS = [
 
 ELIG = ["Most countries", "US only", "Regional", "Not listed"]
 # The FAQ answers that still hold for a subset of roles (the others quote site-wide numbers).
-KEEP_FAQ = ("How often is this list updated?", 'What do "Most countries"', "Do I need AI", "Is this work right for me?", "Is it free to apply?")
+KEEP_FAQ = ("How often is this list updated?", 'What do "Most countries"', "Do I need AI", "Is this work right for me?", "Is it free to apply?",
+            "Which AI training platforms pay designers the most?", "Are AI training jobs for designers legit?",
+            "Which AI training jobs are open outside the US?")
 
 
 def rows_of(page):
@@ -338,6 +341,7 @@ def build():
     (ROOT / "jobs.json").write_text(json.dumps(feed, indent=2, ensure_ascii=False) + "\n")
     build_pay_page.build(ROOT, SITE, base, rows, feed, FIELDS, replace_once)
     build_outside_us_page.build(ROOT, SITE, base, rows, feed, replace_once)
+    build_faq_pages.build(ROOT, SITE, base, rows, feed, FIELDS, replace_once)
 
     print(f"{total} roles; " + ", ".join(f"{f['slug']}: {counts[f['slug']]}" for f in FIELDS))
     if missing:
