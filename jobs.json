@@ -4,7 +4,7 @@
   "url": "https://aiexpertwork.com/jobs/",
   "feed_url": "https://aiexpertwork.com/jobs.json",
   "updated": "2026-12-31",
-  "count": 59,
+  "count": 56,
   "curator": {
     "name": "Samantha Havas",
     "url": "https://samhavas.com/"
@@ -27,7 +27,7 @@
       "slug": "graphic-design",
       "name": "Graphic & brand design",
       "url": "https://aiexpertwork.com/jobs/graphic-design/",
-      "count": 25
+      "count": 22
     },
     {
       "slug": "video-editing",
@@ -756,52 +756,6 @@
       "apply_url": "https://experts.afterquery.com/apply/ui-ux-designer-expert?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2"
     },
     {
-      "id": "begun-creative-director-art-director",
-      "title": "Creative Director / Art Director",
-      "platform": "Begun",
-      "summary": "creating and refining AI-made pitch decks, concept boards and campaign presentations (6+ yrs)",
-      "pay": {
-        "text": "$80/hr",
-        "currency": "USD",
-        "min": 80,
-        "max": 80,
-        "unit": "hour"
-      },
-      "who_can_apply": "Not listed",
-      "open_outside_us": true,
-      "work_type": "Flexible hours",
-      "posted": "2026-07-11",
-      "fields": [
-        "graphic-design"
-      ],
-      "remote": true,
-      "posting_url": "https://app.begun.com/opportunities/creative-director-art-director?ref=kienzyh44eo2",
-      "apply_url": "https://app.begun.com/opportunities/creative-director-art-director?ref=kienzyh44eo2"
-    },
-    {
-      "id": "begun-brand-creative-direction-marketing-collateral",
-      "title": "Brand / Creative Direction & Marketing Collateral",
-      "platform": "Begun",
-      "summary": "creating and refining AI-made brand decks, creative briefs and identity guidelines (5+ yrs)",
-      "pay": {
-        "text": "$80/hr",
-        "currency": "USD",
-        "min": 80,
-        "max": 80,
-        "unit": "hour"
-      },
-      "who_can_apply": "Not listed",
-      "open_outside_us": true,
-      "work_type": "Flexible hours",
-      "posted": "2026-08-15",
-      "fields": [
-        "graphic-design"
-      ],
-      "remote": true,
-      "posting_url": "https://app.begun.com/opportunities/brand-creative-direction-marketing-collateral?ref=kienzyh44eo2",
-      "apply_url": "https://app.begun.com/opportunities/brand-creative-direction-marketing-collateral?ref=kienzyh44eo2"
-    },
-    {
       "id": "mercor-graphic-ux-ui-designer-talent-network",
       "title": "Graphic & UX/UI Designer Talent Network",
       "platform": "Mercor",
@@ -945,29 +899,6 @@
       "remote": true,
       "posting_url": "https://experts.afterquery.com/apply/video-editor-post-production-expert?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2",
       "apply_url": "https://experts.afterquery.com/apply/video-editor-post-production-expert?ref=dtpQY7vB59fhCiUUP3ruFhwDLHI2"
-    },
-    {
-      "id": "begun-presentation-specialist-visual-graphics-designer",
-      "title": "Presentation Specialist / Visual Graphics Designer",
-      "platform": "Begun",
-      "summary": "improving AI-made slides, charts and templates (4+ yrs in consulting presentation services)",
-      "pay": {
-        "text": "$70/hr",
-        "currency": "USD",
-        "min": 70,
-        "max": 70,
-        "unit": "hour"
-      },
-      "who_can_apply": "Not listed",
-      "open_outside_us": true,
-      "work_type": "Flexible hours",
-      "posted": "2026-07-11",
-      "fields": [
-        "graphic-design"
-      ],
-      "remote": true,
-      "posting_url": "https://app.begun.com/opportunities/presentation-specialist?ref=kienzyh44eo2",
-      "apply_url": "https://app.begun.com/opportunities/presentation-specialist?ref=kienzyh44eo2"
     },
     {
       "id": "mercor-application-users-powerpoint-on-windows",
