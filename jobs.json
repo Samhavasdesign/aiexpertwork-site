@@ -3,8 +3,8 @@
   "description": "Open, fully remote AI training and AI evaluation roles for designers, video, motion, 3D and photography professionals, with pay and who can apply. Hand-checked, not scraped.",
   "url": "https://aiexpertwork.com/jobs/",
   "feed_url": "https://aiexpertwork.com/jobs.json",
-  "updated": "2026-12-31",
-  "count": 56,
+  "updated": "2027-01-02",
+  "count": 59,
   "curator": {
     "name": "Samantha Havas",
     "url": "https://samhavas.com/"
@@ -21,7 +21,7 @@
       "slug": "ux-design",
       "name": "UX & product design",
       "url": "https://aiexpertwork.com/jobs/ux-design/",
-      "count": 14
+      "count": 16
     },
     {
       "slug": "graphic-design",
@@ -39,13 +39,13 @@
       "slug": "motion-design",
       "name": "Motion & animation",
       "url": "https://aiexpertwork.com/jobs/motion-design/",
-      "count": 9
+      "count": 10
     },
     {
       "slug": "3d",
       "name": "3D",
       "url": "https://aiexpertwork.com/jobs/3d/",
-      "count": 12
+      "count": 13
     },
     {
       "slug": "photography",
@@ -453,6 +453,30 @@
       "apply_url": "https://joinhandshake.com/move-program/referral?referralCode=ABCCF6&utm_source=referral"
     },
     {
+      "id": "alignerr-creative-technologist-marketing-creative-expert",
+      "title": "Creative Technologist: Marketing Creative Expert",
+      "platform": "Alignerr",
+      "summary": "judging AI-generated interactive prototypes, creative code and AR/web experiences for originality and build quality (SF Bay Area or LA; NYC case by case)",
+      "pay": {
+        "text": "$100–$120/hr",
+        "currency": "USD",
+        "min": 100,
+        "max": 120,
+        "unit": "hour"
+      },
+      "who_can_apply": "Regional",
+      "open_outside_us": true,
+      "work_type": "Up to 35 hrs/wk",
+      "posted": "2027-01-02",
+      "fields": [
+        "ux-design",
+        "3d"
+      ],
+      "remote": true,
+      "posting_url": "https://www.alignerr.com/jobs/9805cc06-621a-4f11-bb0c-a730ec61e461",
+      "apply_url": "https://www.alignerr.com/jobs/9805cc06-621a-4f11-bb0c-a730ec61e461"
+    },
+    {
       "id": "mercor-senior-motion-designer-creative-technologist-ai-evaluation",
       "title": "Senior Motion Designer & Creative Technologist (AI Evaluation)",
       "platform": "Mercor",
@@ -851,6 +875,29 @@
       "apply_url": "https://www.alignerr.com/jobs/61ea2734-6f35-409a-a6ba-c3ecb3c6f01a"
     },
     {
+      "id": "alignerr-motion-design-with-code-expert-ai-output-review",
+      "title": "Motion Design with Code Expert: AI Output Review",
+      "platform": "Alignerr",
+      "summary": "reviewing AI-generated motion graphics and code-driven animation (After Effects, Remotion, Three.js) for timing, layout and polish (US only, 5+ yrs)",
+      "pay": {
+        "text": "$60–$80/hr",
+        "currency": "USD",
+        "min": 60,
+        "max": 80,
+        "unit": "hour"
+      },
+      "who_can_apply": "US only",
+      "open_outside_us": false,
+      "work_type": "39 hrs/wk",
+      "posted": "2027-01-02",
+      "fields": [
+        "motion-design"
+      ],
+      "remote": true,
+      "posting_url": "https://www.alignerr.com/jobs/858917ae-b5fb-41f7-ba1a-89762cce647b",
+      "apply_url": "https://www.alignerr.com/jobs/858917ae-b5fb-41f7-ba1a-89762cce647b"
+    },
+    {
       "id": "micro1-creative-professional-domain-expert",
       "title": "Creative Professional (Domain Expert)",
       "platform": "micro1",
@@ -1014,6 +1061,29 @@
       "remote": true,
       "posting_url": "https://joinhandshake.com/ai/opportunities/photo-editing-expert/",
       "apply_url": "https://joinhandshake.com/move-program/referral?referralCode=ABCCF6&utm_source=referral"
+    },
+    {
+      "id": "prolific-product-ux-professionals",
+      "title": "Product/UX Professionals",
+      "platform": "Prolific",
+      "summary": "evaluating AI-generated wireframes, user flows and PRDs for usability and accessibility (US only)",
+      "pay": {
+        "text": "Up to $50/hr",
+        "currency": "USD",
+        "min": null,
+        "max": 50,
+        "unit": "hour"
+      },
+      "who_can_apply": "US only",
+      "open_outside_us": false,
+      "work_type": "Flexible hours",
+      "posted": "2027-01-02",
+      "fields": [
+        "ux-design"
+      ],
+      "remote": true,
+      "posting_url": "https://job-boards.greenhouse.io/prolificacademicltd/jobs/4855755101",
+      "apply_url": "https://job-boards.greenhouse.io/prolificacademicltd/jobs/4855755101"
     },
     {
       "id": "afterquery-3d-designer-blender-expert",

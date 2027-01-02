@@ -6,16 +6,16 @@ Base URL: https://aiexpertwork.com/
 
 This site is for designers and creatives looking for remote AI training, AI evaluation and AI expert contract work. It is curated by Samantha Havas, a senior product designer. The board does not hire anyone itself. Some outbound links are referral links.
 
-Last listing check: 2026-12-31. Open roles: 56. Pay figures are advertised rates, not earnings. "Not listed" means the posting does not say who can apply.
+Last listing check: 2027-01-02. Open roles: 59. Pay figures are advertised rates, not earnings. "Not listed" means the posting does not say who can apply.
 
 ## Jobs
 
 - [All open roles](https://aiexpertwork.com/jobs/): Every open remote role, with pay and who can apply. Filter with ?where=outside for roles that are not marked US-only.
-- [UX & product design](https://aiexpertwork.com/jobs/ux-design/): 14 open roles in this field.
+- [UX & product design](https://aiexpertwork.com/jobs/ux-design/): 16 open roles in this field.
 - [Graphic & brand design](https://aiexpertwork.com/jobs/graphic-design/): 22 open roles in this field.
 - [Video & film](https://aiexpertwork.com/jobs/video-editing/): 12 open roles in this field.
-- [Motion & animation](https://aiexpertwork.com/jobs/motion-design/): 9 open roles in this field.
-- [3D](https://aiexpertwork.com/jobs/3d/): 12 open roles in this field.
+- [Motion & animation](https://aiexpertwork.com/jobs/motion-design/): 10 open roles in this field.
+- [3D](https://aiexpertwork.com/jobs/3d/): 13 open roles in this field.
 - [Photography](https://aiexpertwork.com/jobs/photography/): 8 open roles in this field.
 - [Roles open outside the US](https://aiexpertwork.com/jobs/outside-us/): Roles whose postings confirm they take people outside the US.
 - [Pay by field, platform and location](https://aiexpertwork.com/pay/): Typical advertised hourly rates from the current listings.
@@ -24,8 +24,8 @@ Last listing check: 2026-12-31. Open roles: 56. Pay figures are advertised rates
 ## Questions
 
 - [Which AI Training Platforms Pay Designers the Most?](https://aiexpertwork.com/faq/which-ai-training-platforms-pay-designers-the-most/): Among platforms with at least three open creative listings on AI Expert Work, Begun currently has the highest typical advertised rate, at $150–$175 an hour. Typical pay is the middle of that platform's listed rates.
-- [Are AI Training Jobs for Designers Legit?](https://aiexpertwork.com/faq/are-ai-training-jobs-for-designers-legit/): Yes. Platforms pay contractors to evaluate model output for AI labs. AI Expert Work lists 56 open remote roles for designers and creatives, checked every day. Legitimate platforms never charge you to apply.
-- [Which AI Training Jobs Are Open Outside the US?](https://aiexpertwork.com/faq/which-ai-training-jobs-are-open-outside-the-us/): Yes, some AI training jobs for designers are open outside the US. Of 56 creative roles on AI Expert Work, 10 confirm they take people outside the US, including 3 open in most countries. 22 roles are US-only.
+- [Are AI Training Jobs for Designers Legit?](https://aiexpertwork.com/faq/are-ai-training-jobs-for-designers-legit/): Yes. Platforms pay contractors to evaluate model output for AI labs. AI Expert Work lists 59 open remote roles for designers and creatives, checked every day. Legitimate platforms never charge you to apply.
+- [Which AI Training Jobs Are Open Outside the US?](https://aiexpertwork.com/faq/which-ai-training-jobs-are-open-outside-the-us/): Yes, some AI training jobs for designers are open outside the US. Of 59 creative roles on AI Expert Work, 11 confirm they take people outside the US, including 3 open in most countries. 24 roles are US-only.
 
 ## Guides
 
